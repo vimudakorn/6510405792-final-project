@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "seed_version": "v1",
+    "dataset_name": "normalized-bundle",
+    "timezone": "Asia/Bangkok"
+  },
+  "generation": {
+    "seed": 42,
+    "target_stores": 25,
+    "target_orders": 1000,
+    "owner_count": 25,
+    "customer_count": 180,
+    "days_back": 45,
+    "default_password": "Seed@1234"
+  },
+  "store_category_names": [
+    "อาหารตามสั่ง",
+    "เครื่องดื่ม",
+    "ขนมหวาน",
+    "สตรีทฟู้ด",
+    "อาหารเพื่อสุขภาพ"
+  ],
+  "food_category_names": [
+    "ข้าว",
+    "ก๋วยเตี๋ยว",
+    "เครื่องดื่ม",
+    "ของหวาน",
+    "สลัด",
+    "นานาชาติ"
+  ],
+  "store_templates": [
+    {
+      "store_type": "both",
+      "prefix_name": "Dorm Kitchen",
+      "address_prefix": "Kasetsart University Area",
+      "latitude_center": 13.847,
+      "longitude_center": 100.571,
+      "store_category_names": ["อาหารตามสั่ง"],
+      "open_hours_profile": "lunch_dinner_peak",
+      "menus": [
+        {
+          "topic": "Main",
+          "name_pool": ["Chicken Basil Rice", "Fried Rice", "Pad Thai", "Grilled Pork Rice"],
+          "price_min": 45,
+          "price_max": 95,
+          "food_category_name": "ข้าว",
+          "with_spice_attribute": true,
+          "attributes": [
+            {
+              "topic": "Spice Level",
+              "is_required": true,
+              "is_multiple": false,
+              "selected_count": 1,
+              "values": [
+                { "topic": "No Chili", "price": 0 },
+                { "topic": "Mild", "price": 0 },
+                { "topic": "Medium", "price": 0 },
+                { "topic": "Hot", "price": 0 }
+              ]
+            }
+          ]
+        },
+        {
+          "topic": "Drink",
+          "food_category_name": "เครื่องดื่ม",
+          "with_spice_attribute": false,
+          "items": [
+            { "name": "Thai Milk Tea", "price": 35 },
+            { "name": "Lemon Tea", "price": 30 },
+            { "name": "Black Coffee", "price": 45 },
+            { "name": "Cocoa", "price": 40 }
+          ],
+          "attributes": [
+            {
+              "topic": "Size",
+              "is_required": true,
+              "is_multiple": false,
+              "selected_count": 1,
+              "values": [
+                { "topic": "M", "price": 0 },
+                { "topic": "L", "price": 10 }
+              ]
+            },
+            {
+              "topic": "Sweetness",
+              "is_required": true,
+              "is_multiple": false,
+              "selected_count": 1,
+              "values": [
+                { "topic": "0%", "price": 0 },
+                { "topic": "25%", "price": 0 },
+                { "topic": "50%", "price": 0 },
+                { "topic": "100%", "price": 0 }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "menu_templates": [],
+  "age_cohorts": [
+    {
+      "code": "age_18_24",
+      "min_age": 18,
+      "max_age": 24,
+      "ratio": 0.35,
+      "peak_order_hours": [11, 12, 18, 19, 21]
+    },
+    {
+      "code": "age_25_34",
+      "min_age": 25,
+      "max_age": 34,
+      "ratio": 0.3,
+      "peak_order_hours": [8, 12, 13, 18, 20]
+    },
+    {
+      "code": "age_35_44",
+      "min_age": 35,
+      "max_age": 44,
+      "ratio": 0.2,
+      "peak_order_hours": [7, 12, 17, 18]
+    },
+    {
+      "code": "age_45_plus",
+      "min_age": 45,
+      "max_age": 60,
+      "ratio": 0.15,
+      "peak_order_hours": [7, 11, 12, 17]
+    }
+  ]
+}

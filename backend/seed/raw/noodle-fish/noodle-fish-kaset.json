@@ -1,0 +1,211 @@
+{
+  "store_type": "both",
+  "prefix_name": "หมั่น ก๋วยเตี๋ยวลูกชิ้นปลา ม.เกษตร (คณะวิทยาศาสตร์)",
+  "address_prefix": "50, งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (คณะวิทยาศาสตร์ ร้านเบอร์1)",
+  "latitude_center": 13.846017397407515,
+  "longitude_center": 100.57153573259711,
+  "store_category_names": [
+    "ก๋วยเตี๋ยว"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "noodle-fish/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ก๋วยเตี๋ยว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวเย็นตาโฟ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/0cc5c95b43f24f529e18e3ac21a4af99.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวลูกชิ้นปลา",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/6fab49fb5ebc4990bb87648b16f9ab41.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวลูกชิ้นแคระ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/14c13daa07b940419729854fafe84632.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เกาเหลา",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เกาเหลาลูกชิ้นปลา",
+          "description": "",
+          "price": 85,
+          "image_local": "noodle-fish/image/menu/aacc8ed5c9a1448db84312a4a8db1997.jpg"
+        },
+        {
+          "name": "เกาเหลาเย็นตาโฟ",
+          "description": "",
+          "price": 85,
+          "image_local": "noodle-fish/image/menu/dee8b6062d214bb095ece8b42874e369.jpg"
+        },
+        {
+          "name": "เกาเหลาลูกชิ้นแคระ",
+          "description": "",
+          "price": 85,
+          "image_local": "noodle-fish/image/menu/7c1d7f04e961477ab94ade9caf594f0d.jpg"
+        },
+        {
+          "name": "เกาเหลา(แคระ)เย็นตาโฟ",
+          "description": "",
+          "price": 85,
+          "image_local": "noodle-fish/image/menu/b8cca281a2ec4501af81dfe5f4d157fd.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เส้นปลา",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เส้นปลาน้ำ -แห้ง",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/8141d9a740f44e9dbaa56996dc9592ca.jpg"
+        },
+        {
+          "name": "เส้นปลาเย็นตาโฟ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/367880551c954f9cbdfdd254b6162eee.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ก๋วยเตี๋ยวต้มยำ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวลูกชิ้นปลา ต้มยำ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/2e2b4490cb52436fb1d2a8252987e3d1.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวเย็นตาโฟต้มยำ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/951f0da14350432aa1fb166e5a46840b.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวแคระ ต้มยำ",
+          "description": "",
+          "price": 75,
+          "image_local": "noodle-fish/image/menu/81eaa74e7cb24cf9ac59b51018577615.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เครื่องลูกชิ้นปลา",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ลูกชิ้นปลากลม 25",
+          "description": "",
+          "price": 125,
+          "image_local": "noodle-fish/image/menu/9596ada3795a4dbaa22272b9bc9bd01e.jpg"
+        },
+        {
+          "name": "ลูกชิ้นกุ้ง 20",
+          "description": "",
+          "price": 140,
+          "image_local": "noodle-fish/image/menu/32c84242026e47db8fc7fc70b882c0ae.jpg"
+        },
+        {
+          "name": "เกี๊ยวปลา 14 ตัว",
+          "description": "",
+          "price": 140,
+          "image_local": "noodle-fish/image/menu/deec175a7d9144abaae19a14daf74f02.jpg"
+        },
+        {
+          "name": "ฮือก๊วยทอด 1แท่ง",
+          "description": "",
+          "price": 125,
+          "image_local": "noodle-fish/image/menu/d333c02aa3834865a287000ded3b54bd.jpg"
+        },
+        {
+          "name": "ฮือก๊วยต้ม 1 แท่ง (สีขาว)",
+          "description": "",
+          "price": 125,
+          "image_local": "noodle-fish/image/menu/21152fd966f5469c9f882fa0099335ed.jpg"
+        },
+        {
+          "name": "เส้นปลา",
+          "description": "",
+          "price": 125,
+          "image_local": "noodle-fish/image/menu/062f6f571b234fc095e1671469d3d8a8.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทานเล่น",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ลูกชิ้นรวมลวกจิ้ม",
+          "description": "",
+          "price": 99,
+          "image_local": "noodle-fish/image/menu/7e44a2f3c87e4c1dbc24e9bcabf45823.jpg"
+        },
+        {
+          "name": "แผ่นเกี๊ยวทอด",
+          "description": "",
+          "price": 20,
+          "image_local": "noodle-fish/image/menu/8f2427500ec040fcbd92bb6d18cfdd76.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

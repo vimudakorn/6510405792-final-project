@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models
+models/*.pkl
+models/*.joblib
+
+# Data (keep structure, ignore large files if needed)
+data/processed/*
+!data/processed/.gitkeep
+
+# Ingested datasets (parquet files are large, but keep manifest for reference)
+# data/ingested/*/
+# !data/ingested/datasets.json
+# !data/ingested/.gitkeep
+
+# Archived legacy data (deprecated, not used in production)
+data/archive/
+
+# Logs
+*.log
+logs/
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+

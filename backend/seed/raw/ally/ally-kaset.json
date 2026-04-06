@@ -1,0 +1,294 @@
+{
+  "store_type": "both",
+  "prefix_name": "Ally Smoothie - แอลลี่ สมูทตี้ - Kasetsart University Kasetsart University",
+  "address_prefix": "เลขที่ 50, ร้าน Ally Smoothie ร้านเบอร์ 40 ถนน งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (โรงอาหารกลาง 1 ( บาร์ใหม่ ) ร้านเบอร์ 40)",
+  "latitude_center": 13.848407516277,
+  "longitude_center": 100.56727344351,
+  "store_category_names": [
+    "เครื่องดื่ม/น้ำผลไม้",
+    "อาหารคลีน/สลัด",
+    "อื่นๆ"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "ally/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "Recommended",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Choco Protein Up+ 24g ( โกโก้ฝรั่งเศส + โปรตีนธัญพืช 24g + กล้วย + ชินนาม่อน )",
+          "description": "🇫🇷🍫 French Cocoa + Plant-based Protein 24g + Banana + Cinnamon + Natural Honey + Pink Salt",
+          "price": 85,
+          "image_local": "ally/image/menu/b61db8c580384494b277406b5425233c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "✨Special Menu of The Month ( เมนูพิเศษประจำเดือน )",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Berry Matcha Protein ( พรีเมี่ยมมัทฉะ + สตรอเบอรี่ + กล้วย + โปรตีนธัญพืช )",
+          "description": "🍵🍓Ceremonial Matcha + Strawberry + Banana + Protein Plant-Based + Natural Wild Honey + Himalayan Pink Salt",
+          "price": 85,
+          "image_local": "ally/image/menu/7303e3fbce2f4b3093b8f08932da9043.jpg"
+        },
+        {
+          "name": "Berry Good Protein ( สตรอเบอร์รี่ + นมโอ๊ต + โปรตีนธัญพืช + ชินนาม่อน )",
+          "description": "💪🏻🍓Strawberry + Banana + Protein Plant-Based + Oat Milk + Cinnamon + Natural Wild Honey + Himalayan Pink Salt",
+          "price": 85,
+          "image_local": "ally/image/menu/0a97b51beea446adb9dd7106de1bc5af.jpg"
+        },
+        {
+          "name": "Choco Protein Up+ 24g ( โกโก้ฝรั่งเศส + โปรตีนธัญพืช 24g + กล้วย + ชินนาม่อน )",
+          "description": "🇫🇷🍫 French Cocoa + Plant-based Protein 24g + Banana + Cinnamon + Natural Honey + Pink Salt",
+          "price": 85,
+          "image_local": "ally/image/menu/b61db8c580384494b277406b5425233c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "⭐️ HEALTHY SMOOTHIES ( No Sugar Added )",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "( 1 ) Look So Bright ( ช่วยฟื้นฟูผิวและบำรุงผิวพรรณให้กระจ่างใส )",
+          "description": "🫐🍓🍒 ราสเบอร์รี่, บลูเบอร์รี่, สตรอเบอร์รี่, ส้มนาเวล, มะม่วง, มะเขือเทศเชอร์รี่, ผงคอลลาเจนบริสุทธิ์ 100%, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/40d8d318e9294ce7b182a3bf56e52273.jpg"
+        },
+        {
+          "name": "( 2 ) Set Your Green ( เสริมไฟเบอร์และบำรุงลำไส้ )",
+          "description": "🥦🍎 เสาวรส, ผักเคล, มะม่วง, กล้วย, แอปเปิ้ล, สับปะรส,  น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/806af63fed6346c4b4e7bdfbef9803e3.jpg"
+        },
+        {
+          "name": "( 3 ) Living Veggie ( เสริมไฟเบอร์ ปรับสมดุลลำไส้ กระตุ้นการขับถ่าย )",
+          "description": "🥦🍏 ผักเคล, แอปเปิ้ล, สับปะรด, มะม่วง, กล้วย, ผักโขม, ผงเคลออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/c8e875d65fe848a898173902324916cf.jpg"
+        },
+        {
+          "name": "( 4 ) Am I Shapely ? ( ลดน้ำหนัก และ ลดไขมัน )",
+          "description": "🍏🍎 แอปเปิ้ล, สตรอเบอร์รี่, สับปะรส, เมล็ดเชีย, ผงคามู คามู ออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/645c67c6da5748998c8e240420e97367.jpg"
+        },
+        {
+          "name": "( 5 ) Choresterol Bomb ! ( ลดคอเลสเตอรอลในเลือด สร้างภูมิคุ้มกัน )",
+          "description": "🍊🍋 เสาวรส, ส้มนาเวล, มะม่วง, เรม่อน, แอปเปิ้ล, แครอทออสเตรเลีย, มะเขือเทศเชอร์รี่, ผงคามู คามูออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/6b486ebd8f9c4c22ba5405bc1fec1a27.jpg"
+        },
+        {
+          "name": "( 6 ) 7 Days A Work ( ช่วยบรรเทาอาการเหนื่อยล้า )",
+          "description": "🍓🍌 สตอเบอร์รี่, แอปเปิ้ล, สับปะรส, กล้วย, ผงอาซาอิออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/0d0b8637486f4cb3b96f5eb8759c0fb2.jpg"
+        },
+        {
+          "name": "( 7 ) Get It Out ( ช่วยปรับระบบการย่อยอาหารและการขับถ่าย )",
+          "description": "🍍🍊 สับปะรส, ส้มนาเวล, แอปเปิ้ล, กล้วย, แครอทออสเตรเลีย, ผงไซเลี่ยม ฮัส ออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/266c03e523f54e95abebf946e48c87bb.jpg"
+        },
+        {
+          "name": "( 8 ) Make Good Feeling ( ช่วยปรับอารมณ์และคลายความเครียด )",
+          "description": "🫐🍒 บลูเบอร์รี่, ราสเบอร์รี่, มัลเบอร์รี่, แอปเปิ้ล, กล้วย, ผงมากิเบอร์รี่ ออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/cf3e5ccbe8174b86910404793965a187.jpg"
+        },
+        {
+          "name": "( 9 ) Protect Me More ( ช่วยเสริมสร้างภูมิคุ้มกัน ต้านโรคภูมิแพ้ )",
+          "description": "🍊🥕 ส้มนาเวล, เลม่อน, เสาวรส, สับปะรส, แครอทออสเตรเลีย, มะเขือเทศเชอร์รี่, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/df07ae8b68274920907c9b462a789eb2.jpg"
+        },
+        {
+          "name": "( 10 ) Hello , Mr Sun ( ช่วยเพิ่มพลังงาน เพิ่มความสดชื่นให้กับร่างกาย )",
+          "description": "🍋🍏 เลม่อน, สับปะรส, ส้มนาเวล, แอปเปิ้ล, ผักโขม, ผงผักเคลออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/20be94887f6547e6aa05bd936681a049.jpg"
+        },
+        {
+          "name": "( 11 ) Having The Dream ( แก้ปัญหานอนไม่หลับ ช่วยให้หลับง่าย หลับสบายขึ้น )",
+          "description": "🥝🍎 กีวี่, Apple, สับปะรส, กล้วย, ผักโขม, ผงผักแคล ออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/04f5ac222a0247599f24a742b9e2d43d.jpg"
+        },
+        {
+          "name": "( 12 ) Love Myself ( แคลอรี่ต่ำและเสริมสร้างภูมิคุ้มกัน )",
+          "description": "🍏🍓 เสาวรส, แอปเปิ้ล, สตรอเบอร์รี่, สัปปะรส, ผงคามู คามูออร์แกนิค, น้ำผึ้งแท้ออร์แกนิค, เกลือสีชมพู",
+          "price": 85,
+          "image_local": "ally/image/menu/701f9756b49943e6a7571904c9061741.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "💪🏻 PROTEIN & VITAMIN ( เมนูเสริมโปรตีนและวิตามิน )",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "All Berry Protein 12g ( บลูเบอร์รี่ื + ราสเบอร์รี่ + สตรอเบอร์รี่ + กล้วย + โปรตีนธัญพืช )",
+          "description": "💪🏻🍓🫐 รสชาติเปรี้ยวหวานแนวเบอร์รี่ๆ และเสริมด้วยผงโปรตีน จากพืช 7ชนิดมี ถั่วเหลือง ข้าว ฟักทอง ถั่วลันเตา ถั่วเขียว ดอกทานตะวัน และ ถั่วหัวช้าง ซึ่งมีโปรตีนสูงมาก",
+          "price": 85,
+          "image_local": "ally/image/menu/509dfdfc516243cfb5dbface45f5f14f.jpg"
+        },
+        {
+          "name": "Choco Protein 12g ( โกโก้ฝรั่งเศส + เนยถั่ว + กล้วย + โปรตีนธัญพืช )",
+          "description": "🇫🇷 Cocoa Lover ห้ามพลาด !! 🍫รสชาตินัวหอมละมุนสุดๆ เราใช้โกโก้ระดับพรีเมี่ยมจากฝรั่งเศส ผสมผสานกับเนยถั่ว homemade ไร้น้ำตาล และเสริมด้วยผงโปรตีนจากถั่ว ซึ่งมีโปรตีนสูงมาก",
+          "price": 85,
+          "image_local": "ally/image/menu/ca14bfbea7c043fd95f49a74fdd94a2a.jpg"
+        },
+        {
+          "name": "All Berry Bomb ( บลูเบอร์รี่ื + ราสเบอร์รี่ + สตรอเบอร์รี่ + กล้วย )",
+          "description": "🫐🍓เมนูยอดนิยม ที่รวมเบอร์รี่หลากหลายชนิดไว้ในแก้วเดียว ขอบอกเลยว่าอร่อยกลมกล่อมสุดๆ",
+          "price": 85,
+          "image_local": "ally/image/menu/9362092748614b869a43a8c083fe1633.jpg"
+        },
+        {
+          "name": "Strawberry Monkey ( สตรอเบอร์รี่ + กล้วย )",
+          "description": "🍓🍌 สำหรับคนรักสตรอเบอร์รี่ ที่ผสมผสานกับกล้วยหอม ทำให้ได้รสชาติที่ลงตัวสุดๆ",
+          "price": 85,
+          "image_local": "ally/image/menu/351842b50d0646bd9ff39d8838feb666.jpg"
+        },
+        {
+          "name": "Vanilla Strawberry Protein ( สตรอเบอร์รี่ + กล้วย + โปรตีนธัญพืช )",
+          "description": "💪🏻🍓🍌 เมนูเสริมโปรตีนมาใหม่🎉สุดอร่อยเพื่อสุขภาพ ที่ผสมผสานด้วย สตรอเบอรี่ กล้วย และผงโปรตีนพืช หอมกลิ่นวนิลาเบาๆ ลงตัวสุดๆ",
+          "price": 85,
+          "image_local": "ally/image/menu/199f5862fbc443d2974d3ed97839b77d.jpg"
+        },
+        {
+          "name": "Choco Malt ( โกโก้ฝรั่งเศส + มอลต์สกัด + กล้วยหอม )",
+          "description": "🍫 โกโก้ระดับพรีเมี่ยมจากฝรั่งเศล🇫🇷และมอลต์แท้สกัด100%🌾ไร้น้ำตาล  รสชาติสุดเข้มข้มของโกโก้ฝรั่งเศส บวกกับความหอมของมอลต์ ทำให้เมนูนี้อร่อยเข้ากันได้อย่างลงตัวสุดๆ",
+          "price": 85,
+          "image_local": "ally/image/menu/eca1b138e8a943429d3f636cdff9e422.jpg"
+        },
+        {
+          "name": "Strawberry Oatly ( ข้าวโอ๊ต + สตรอเบอร์รี่ + กล้วย )",
+          "description": "🌾🍓 เมนูที่อุดมไปด้วยคาร์โบไฮเดรตและใยอาหาร จากข้าวโอ๊ต และสตรอเบอร์รี่ ที่ผสมผสานกับกล้วยหอม ทั้งอร่อยและมีประโยชน์",
+          "price": 85,
+          "image_local": "ally/image/menu/d98fa5b47f3b4b948463f1f97d4d296e.jpg"
+        },
+        {
+          "name": "Matcha Double Protein 12g ( มัทฉะญี่ปุ่นแท้ + กล้วย + โปรตีนธัญพืช )",
+          "description": "🍵🌱 มัทฉะเกรดพิธีการ หอมกลมกล่อมจากธรรมชาติ ผสมผสานเข้ากับกล้วยและโปรตีนธัญพืช ทำให้มีความเข้มข้น อร่อยลงตัว พร้อมทั้งได้รับโปรตีนที่มีประโยชน์เพื่อสุขภาพ",
+          "price": 85,
+          "image_local": "ally/image/menu/9efd0e9a99f247d0b1e0953604dfbca4.jpg"
+        },
+        {
+          "name": "Protein Up+ 23g ( โปรตีนธัญพืช + กล้วย + ข้าวโอ๊ต + เมล็ดเชีย + ชินนาม่อน + นม )",
+          "description": "💪🏻⭐️ เติมโปรตีนให้เต็มวัน ไปกับเมนูนี้ที่มีโปรตีนสูงถึง 23 กรัม รสชาติกลมกล่อมหอมชินนาม่อน ทั้งอร่อย ทั้งช่วยฟื้นฟูร่างกายระหว่างวัน หรือหลังออกกำลังกายได้เป็นอย่างดี",
+          "price": 85,
+          "image_local": "ally/image/menu/9c47725a0fd04f4b900ea8e9614f7459.jpg"
+        },
+        {
+          "name": "Berry Malty ( สตรอเบอร์รี่ + มอลต์ + กล้วย )",
+          "description": "🍓🌾 รสชาติหอมหวานอมเปรี้ยวของสตรอเบอรี่ สดชื่นตัดกับความนุ่มละมุนของกล้วยหอมสุกพอดี ผสานความมันหอมจากมอลต์คุณภาพดี กลายเป็นเครื่องดื่มที่ทั้งอร่อยและมีประโยชน์ ให้รสสัมผัสนุ่มละมุนลิ้นเหมือนดื่มของหวานแต่ยังคงความสดชื่นเบาๆ ดื่มได้ทุกเวลา ทั้งตอนเช้าเพื่อเติมพลัง หรือยามบ่ายเพื่อรีเฟรชความสดใสในวันทำงาน",
+          "price": 85,
+          "image_local": "ally/image/menu/297bb3faf083498cab8abe14254f7ce1.jpg"
+        },
+        {
+          "name": "Malty Milk Protein ( มอลต์ + โปรตีนพืช + กล้วย + นมสด )",
+          "description": "🌾🍌 สมูทตี้พลังงานดีจากธรรมชาติ ผสานความหอมของมอลต์กับความหวานละมุนจากกล้วย เติมความเข้มข้นด้วยนมสดและโปรตีน plant-based เหมาะสำหรับคนรักสุขภาพหรือผู้ที่ต้องการเสริมโปรตีนหลังออกกำลังกาย",
+          "price": 85,
+          "image_local": "ally/image/menu/a342be4ab0b54fbd938d9ce1382b9e51.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "🍰 CHEAT DAY ( เมนูเพิ่มแคลสุดอร่อย )",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Biscoff Cookie Smoothie ( บิสคอฟ สเปรด + กล้วย + บิสคอฟ ครัมเบิ้ล )",
+          "description": "🍪 Lotus Biscoff แบรนด์บิสกิตยอดฮิตจากเบลเยี่ยมและกล้วย ผสมผสานกันอย่างลงตัว รสชาติหวานกลมกล่อม หอมคาราเมล อร่อยลงตัวสุดๆ และใส่ Cookie Crumble ให้ได้เคี้ยวเพลินๆ เหมาะกับการให้รางวัลตัวเองในวัน Cheat Day แนะนำให้ใส่นมสดเพิ่มความละมุนมากยิ่งขึ้นไปอีก",
+          "price": 85,
+          "image_local": "ally/image/menu/99b57a737217424c8bcd848066ce7926.jpg"
+        },
+        {
+          "name": "Cookie n’ Cream Milky ( คุกกี้โอริโอ้ + กล้วย + นม + โอริโอ้ ครัมเบิ้ล )",
+          "description": "🍪🍼 เมนูสุด Yummy แสนอร่อยของคุกกี้ กล้วยและนม ผสมกันได้อย่างลงตัว นัวละมุนสุดๆ",
+          "price": 85,
+          "image_local": "ally/image/menu/4230d518647540e2ada3be80d24c6ea5.jpg"
+        },
+        {
+          "name": "Choco Caramel ( โกโก้ฝรั่งเศส + คาราเมล + กล้วย )",
+          "description": "🍫🇫🇷 โกโก้คาราเมล เราใช้โกโก้ระดับพรีเมี่ยมจากฝรั่งเศส ผสมกับคาราเมล Hershey’s ทำให้ได้รสชาติที่หอมละมุนยิ่งขึ้น",
+          "price": 85,
+          "image_local": "ally/image/menu/3e50e509ab82445a83f1330b53b88fbe.jpg"
+        },
+        {
+          "name": "Choco Berry ( โกโก้ฝรั่งเศส + ซอสสตรอเบอร์รี่ + กล้วย )",
+          "description": "🍓🍫 ความเข้มข้นของโกโก้แท้ผสมผสานกับความหวานอมเปรี้ยวของซอสสตรอเบอรี่ ปั่นจนเนียนนุ่ม ดื่มแล้วสดชื่น หอมละมุนทุกคำ ถ้าคุณชอบช็อกโกแลตและสตรอเบอร์รี่ รับรองว่าต้องตกหลุมรัก",
+          "price": 85,
+          "image_local": "ally/image/menu/739e03665e5d4ddcac54ff8a8afe6685.jpg"
+        },
+        {
+          "name": "Berry Biscoff ( สตรอเบอร์รี่ + บิสคอฟ + กล้วย )",
+          "description": "🍓🍪 ละมุน สดชื่นจากสตรอเบอรี่แท้ ผสมกล้วยหอมเนื้อเนียน ท็อปด้วยกลิ่นหอมคาราเมลของคุ้กกี้บิสคอฟ เพิ่มความกรุบกรอบหอมหวานในทุกคำ! เมนูนี้เหมาะทั้งคนชอบความสดชื่นและคนรักของหวานละมุนในแก้วเดียว",
+          "price": 85,
+          "image_local": "ally/image/menu/cfd6830562ac40cba25f734096ef0de6.jpg"
+        },
+        {
+          "name": "Choco Biscoff ( โกโก้ฝรั่งเศส + บิสคอฟ + กล้วย )",
+          "description": "🍪🍫 สัมผัสความเข้มข้นของโกโก้ฝรั่งเศส ผสมผสานกับกล้วยหอมสุดละมุน ตัดด้วยคุ้กกี้บิสคอฟหอมคาราเมล กรุบกรอบ อร่อยสุดๆทุกคำ",
+          "price": 85,
+          "image_local": "ally/image/menu/f8369f7176ff4164b782fa11af71a08f.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:30:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:30:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:30:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:30:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:30:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

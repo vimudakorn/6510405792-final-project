@@ -1,0 +1,406 @@
+{
+  "store_type": "both",
+  "prefix_name": "Dairy Queen ® ม.เกษตร มหาวิทยาลัยเกษตรศาสตร์",
+  "address_prefix": "อาคารจอดรถงามวงศ์วาน1 ตึกเดียวกับไทยพาณิชย์ อยู่ในม.เกษตร ตรงข้ามศูนย์หนังสือมมหาวิทยาลัยเกษตรศาสตร์ แขวงลาดยาว เขตจตุจักร กรุงเทพ กรุงเทพมหานคร (เยื้องประตู 2 ม.เกษตร)",
+  "latitude_center": 13.842878375995719,
+  "longitude_center": 100.57101652029719,
+  "store_category_names": [
+    "ไอศกรีม",
+    "ของหวาน"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "dairyqueen/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "Mango Soft Serve 2026",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไอศกรีมเค้ก มะม่วง ข้าวเหนียวใบเตย",
+          "description": "ไอศกรีมเค้ก มะม่วง ข้าวเหนียวใบเตย อร่อยถึงเนื้อในด้วย ซอฟต์เสิร์ฟ ราดด้วยซอสมะม่วงพร้อมข้าวเหนียวใบเตยด้านบน ความอร่อยพร้อมเสิร์ฟคุณ ถึงบ้านแล้ววันนี้",
+          "price": 569,
+          "image_local": "dairyqueen/image/menu/a525188439e24e0e9376a9e4b7cc0291.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® มะม่วงข้าวเหนียวใบเตย มะพร้าวอ่อน เข้มข้น คูณ 2",
+          "description": "",
+          "price": 95,
+          "image_local": "dairyqueen/image/menu/3b3fb86fda3d4af2b48cec1aac7a2a47.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® มะม่วงข้าวเหนียวป๊อป มะพร้าวอ่อน เข้มข้น คูณ 2",
+          "description": "",
+          "price": 95,
+          "image_local": "dairyqueen/image/menu/e7e03a6575a540e0b71a52dbea29a4f1.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® มะม่วงอัลมอนด์ บราวนี เข้มข้น คูณ 2",
+          "description": "",
+          "price": 95,
+          "image_local": "dairyqueen/image/menu/465b2e5a23ee40beab819bd2f95b7b09.jpg"
+        },
+        {
+          "name": "ซันเด มะม่วงข้าวเหนียวใบเตย",
+          "description": "",
+          "price": 65,
+          "image_local": "dairyqueen/image/menu/f29bafc237f149eba3940d447b4a3e6c.jpg"
+        },
+        {
+          "name": "ซันเด มะม่วงข้าวเหนียวป๊อป",
+          "description": "",
+          "price": 65,
+          "image_local": "dairyqueen/image/menu/81696e05da3c48788364badb630b1d6d.jpg"
+        },
+        {
+          "name": "ซันเด มะม่วงมะพร้าวอ่อน",
+          "description": "",
+          "price": 65,
+          "image_local": "dairyqueen/image/menu/4da4ad875ea44ca68cc6dec12b471ec3.jpg"
+        },
+        {
+          "name": "ดิลลี่ บาร์ ซอฟต์เสิร์ฟ มะม่วง",
+          "description": "",
+          "price": 45,
+          "image_local": "dairyqueen/image/menu/5bdfe9c601bb440f93293fbac16ddc4c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Monthly Campaign",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไอศกรีมเค้ก สุดคูล",
+          "description": "ไอศกรีมเค้ก สุดคูล ขนาด 6 นิ้ว อร่อยถึงเนื้อในด้วย โอรีโอบลิซซาร์ดและไอศกรีมวานิลลา คั่นกลางด้วยคุกกี้ผสมช็อกโกแลตฟัดจ์ จุใจด้วยการตกแต่งด้วยโอรีโอ ความอร่อยที่พร้อมเสิร์ฟคุณ ถึงบ้านแล้ววันนี้",
+          "price": 359,
+          "image_local": "dairyqueen/image/menu/2c6851e1b32b47b0b655288092976f65.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Happy DQ® Box",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "แฮปปี้ ดีคิว บ็อกซ์ มินต์  ช็อก บราวนี",
+          "description": "แฮปปี้ ดีคิว บ็อกซ์ มินต์  ช็อก บราวนี เริ่มต้นความอร่อยด้วยชั้นด้วยชั้นคุกกี้หนึบหนับ ตามด้วยบลิซซาร์ดรสมินต์เนื้อนุ่มละมุน และปิดท้ายด้วยท็อปปิ้งบราวนี ช็อกโกแลตชิพ และคุกกี้ ราดด้วยซอสช็อกโกแลตฟัดจ์แสุดเข้มข้นถึงใจ พร้อมเสิร์ฟความฟินถึงบ้านคุณแล้ววันนี้!",
+          "price": 129,
+          "image_local": "dairyqueen/image/menu/6fc1e91269ba47bfb2c8baa276458034.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Sundae",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ซันเด ช็อกโกแลต",
+          "description": "ซันเด ช็อกโกแลต",
+          "price": 49,
+          "image_local": "dairyqueen/image/menu/e739b04307d94d8b9fb13cc6090eb317.jpg"
+        },
+        {
+          "name": "ซันเด สตรอว์เบอร์รี่",
+          "description": "ซันเด สตรอว์เบอร์รี่",
+          "price": 49,
+          "image_local": "dairyqueen/image/menu/35e56a870c9843cfafae4399a692b1bb.jpg"
+        },
+        {
+          "name": "ซันเด โอรีโอ",
+          "description": "ซันเด โอรีโอ",
+          "price": 55,
+          "image_local": "dairyqueen/image/menu/5424327cb65e45498ade0fe24b381aab.jpg"
+        },
+        {
+          "name": "ซันเด ช็อก บราวนี",
+          "description": "ซันเด ช็อก บราวนี",
+          "price": 55,
+          "image_local": "dairyqueen/image/menu/a6401e367ec54f24ba48b27126a42347.jpg"
+        },
+        {
+          "name": "ซันเด คาราเมล อัลมอนด์",
+          "description": "ซันเด คาราเมล อัลมอนด์",
+          "price": 55,
+          "image_local": "dairyqueen/image/menu/68b7f208cb73462d8b0323b03f971228.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Blizzard® Ice Cream (ไอศกรีม บลิซซาร์ด®)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® โอรีโอ้®",
+          "description": "ไอศกรีม บลิซซาร์ด® โอรีโอ้®",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/530fdf84426d4f3b9eb3509308d5b799.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® คิทแคท®",
+          "description": "ไอศกรีม บลิซซาร์ด® คิทแคท®",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/cd3e2c3e56c64112838c75302ba331b0.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® มอคค่า อัลมอนด์ฟัดจ์",
+          "description": "ไอศกรีม บลิซซาร์ด® มอคค่า อัลมอนด์ฟัดจ์",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/93b15a0ec99242168b6dce22af5a278b.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® สตรอเบอร์รี่",
+          "description": "ไอศกรีม บลิซซาร์ด® สตรอเบอร์รี่",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/07e4e344c02d4a94bb2443e96f54e5a5.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® ช็อคโกแลต บราวนี่",
+          "description": "ไอศกรีม บลิซซาร์ด® ช็อคโกแลต บราวนี่",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/5fe6d425d1aa410fa57454a34115944e.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® สตรอเบอร์รี่ ซูเปอร์ เรนโบว์ ไซส์ XL",
+          "description": "ไอศกรีม บลิซซาร์ด® สตรอเบอร์รี่ ซูเปอร์ เรนโบว์ ไซส์ XL",
+          "price": 259,
+          "image_local": "dairyqueen/image/menu/4c36c64461ee4c49a2b52c0dbd537e47.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ โอริโอ้ ชาเขียว ไซส์ XL",
+          "description": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ โอริโอ้ ชาเขียว ไซส์ XL",
+          "price": 259,
+          "image_local": "dairyqueen/image/menu/4f60ad9ab6664a3a8baa3af0179f9ca3.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ สตรอเบอร์รี่ โอรีโอ้ ไซส์ XL",
+          "description": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ สตรอเบอร์รี่ โอรีโอ้ ไซส์ XL",
+          "price": 259,
+          "image_local": "dairyqueen/image/menu/ba2b949ebf564092aba04ee7709ae0e8.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ โอรีโอ้ ไซส์ XL",
+          "description": "ไอศกรีม บลิซซาร์ด® ซูเปอร์ โอรีโอ้ ไซส์ XL",
+          "price": 259,
+          "image_local": "dairyqueen/image/menu/88a93781b01f45fb9de8be9cec178da7.jpg"
+        },
+        {
+          "name": "ไอศกรีม บลิซซาร์ด® มินต์ ช็อกชิพ",
+          "description": "บลิซซาร์ด  มินต์ ช็อกชิพ ผสมผสานระหว่างซอฟต์เสิร์ฟรสมินต์กับช็อกโกแลตชิพและช็อกโกแลตฟักจ์ เข้ากันอย่างลงตัว ความอร่อยพร้อมเสิร์ฟถึงมือคุณแล้ววันนี้!",
+          "price": 85,
+          "image_local": "dairyqueen/image/menu/31281d4354e64df9b7a39f15b89cb11f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Ice Cream Cake (ไอศกรีมเค้ก)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไอศกรีมเค้ก แฮปปี้เบิร์ดเดย์",
+          "description": "ไอศกรีมเค้กแฮปปี้เบิร์ดเดย์  ขนาด 1200 กรัม อร่อยถึงเนื้อในด้วยไอศกรีมเค้ก ถึง 2 รสชาติ ช็อกโกแลตเข้มข้นกับวานิลลา คั่นกลางความอร่อยด้วยคุกกี้ผสมช็อกโกแลตฟัดจ์ จัดส่งความอร่อยถึงบ้านคุณ",
+          "price": 469,
+          "image_local": "dairyqueen/image/menu/c5c698eb37b74079b6ee2158a4150ad4.jpg"
+        },
+        {
+          "name": "ไอศกรีมเค้ก อัลมอนด์",
+          "description": "ไอศกรีมเค้กหน้าอัลมอนด์ โรยหน้าอัลมอนด์อร่อยทุกคำกับถั่วอัลมอนด์เคี้ยวเพลินเกินห้ามใจ และอร่อยกับไอศกรีมถึง 2 รสชาติ ช็อกโกแลตเข้มข้นกับวานิลลา คั่นกลางความอร่อยด้วยคุกกี้ผสมช็อกโกแลตฟัดจ์",
+          "price": 469,
+          "image_local": "dairyqueen/image/menu/6e47318bd41b49778734d3a96aef2fec.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Beverage (เครื่องดื่ม)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คาราเมล เฟรปเป้",
+          "description": "คาราเมล เฟรปเป้ (ไม่เสิร์ฟวิปครีม เพื่อคุณภาพของเครื่องดื่ม)",
+          "price": 70,
+          "image_local": "dairyqueen/image/menu/9a06b755c9874ac5b91903a7e7b95bc4.jpg"
+        },
+        {
+          "name": "ช็อคโกแลต เฟรปเป้",
+          "description": "ช็อกโกแลต เฟรปเป้ (ไม่เสิร์ฟวิปครีม เพื่อคุณภาพของเครื่องดื่ม)",
+          "price": 70,
+          "image_local": "dairyqueen/image/menu/9894f25a9dce423481b5fb853a210556.jpg"
+        },
+        {
+          "name": "มอคค่า เฟรปเป้",
+          "description": "มอคค่า เฟรปเป้ (ไม่เสิร์ฟวิปครีม เพื่อคุณภาพของเครื่องดื่ม)",
+          "price": 70,
+          "image_local": "dairyqueen/image/menu/cc2f1e0608b046bba59a5de79dee8f51.jpg"
+        },
+        {
+          "name": "คาปูชิโน่ เฟรปเป้",
+          "description": "คาปูชิโน่ เฟรปเป้ (ไม่เสิร์ฟวิปครีม เพื่อคุณภาพของเครื่องดื่ม)",
+          "price": 70,
+          "image_local": "dairyqueen/image/menu/d046b41ad3a14459ad0d27178a267b79.jpg"
+        },
+        {
+          "name": "ชาเขียว เฟรปเป้",
+          "description": "ชาเขียว เฟรปเป้ (ไม่เสิร์ฟวิปครีม เพื่อคุณภาพของเครื่องดื่ม)",
+          "price": 70,
+          "image_local": "dairyqueen/image/menu/977e12ffa2a74a0aa573c23dc35308f9.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Party Set (ชุดปาร์ตี้สุดคุ้ม)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไอศกรีม ดิลลี่ บาร์ และไอศกรีม ดีคิว แซนด์วิช",
+          "description": "ไอศกรีมดิลลี่ บาร์ 4 ชิ้น และ ไอศกรีมดีคิว แซนด์วิช 4 ชิ้น",
+          "price": 199,
+          "image_local": "dairyqueen/image/menu/8f76723fecfc4b0990a497000f736afa.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® ไซส์ S 4 แก้ว",
+          "description": "บลิซซาร์ด® ไซส์ S 4 แก้ว\nรสชาติ:\n1.บลิซซาร์ด® โอรีโอ้®\n2.บลิซซาร์ด® คิทแคท\n3.บลิซซาร์ด® มอคค่า อัลมอนด์ฟัดจ์\n4.บลิซซาร์ด® สตรอเบอร์รี่\n5.บลิซซาร์ด® ช็อคโกแลต บราวนี่",
+          "price": 280,
+          "image_local": "dairyqueen/image/menu/17f4785e63294727b4e055b6b49aa9a5.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® ไซส์ M 4 แก้ว",
+          "description": "บลิซซาร์ด® ไซส์ M 4 แก้ว\nรสชาติ:\n1.บลิซซาร์ด® โอรีโอ้®\n2.บลิซซาร์ด® คิทแคท\n3.บลิซซาร์ด® มอคค่า อัลมอนด์ฟัดจ์\n4.บลิซซาร์ด® สตรอเบอร์รี่\n5.บลิซซาร์ด® ช็อคโกแลต บราวนี่",
+          "price": 340,
+          "image_local": "dairyqueen/image/menu/ab486e04fc70424ea02c2a3a4c144e76.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® ซูเปอร์ ไซส์ XL 2 แก้ว",
+          "description": "บลิซซาร์ด® ซูเปอร์ ไซส์ XL 2 แก้ว\nรสชาติ\n1.บลิซซาร์ด® สตรอเบอร์รี่ ซูเปอร์ เรนโบว์ ไซส์ XL\n2.บลิซซาร์ด® ซูเปอร์ โอริโอ้® ชาเขียว ไซส์ XL\n3.บลิซซาร์ด® ซูเปอร์ สตรอเบอร์รี่ โอรีโอ้® ไซส์ XL\n4.บลิซซาร์ด® ซูเปอร์ โอรีโอ้® ไซส์ XL",
+          "price": 518,
+          "image_local": "dairyqueen/image/menu/2cd66331ddaa453fb794c659740a248d.jpg"
+        },
+        {
+          "name": "บลิซซาร์ด® ไซส์ XL 2 แก้ว",
+          "description": "บลิซซาร์ด® ไซส์ XL 2 แก้ว\nรสชาติ:\n1.บลิซซาร์ด® โอรีโอ้®\n2.บลิซซาร์ด® คิทแคท\n3.บลิซซาร์ด® มอคค่า อัลมอนด์ฟัดจ์\n4.บลิซซาร์ด® สตรอเบอร์รี่\n5.บลิซซาร์ด® ช็อคโกแลต บราวนี่",
+          "price": 438,
+          "image_local": "dairyqueen/image/menu/e742967c770143ebada420bb3644ac7a.jpg"
+        },
+        {
+          "name": "ไอศกรีมดิลลี่ บาร์ 8 ชิ้น",
+          "description": "",
+          "price": 199,
+          "image_local": "dairyqueen/image/menu/d7c84e4580b54368854b77a26de6c8ea.jpg"
+        },
+        {
+          "name": "ไอศกรีมดีคิว แซนด์วิช 8 ชิ้น",
+          "description": "",
+          "price": 199,
+          "image_local": "dairyqueen/image/menu/24d3c6e9b7424ed982bc495c34067ce3.jpg"
+        },
+        {
+          "name": "ไอศกรีมดิลลี่ บาร์ 4 ชิ้น",
+          "description": "",
+          "price": 119,
+          "image_local": "dairyqueen/image/menu/234522ae827441a1b09ccc9106375e5a.jpg"
+        },
+        {
+          "name": "DQ sandwich 4 pcs",
+          "description": "",
+          "price": 119,
+          "image_local": "dairyqueen/image/menu/5d3cf3673af1476096f19b943a59323f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Hotdog (ฮอทดอก)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ชีสดอก",
+          "description": "ฮอทดอก อุ่นร้อน โปะแผ่นชีสร้อนๆบนไส้กรอก ให้ความมัน นุ่มละมุน",
+          "price": 50,
+          "image_local": "dairyqueen/image/menu/2ba54d2dda204c7aa29606290d3896cd.jpg"
+        },
+        {
+          "name": "ชีส และ ชิลลี่ดอก",
+          "description": "ฮอทดอก อุ่นร้อน แสนอร่อยจากไส้กรอกคุณภาพดี โปะด้วยชีสแสนอร่อยและราดด้วยซอสไก่ชิลลี่ ส่งตรงจากเมกซิโก ให้คุณได้ลิ้มลองรสชิฮอทดอกที่อร่อยไม่เหมือนใคร",
+          "price": 65,
+          "image_local": "dairyqueen/image/menu/964a46780aae4de596461e194b4a90b1.jpg"
+        },
+        {
+          "name": "ฮอทดอก",
+          "description": "ฮอทดอก อุ่นร้อน แสนอร่อยจากไส้กรอกคุณภาพดี เหมาะสำหรับคลายความหิวได้ทุกมื้อ",
+          "price": 40,
+          "image_local": "dairyqueen/image/menu/a3b3f7edebca4970befd94e3e24a6a45.jpg"
+        },
+        {
+          "name": "ชิลลี่ดอก",
+          "description": "ฮอทดอก อุ่นร้อน มาพร้อมซอสไก่ชิลลี่ ส่งตรงจากเมกซิโก เพิ่มความอร่อยให้กับฮอทดอกมากขึ้น ด้วยเครื่องเทศและเนื้อไก่เต็มๆคำ",
+          "price": 50,
+          "image_local": "dairyqueen/image/menu/784040422e5c4a17a915de7ad6385335.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Other (อื่นๆ)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เทียน",
+          "description": "เพิ่มสีสันให้กับเค้กวันเกิดด้วยเทียนหลากสี (24 เล่มใน 1 กล่อง)",
+          "price": 17,
+          "image_local": "dairyqueen/image/menu/e3d8a128b1534680a2fb01620f4ae407.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T18:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 3.6390374331550803
+}

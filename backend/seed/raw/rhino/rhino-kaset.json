@@ -1,0 +1,489 @@
+{
+  "store_type": "both",
+  "prefix_name": "Rhino Espresso อาคารจอดรถงามวงศ์วาน 2 ม.เกษตร",
+  "address_prefix": "ซอยจันทรสถิตย์, ลาดยาว, กรุงเทพมหานคร, 10900, ประเทศไทย กรุงเทพมหานคร (อาคารจอดรถงามวงศ์วาน 2 มหาวิทยาลัยเกษตรศาสตร์ ติดกับธนาคารกรุงเทพ)",
+  "latitude_center": 13.843598263964584,
+  "longitude_center": 100.56951057561062,
+  "store_category_names": [
+    "ร้านกาแฟ/ชา",
+    "เบเกอรี/เค้ก",
+    "เครื่องดื่ม/น้ำผลไม้"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "rhino/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "โปรโมชั่นประจำวันที่20ถึง1ของเดือน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เซตแรดจัดเต็ม! 3 แก้ว 199.-(เอสเพรสโซ่เย็น) ประหยัด 26.-",
+          "description": "",
+          "price": 199,
+          "image_local": "rhino/image/menu/ddfa4492d5974f849f435ccf5b6cd77c.jpg"
+        },
+        {
+          "name": "เซตแรดจัดเต็ม! 3 แก้ว 155.-(ชาไทยเย็น) ประหยัด25.-",
+          "description": "",
+          "price": 155,
+          "image_local": "rhino/image/menu/5004b47de140410c9ef5b40dd3cf766c.jpg"
+        },
+        {
+          "name": "เซตแรดจัดเต็ม! 3 แก้ว 170.-(ชาเขียวเย็น) ประหยัด25.-",
+          "description": "",
+          "price": 170,
+          "image_local": "rhino/image/menu/8d344f1e33644341a2f4b63050cfc793.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Coffee",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คาราเมลมัคคีอาโต้",
+          "description": "สายหวานแบบเข้มข้นต้องลอง แนะนำให้แยกชั้นตามรูปนะคะ ราดด้วยซอสคาราเมลหวานๆ",
+          "price": 75,
+          "image_local": "rhino/image/menu/abfe285ccdd5413488e271e216ee618f.jpg"
+        },
+        {
+          "name": "คาปูชิโน",
+          "description": "สายหัดกินกาแฟต้องคาปูชิโน่ มีความเข้มแต่ยังมีความอ่อนอยู่",
+          "price": 65,
+          "image_local": "rhino/image/menu/295efd7bff4d4defb03e56b147f9fe37.jpg"
+        },
+        {
+          "name": "มอคค่า มิ้นท์",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/c06c966043014ceba8cbc20716c0b4aa.jpg"
+        },
+        {
+          "name": "เอสเพรสโซเย็น",
+          "description": "เอสเพรสโซ่ เข้มข้น",
+          "price": 70,
+          "image_local": "rhino/image/menu/75682ab53f1d4b549ff701d6fc723fa7.jpg"
+        },
+        {
+          "name": "ลาเต้ เย็น",
+          "description": "ลาเต้ เหมาะสำหรับคนกินกาแฟง่ายๆเข้มข้นแบบกลางละมุนๆไม่เข้มจนเกินไป",
+          "price": 65,
+          "image_local": "rhino/image/menu/4f15e513b1ee4af5891e170bf8ae2445.jpg"
+        },
+        {
+          "name": "มอคค่า เย็น",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/133e30c7486d4282a6ef5c244c3abe49.jpg"
+        },
+        {
+          "name": "สตอเบอรี่ ลาเต้",
+          "description": "เมนูนี้ จะเป็นนมสดสตอเบอรี่ราดด้วยช็อตกาแฟ1ช็อต^^  ถ้าลูกค้าชอบทานกาแฟเข้มอีกแนะนำเพิ่มช็อตนะคะ",
+          "price": 75,
+          "image_local": "rhino/image/menu/17dadc354f9a4be68f34312e975b6bae.jpg"
+        },
+        {
+          "name": "อเมริกาโน่",
+          "description": "สายดาร์ก ต้องกาแฟดำเข้มข้น",
+          "price": 70,
+          "image_local": "rhino/image/menu/f32a6de689864321af567123e5e7ee0a.jpg"
+        },
+        {
+          "name": "ไรท์โน่ คอฟฟี่ มิลด์",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/abf0f8e6647548c39a0bbe056c0c96ee.jpg"
+        },
+        {
+          "name": "บรานอฟฟี่ ลาเต้",
+          "description": "ราคานี้ไม่มีวิปครีมค่ะ",
+          "price": 75,
+          "image_local": "rhino/image/menu/f19aa7d84c0e425593c31801e271050f.jpg"
+        },
+        {
+          "name": "กาแฟเนยถั่ว",
+          "description": "เมนูนี้ก็ฮิตติดท็อปเท็น",
+          "price": 75,
+          "image_local": "rhino/image/menu/7e0687d99eba4bf08b9f98294c6b1bff.jpg"
+        },
+        {
+          "name": "ออเรนจีนิค ช็อตเย็น",
+          "description": "HOT💥",
+          "price": 75,
+          "image_local": "rhino/image/menu/2d4f99c313104885bd485a878c0af170.jpg"
+        },
+        {
+          "name": "ไวท์มอล ลาเต้",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/2e527b6401594773a0f4247ebfc258ff.jpg"
+        },
+        {
+          "name": "มอคค่า คุกกี้",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/617e5e6d9e7149599210af34e40b66a0.jpg"
+        },
+        {
+          "name": "เลม่อนฮั่นนี่ช็อต",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/96f22a82e3274027ab1207db139310b7.jpg"
+        },
+        {
+          "name": "มิลด์ คอฟช็อต",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/6169b381fcab491a99356e310355c750.jpg"
+        },
+        {
+          "name": "ไวโอเล็ท โคโค ไรท์โน่",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/0407af0a915a46c98f2b9d7560e463fa.jpg"
+        },
+        {
+          "name": "น้ำช่อดอกมะพร้าวน้ำหอม100%+เพรสโซ่",
+          "description": "💥",
+          "price": 80,
+          "image_local": "rhino/image/menu/3b5933ed50254a1fa64e7dc6c0d81eec.jpg"
+        },
+        {
+          "name": "เอสเพรสโซคาราเมลปั่น",
+          "description": "เมนูTOP10",
+          "price": 80,
+          "image_local": "rhino/image/menu/8f5cb3c717fd49ad97f348fd54ceff37.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Tea",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ชานมสด",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/2699bb192f94459686862cab045cd6d5.jpg"
+        },
+        {
+          "name": "ชาเขียว เย็น",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/aeb45e455c14497d85ad01d5f7fe1294.jpg"
+        },
+        {
+          "name": "ชาชีลอน",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/725601a92b5145b5bb40c3a7df02fdc7.jpg"
+        },
+        {
+          "name": "ชามะนาว",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/21bb279b5c7e4c8b9f38099f79454fe7.jpg"
+        },
+        {
+          "name": "ชาเขียวมัจฉะ",
+          "description": "",
+          "price": 80,
+          "image_local": "rhino/image/menu/f3b749c3c19d48cd8d0081fb2efff169.jpg"
+        },
+        {
+          "name": "ชาเขียวมะนาวน้ำผึ้ง",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/e3a0bc6e0e1542ad89ba15fe2bd6efab.jpg"
+        },
+        {
+          "name": "ชาพีช",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/ebdd19703095415292265ac5dc62d033.jpg"
+        },
+        {
+          "name": "คุโระมิทสึ เออเกรย์",
+          "description": "",
+          "price": 70,
+          "image_local": "rhino/image/menu/3aa15d0a85b94afaba753d8d73e38f01.jpg"
+        },
+        {
+          "name": "เพียวมัทฉะ",
+          "description": "",
+          "price": 80,
+          "image_local": "rhino/image/menu/8349610c4587483aabe90d02b228d45a.jpg"
+        },
+        {
+          "name": "มัทฉะมะนาวน้ำผึ้ง",
+          "description": "",
+          "price": 80
+        },
+        {
+          "name": "โคโคนัทมัทฉะ",
+          "description": "",
+          "price": 85,
+          "image_local": "rhino/image/menu/18581464b0d7441c84abaa39d6af7248.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "CHOCOLATE&MILK",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "นมสด คาราเมล",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/f97873726ad44d8e9210f26c29eb5939.jpg"
+        },
+        {
+          "name": "โกโก้ เย็น",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/76791fc2880a4293bd84db03a3d4fe25.jpg"
+        },
+        {
+          "name": "ไวท์มอลนมสด",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/4823ca7e29a744399cdd8b964fcd12cb.jpg"
+        },
+        {
+          "name": "ชอคโกแลต ลาเต้ มิ้นท์",
+          "description": "",
+          "price": 70,
+          "image_local": "rhino/image/menu/13052bbe36384e8d90d123908c734cec.jpg"
+        },
+        {
+          "name": "มาชเมลโล่ อะโกโก้",
+          "description": "",
+          "price": 70,
+          "image_local": "rhino/image/menu/22f09c1f2c284817bee0c09023c25e1b.jpg"
+        },
+        {
+          "name": "นูเทลล่า ดาร์กช็อค",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/a03b3df9ce664ee3bb2855bd64594203.jpg"
+        },
+        {
+          "name": "คุกกี้แอนด์ครีม",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/52417f70fd6e41578ebb22a8224ce0c8.jpg"
+        },
+        {
+          "name": "โกโก้คุกกี้",
+          "description": "",
+          "price": 70,
+          "image_local": "rhino/image/menu/083e501e92ab4422a07a0c521feb2c70.jpg"
+        },
+        {
+          "name": "ไวท์ช็อกโกแลต",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/4696dbd3a714457abb6d8e52bead9b39.jpg"
+        },
+        {
+          "name": "ไวท์ช็อคโกแลต  คอนเฟลก ปั่น",
+          "description": "เมนูTOP10",
+          "price": 75,
+          "image_local": "rhino/image/menu/8021a72c003d41d2a903d02f41490ce8.jpg"
+        },
+        {
+          "name": "นมชมพูสูตรพิเศษ",
+          "description": "",
+          "price": 60,
+          "image_local": "rhino/image/menu/0029f989d9fa4e8faf16f2b9aee4d29d.jpg"
+        },
+        {
+          "name": "ช็อกโกแลตดูไบ",
+          "description": "",
+          "price": 80,
+          "image_local": "rhino/image/menu/035420b17df5474f81d57893cfd6c582.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Rhino Fizzy& Smoothie",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "สมุทตี้",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/08a74d9a4dbc4cbaa18bec412fb3f8ee.jpg"
+        },
+        {
+          "name": "อิตาเลียน โซดา",
+          "description": "",
+          "price": 65,
+          "image_local": "rhino/image/menu/9a9388da60d249398d2b33724e2d2559.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Orange Juice /น้ำส้มคั้นสด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำส้มคั้นสดขวดกลม 215ml",
+          "description": "",
+          "price": 32,
+          "image_local": "rhino/image/menu/19fa73f1fe4b480f8ea03986dbd98d79.jpg"
+        },
+        {
+          "name": "น้ำส้มคั้นสดขวดใหญ่ 1 ลิตร",
+          "description": "",
+          "price": 135,
+          "image_local": "rhino/image/menu/3e769a0d60f941eb9c6321a106435007.jpg"
+        },
+        {
+          "name": "น้ำผึ้ง100%",
+          "description": "น้ำผึ้งแท้จากธรรมชาติซื้อเป็นของขวัญของฝากได้นะคะ",
+          "price": 199,
+          "image_local": "rhino/image/menu/172e9b15bee14ffe9de9dd479351932a.jpg"
+        },
+        {
+          "name": "น้ำดื่มน้ำแร่",
+          "description": "",
+          "price": 20,
+          "image_local": "rhino/image/menu/dce284f8233a49868b28a816928626c2.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Bakery/ เบเกอรี่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คุ้กกี้สิงคโปร์",
+          "description": "",
+          "price": 75,
+          "image_local": "rhino/image/menu/30ad3f58c3294420bf7fca3c39a6b9bb.jpg"
+        },
+        {
+          "name": "ขนมเปี๊ยะจิ๋ว(ไส้ถั่วอบเทียน)",
+          "description": "",
+          "price": 45,
+          "image_local": "rhino/image/menu/8d31a68a6ac449eeb4dda3a9c25dc4bf.jpg"
+        },
+        {
+          "name": "ป๊อปคอร์นRhino",
+          "description": "",
+          "price": 79,
+          "image_local": "rhino/image/menu/861bd3830c2a4717b1fc8c37b8a1110c.jpg"
+        },
+        {
+          "name": "บราวนี่",
+          "description": "",
+          "price": 55,
+          "image_local": "rhino/image/menu/616b4b4e1a3c4887b6f7b958bc270759.jpg"
+        },
+        {
+          "name": "เค้กเฮดเวลเวด",
+          "description": "",
+          "price": 79,
+          "image_local": "rhino/image/menu/c3e3ff5646514821979e02b5163691b6.jpg"
+        },
+        {
+          "name": "เค้กทิรามิสุ",
+          "description": "",
+          "price": 79,
+          "image_local": "rhino/image/menu/a17ed344a4c642ffaa52175b22cbb8ae.jpg"
+        },
+        {
+          "name": "น้ำดื่มน้ำแร่",
+          "description": "",
+          "price": 20,
+          "image_local": "rhino/image/menu/dce284f8233a49868b28a816928626c2.jpg"
+        },
+        {
+          "name": "ชิพฟอนเผือก",
+          "description": "",
+          "price": 29,
+          "image_local": "rhino/image/menu/6d074cf7b744443383f6f6bddb4a1ea8.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมล็ดกาแฟRhino",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "อาราบิก้า100%(คั่วเข้ม)",
+          "description": "เมล็ดกาแฟอาราบิก้า100%เข้มเข้มๅถุงขนาด500กรัม",
+          "price": 300,
+          "image_local": "rhino/image/menu/6a09540ec5524f2591b05ad3a1dd125c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "แก้วRhino",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "สั่งซื้อแก้วสามารถรับเครื่องดื่มฟรีได้ 1 เมนูใส่ไปในแก้วได้เลย ลูกค้าสามารถ พิมพ์ เครื่องดื่มที่ไปรับ ได้เลยค่ะ",
+          "description": "หมดค่ะ",
+          "price": 199,
+          "image_local": "rhino/image/menu/01d659dcf61141d0bc0dd3db1fc6ec3d.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T06:30:00+07:00",
+      "close_time": "1970-01-01T17:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 3.5759493670886076
+}

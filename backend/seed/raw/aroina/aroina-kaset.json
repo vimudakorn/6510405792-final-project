@@ -1,0 +1,275 @@
+{
+  "store_type": "both",
+  "prefix_name": "อร่อยนะ บอกเลยย (ฮาลาล) โรงอาหาร วนศาสตร์",
+  "address_prefix": "50, พหลโยธิน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (โรงอาหารวนศาสตร์ ร้าน8)",
+  "latitude_center": 13.845886691505088,
+  "longitude_center": 100.57325044942314,
+  "store_category_names": [
+    "อาหารมุสลิม/ฮาลาล"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "aroina/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "เมนูพิเศษประจำอาทิตย์",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คะน้าปลากระป๋อง (ราดข้าว)",
+          "description": "",
+          "price": 75,
+          "image_local": "aroina/image/menu/09c89c9b867f4bbd8d767c7974b348ce.jpg"
+        },
+        {
+          "name": "เครื่องในทอดกระเทียม (ราดข้าว)",
+          "description": "หัวใจ ตับไก่",
+          "price": 80,
+          "image_local": "aroina/image/menu/9d8c45e9ecf247cbb9be51955dce93b5.jpg"
+        },
+        {
+          "name": "ผัดพริกแกงปลาดุกกรอบ (ราดข้าว)",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/546e5e7809d0417599383f5f3c11e396.jpg"
+        },
+        {
+          "name": "กระเพาเครื่องในไก่ (ราดข้าว)",
+          "description": "หัวใจ ตับไก่",
+          "price": 80,
+          "image_local": "aroina/image/menu/37836defe4434be6a122bf2ca8762c56.jpg"
+        },
+        {
+          "name": "ผัดพริกแกงไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/41fecc70c55a4e89bf712064983f0786.jpg"
+        },
+        {
+          "name": "ผัดพริกแกงไก่กรอบ",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/e3e0c74c38ae4b038a23bb92cc1ee0e9.jpg"
+        },
+        {
+          "name": "ผัดพริกหยวกไก่",
+          "description": "",
+          "price": 75,
+          "image_local": "aroina/image/menu/4c7d0884f92943ddb9a7dfbc3a2a00d1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "อาหารจานด่วน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "จายาขี้เมากุ้ง",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/ed4d385212374308b770e582065f0415.jpg"
+        },
+        {
+          "name": "เตี๋ยวคั่วไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/0b05d44d2f6447dc80949885da3f8ac9.jpg"
+        },
+        {
+          "name": "จายาขี้เมาไก่",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/524cdf3315764fc99a8cd37f27da21d8.jpg"
+        },
+        {
+          "name": "กระเพาเนื้อตุ๋น (ราดข้าว)",
+          "description": "ใส่เนื้อตุ๋น 60 กรัม\nหน้าร้าน ราคา 55 บาท",
+          "price": 80,
+          "image_local": "aroina/image/menu/5407c6f85cf140db982c101f197a8f7c.jpg"
+        },
+        {
+          "name": "ข้าวผัดต้มยำกุ้ง",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/3cba56e109a34c01a90cbe4d97056d7e.jpg"
+        },
+        {
+          "name": "ข้าวผัดต้มยำไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/d441f8e2185641789c565f3505214971.jpg"
+        },
+        {
+          "name": "ข้าวผัดต้มยำเนื้อ",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/1c2e2557f0514696b13084b2ba10ad70.jpg"
+        },
+        {
+          "name": "จายาขี้เมาเนื้อ",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/9a38b8d3dbb84ae3acd4ffdd97ca43ad.jpg"
+        },
+        {
+          "name": "ข้าวผัดต้มยำไก่กรอบ",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/b44ca82aeb014bf1aa39b2e09eb84abd.jpg"
+        },
+        {
+          "name": "ผัดซีอิ้วกุ้ง",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/ed43d04dab0740ada302a9547e6c71bb.jpg"
+        },
+        {
+          "name": "ผัดซีอิ้วเนื้อ",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/96dedede283f4a80b93110bc4ffa6be5.jpg"
+        },
+        {
+          "name": "ผัดซีอิ้วไก่",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/578528ea9cc04e5d97f67d1dad0d394f.jpg"
+        },
+        {
+          "name": "กระเพาปลากระป๋อง",
+          "description": "",
+          "price": 75,
+          "image_local": "aroina/image/menu/6c8a93ce7a8b4760901037b803b09c9e.jpg"
+        },
+        {
+          "name": "ข้าวผัดเนื้อ",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/0eeda40364a9435797e5915fbefcac01.jpg"
+        },
+        {
+          "name": "ข้าวผัดไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/f67a56b11267422fa18873660ceb7545.jpg"
+        },
+        {
+          "name": "ข้าวผัดกุ้ง",
+          "description": "",
+          "price": 85,
+          "image_local": "aroina/image/menu/25f29a0a8d3b47e8984da7c1bf81378f.jpg"
+        },
+        {
+          "name": "ผัดกล่ำปีกุ้ง (ใส่พริก) ราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "aroina/image/menu/f4850801a8c24c2595bf14f7e192be62.jpg"
+        },
+        {
+          "name": "ข้าวไข่ขยี้กุ้ง",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/15e3d35f3ec548129214f2a4e9c6e3fd.jpg"
+        },
+        {
+          "name": "กระเพาไก่กรอบ+ไข่ดาว",
+          "description": "",
+          "price": 93,
+          "image_local": "aroina/image/menu/bd9183ede461429facfcb244785d149f.jpg"
+        },
+        {
+          "name": "กระเพาไก่ (ราดข้าว)",
+          "description": "",
+          "price": 80,
+          "image_local": "aroina/image/menu/4ede39608d984d8d978f51c155055eb9.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ก๋วยเตี๋ยว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวเนื้อตุ๋น (ชิมก่อนปรุง)",
+          "description": "เนื้อตุ๋น ผัก ลูกชิ้น",
+          "price": 85,
+          "image_local": "aroina/image/menu/186df4abdc2a4d0b946a4c3aaf24dea5.jpg"
+        },
+        {
+          "name": "เกาเหลาเนื้อตุ๋น",
+          "description": "เนื้อตุ๋น ลูกชิ้น ผัก",
+          "price": 95,
+          "image_local": "aroina/image/menu/e3bcbc9d586b4ff4afe20aa4af823804.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูทอด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไก่เชียงทอด (1ชิ้น)",
+          "description": "",
+          "price": 25,
+          "image_local": "aroina/image/menu/25b223a19faa465baf32935bc62f1864.jpg"
+        },
+        {
+          "name": "ไข่ดาว",
+          "description": "",
+          "price": 15,
+          "image_local": "aroina/image/menu/d29e551c831e4499af8fd164f2b88eb4.jpg"
+        },
+        {
+          "name": "ไข่เจียว",
+          "description": "",
+          "price": 20,
+          "image_local": "aroina/image/menu/12c61f205e184cef9e7f9421120eab7c.jpg"
+        },
+        {
+          "name": "ดับเบิ้ลไข่ดาว",
+          "description": "",
+          "price": 30,
+          "image_local": "aroina/image/menu/5e25f934f2b34c9cb8d13bbdeb169935.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T19:00:00+07:00",
+      "close_time": "1970-01-01T23:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T19:00:00+07:00",
+      "close_time": "1970-01-01T23:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T19:00:00+07:00",
+      "close_time": "1970-01-01T23:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T19:00:00+07:00",
+      "close_time": "1970-01-01T23:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T19:00:00+07:00",
+      "close_time": "1970-01-01T23:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

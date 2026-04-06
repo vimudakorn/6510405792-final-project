@@ -1,0 +1,214 @@
+{
+  "store_type": "both",
+  "prefix_name": "ร้านกัลปพฤษณ์ ร้านที่ 9 ร้านกัลปพฤษณ์ ร้านที่ 9 -",
+  "address_prefix": "50 ถ.งามวงศ์วาน , - ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ร้านกัลปพฤษณ์ ร้านที่ 9)",
+  "latitude_center": 13.846006005731308,
+  "longitude_center": 100.57303072884679,
+  "store_category_names": [
+    "อาหารจานเดียว"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "number9/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ข้าวยำไก่แซ่บ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวยำไก่แซ่บ",
+          "description": "",
+          "price": 80,
+          "image_local": "number9/image/menu/a59ffde54baf4b4b86a8f2c03a908137.jpg"
+        },
+        {
+          "name": "ข้าวยำไก่ย่าง",
+          "description": "",
+          "price": 75,
+          "image_local": "number9/image/menu/58459f7c244e46f5be4df6d7c6f1c2c4.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวไก่ย่าง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไก่ย่าง",
+          "description": "ข้าวไก่แซ่บ",
+          "price": 75,
+          "image_local": "number9/image/menu/ebab1611c2d14ba690394c49daf863cd.jpg"
+        },
+        {
+          "name": "ไก่ย่างเทริยากิ",
+          "description": "",
+          "price": 75,
+          "image_local": "number9/image/menu/16bf9c72be1b45aeb950677b4104a378.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "อื่น ๆ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัดฉ่าหมูสับ",
+          "description": "ผัดฉ่าหมูสับ",
+          "price": 70,
+          "image_local": "number9/image/menu/12590698f7bc45f3a0240a696168bb61.jpg"
+        },
+        {
+          "name": "ผัดวุ้นเส้น",
+          "description": "ผัดวุ้นเส้น",
+          "price": 70,
+          "image_local": "number9/image/menu/83249deb774c47f0988db129340dcd84.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวคลุกกะปิ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวคลุกกะปิ",
+          "description": "ไก่หวานแทนหมูหวาน",
+          "price": 75,
+          "image_local": "number9/image/menu/1309758616ef4ea8bc44b22ff1639837.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวมันไก่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวมันไก่ต้ม",
+          "description": "",
+          "price": 75,
+          "image_local": "number9/image/menu/86a31d5b9aa845c8a03d2bbefa3f64b5.jpg"
+        },
+        {
+          "name": "ข้าวมันไก่ทอด",
+          "description": "",
+          "price": 75,
+          "image_local": "number9/image/menu/72f10366576448e887c84a3e917dda7f.jpg"
+        },
+        {
+          "name": "ข้าวมันไก่ทอดผสมไก่ต้ม",
+          "description": "ข้าวมันไก่ต้มผสมไก่ทอด",
+          "price": 95,
+          "image_local": "number9/image/menu/a40a1d13da334674a875c9195ee75579.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวขาหมู",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวขาหมู",
+          "description": "",
+          "price": 85,
+          "image_local": "number9/image/menu/60c1286fa9b94bdbbe548f870544ef56.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวคอหมูย่าง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวคอหมูย่าง",
+          "description": "",
+          "price": 85,
+          "image_local": "number9/image/menu/6434d9d95e284121ae5d7b8ea76e5e3f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวหน้าลาบหมู",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวหน้าลาบหมู",
+          "description": "",
+          "price": 80,
+          "image_local": "number9/image/menu/0c74312ee89d463198036ae912cc141b.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวซอยไก่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวซอยไก่",
+          "description": "",
+          "price": 75,
+          "image_local": "number9/image/menu/03fb309239394cad8bbff5d7cec6f11e.jpg"
+        },
+        {
+          "name": "ข้าวเปล่า",
+          "description": "",
+          "price": 15,
+          "image_local": "number9/image/menu/a0009999a4214d039cccf3cd73a48b75.jpg"
+        },
+        {
+          "name": "ไข่ต้มตานี",
+          "description": "หนึ่งฟอง",
+          "price": 15,
+          "image_local": "number9/image/menu/36ffac13c54e405389e35c8c8d56b8f5.jpg"
+        },
+        {
+          "name": "ไข่ดาว",
+          "description": "",
+          "price": 15,
+          "image_local": "number9/image/menu/6dee097a643443bf9e7f04f86bf0abeb.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T08:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T08:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T08:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T08:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T08:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

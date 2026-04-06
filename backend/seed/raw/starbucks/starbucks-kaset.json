@@ -1,0 +1,374 @@
+{
+  "store_type": "both",
+  "prefix_name": "Starbucks - ม.เกษตรศาสตร์",
+  "address_prefix": "50, ซอยสุวรรณวาจกกสิกิจ ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ตึกสุวรรณวาจกกสิกิจ คณะวิทยาศาสตร์ มหาลัยเกษตรศาสตร์)",
+  "latitude_center": 13.8457225,
+  "longitude_center": 100.5723757,
+  "store_category_names": ["ร้านกาแฟ"],
+  "open_hours_profile": "lunch_dinner_peak",
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T21:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T21:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T21:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T21:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T21:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    }
+  ],
+  "store_image_local": "starbucks/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_avg_stars": 4.4,
+  "review_probability": 0.7,
+  "menus": [
+    {
+      "topic": "Exclusive Menu",
+      "food_category_name": "เครื่องดื่ม",
+      "items": [
+        {
+          "name": "Salted Creamy Pure Matcha Latte",
+          "description": "การผสมผสานของเพียวมัทฉะลาเต้เข้มข้น ท็อปด้วยครีมโฟมซอลท์เท็ดคาราเมลเพิ่มหอมหวานและเค็มจากซอลท์เท็ด คาราเมล ตกแต่งด้วยผงมัทฉะ (การแยกชั้นของเครื่องดื่มอาจมีโอกาสแตกต่างจากภาพถ่าย เนื่องด้วยระยะเวลาในการจัดส่งสินค้า)",
+          "price": 180,
+          "image_local": "starbucks/image/menus/salted-creamy-pure-matcha-latte.jpg",
+          "attributes": [
+            {
+              "topic": "Size Pick",
+              "is_required": true,
+              "is_multiple": false,
+              "selected_count": 1,
+              "values": [
+                {
+                  "topic": "Grand (16 ออนซ์)",
+                  "price": 0
+                }
+              ]
+            },
+            {
+              "topic": "Espresso Shot",
+              "is_required": false,
+              "is_multiple": true,
+              "selected_count": 2,
+              "values": [
+                {
+                  "topic": "Add Espresso",
+                  "price": 20
+                },
+                {
+                  "topic": "Add Espresso 2 Shots",
+                  "price": 40
+                },
+                {
+                  "topic": "Add Espresso 3 Shots",
+                  "price": 60
+                },
+                {
+                  "topic": "Add Espresso 4 Shots",
+                  "price": 80
+                },
+                {
+                  "topic": "Add Decaf",
+                  "price": 20
+                },
+                {
+                  "topic": "Add Decaf 2 Shots",
+                  "price": 40
+                },
+                {
+                  "topic": "Add Decaf 3 Shots",
+                  "price": 60
+                },
+                {
+                  "topic": "Add Decaf 4 Shots",
+                  "price": 80
+                }
+              ]
+            },
+            {
+              "topic": "Milk",
+              "is_required": false,
+              "is_multiple": true,
+              "selected_count": 1,
+              "values": [
+                {
+                  "topic": "Almondmilk",
+                  "price": 25
+                },
+                {
+                  "topic": "Coconutmilk",
+                  "price": 15
+                },
+                {
+                  "topic": "Non-Fat",
+                  "price": 0
+                },
+                {
+                  "topic": "Oatmilk",
+                  "price": 25
+                },
+                {
+                  "topic": "Soy",
+                  "price": 0
+                }
+              ]
+            },
+            {
+              "topic": "Flavor/Syrup",
+              "is_required": false,
+              "is_multiple": true,
+              "selected_count": 2,
+              "values": [
+                {
+                  "topic": "Brown Sugar Syrup",
+                  "price": 15
+                },
+                {
+                  "topic": "Caramel Flavor",
+                  "price": 15
+                },
+                {
+                  "topic": "Hazelnut Flavor",
+                  "price": 15
+                },
+                {
+                  "topic": "Salted Caramel Flavor",
+                  "price": 15
+                },
+                {
+                  "topic": "Vanilla Flavor",
+                  "price": 15
+                }
+              ]
+            },
+            {
+              "topic": "Sweetness",
+              "is_required": false,
+              "is_multiple": true,
+              "selected_count": 1,
+              "values": [
+                {
+                  "topic": "Extra Sweet",
+                  "price": 0
+                },
+                {
+                  "topic": "Less Sweet",
+                  "price": 0
+                },
+                {
+                  "topic": "No Sweet",
+                  "price": 0
+                }
+              ]
+            },
+            {
+              "topic": "Topping",
+              "is_required": false,
+              "is_multiple": true,
+              "selected_count": 2,
+              "values": [
+                {
+                  "topic": "Caramel Sauce",
+                  "price": 15
+                },
+                {
+                  "topic": "Mocha Sauce",
+                  "price": 15
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Espresso",
+      "food_category_name": "เครื่องดื่ม",
+      "items": [
+        {
+          "name": "Caffe Americano",
+          "description": "กาแฟเอสเพรสโซ่เข้มข้นผสมน้ำร้อน",
+          "price": 120,
+          "image_local": "starbucks/image/menus/caffe-americano.jpg"
+        },
+        {
+          "name": "Iced Caffe Americano",
+          "description": "กาแฟเอสเพลสโซ่เข้มข้นผสมน้ำและน้ำแข็ง",
+          "price": 120,
+          "image_local": "starbucks/image/menus/iced-caffe-americano.jpg"
+        },
+        {
+          "name": "Caffe Latte",
+          "description": "กาแฟเอสเพลสโซ่เข้มข้น ผสมนมสดร้อนและฟองนมเล็กน้อย",
+          "price": 130,
+          "image_local": "starbucks/image/menus/caffe-latte.png"
+        },
+        {
+          "name": "Iced Caffe Latte",
+          "description": "กาแฟเอสเพรสโซ่เข้มข้น ผสมนมสดและน้ำแข็ง",
+          "price": 130,
+          "image_local": "starbucks/image/menus/iced-caffe-latte.png"
+        },
+        {
+          "name": "Flat White",
+          "description": "กาแฟเอสเพรสโซ่เข้มข้นจากช็อตริสเทรตโต้เสิร์ฟพร้อมฟองนมเนียนนุ่ม ปิดท้ายด้วยจุดวงกลมสีขาวด้านบนอันเป็นเอกลักษณ์",
+          "price": 145,
+          "image_local": "starbucks/image/menus/flat-white.jpg"
+        },
+        {
+          "name": "Iced Flat White",
+          "description": "กาแฟเอสเพรสโซ่เข้มข้นจากช็อตริสเทรตโต้เสิร์ฟพร้อมฟองนมเนียนนุ่ม ปิดท้ายด้วยจุดวงกลมสีขาวด้านบนอันเป็นเอกลักษณ์",
+          "price": 145,
+          "image_local": "starbucks/image/menus/iced-flat-white.png"
+        }
+      ],
+      "attributes": [
+        {
+          "topic": "Size",
+          "is_required": true,
+          "is_multiple": false,
+          "selected_count": 1,
+          "values": [
+            {
+              "topic": "Tall",
+              "price": 0
+            },
+            {
+              "topic": "Grande",
+              "price": 25
+            },
+            {
+              "topic": "Venti",
+              "price": 45
+            }
+          ]
+        },
+        {
+          "topic": "Sweetness",
+          "is_required": true,
+          "is_multiple": false,
+          "selected_count": 1,
+          "values": [
+            {
+              "topic": "Less Sweet",
+              "price": 0
+            },
+            {
+              "topic": "Standard",
+              "price": 0
+            },
+            {
+              "topic": "Extra Sweet",
+              "price": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Bakery",
+      "food_category_name": "ของหวาน",
+      "items": [
+        {
+          "name": "Japanese Sweet Potato Bun",
+          "description": "ขนมมันหวานญี่ปุ่น",
+          "price": 80,
+          "image_local": "starbucks/image/menus/japanese-sweet-potato-bun.jpg"
+        },
+        {
+          "name": "Soft Chocolate Chip Cookie",
+          "description": "คุกกี้แบบนิ่ม เข้มจากช็อกโกแลตคุณภาพเยี่ยม",
+          "price": 75,
+          "image_local": "starbucks/image/menus/soft-chocolate-chip-cookie.jpg"
+        },
+        {
+          "name": "Glazed Donut",
+          "description": "โดนัทเคลือบน้ำตาลรสชาติหอมหวาน",
+          "price": 40,
+          "image_local": "starbucks/image/menus/grazed-donut.jpg"
+        },
+        {
+          "name": "Banana Oatmeal Muffin",
+          "description": "มัฟฟินกล้วยหอมโอ๊ตมีลเสิร์ฟแบบอุ่นร้อนจะให้รสชาติที่ดีมากยิ่งขึ้น",
+          "price": 75,
+          "image_local": "starbucks/image/menus/banana-oatmeal-muffin.jpg"
+        },
+        {
+          "name": "Banana ChocChip Muffin",
+          "description": "มัฟฟินกล้วยหอมช็อกโกแลตชิกเสิร์ฟแบบอุ่นร้อนจะให้รสชาติที่ดีมากยิ่งขึ้น",
+          "price": 75,
+          "image_local": "starbucks/image/menus/banana-chocship-muffin.jpg"
+        },
+        {
+          "name": "Jumbo Sausage Bite",
+          "description": "พัฟไส้กรอกหมูรมควัน กรอบนอกนุ่มใน",
+          "price": 95,
+          "image_local": "starbucks/image/menus/jumbo-sausage-bite.jpg"
+        },
+        {
+          "name": "Dark Chocolate with Custard Bun",
+          "description": "ขนมปังดาร์คช็อกโกแลตเนยสด สอดไส้คัสตาร์ด",
+          "price": 100,
+          "image_local": "starbucks/image/menus/dark-chocolate-with-custard-bun.jpg"
+        }
+      ],
+      "attributes": [
+        {
+          "topic": "Cutlery",
+          "is_required": false,
+          "is_multiple": true,
+          "selected_count": 1,
+          "values": [
+            {
+              "topic": "Cutlery Set",
+              "price": 0
+            }
+          ]
+        },
+        {
+          "topic": "Warm Up",
+          "is_required": false,
+          "is_multiple": true,
+          "selected_count": 1,
+          "values": [
+            {
+              "topic": "Warm up",
+              "price": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

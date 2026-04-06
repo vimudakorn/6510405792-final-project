@@ -1,0 +1,335 @@
+{
+  "store_type": "both",
+  "prefix_name": "ร้านเบอร์ 8",
+  "address_prefix": "โรงอาหารกลาง1 ร้านเบอร์8 ม.เกษตรศาสตร์ เลขที่50 ซอย ชูชาติกำภู แขวง ลาดยาว เขตจตุจักร กรุงเทพมหานคร ประเทศไทย กรุงเทพมหานคร (โรงอาหารกลาง1 ร้านเบอร์8)",
+  "latitude_center": 13.84876765572054,
+  "longitude_center": 100.56725224480033,
+  "store_category_names": [
+    "อาหารญี่ปุ่น",
+    "อาหารจานเดียว",
+    "ซูชิ"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "number8/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "แกงกะหรี่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้างแกงกะหรี่ไก่ทอด",
+          "description": "ข้างแกงกะหรี่ไก่ทอด+ไข่นุ่ม+ซุปมิโซะ",
+          "price": 99,
+          "image_local": "number8/image/menu/98ce2f34a0fb482fb450b7dd03d45b48.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เนื้อย่าง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวหน้าเนื้อย่าง",
+          "description": "",
+          "price": 119,
+          "image_local": "number8/image/menu/66aa846e551c4e14b851ac3a47524181.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "โอเด้ง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "โอเด้ง(ชุด6ไม้+ไข่ต้ม+ซุป)",
+          "description": "ลูกชิ้นสาหร่าย ลูกชิ้นกุ้ง ฟองเต้าหู้ปลาเห็ด เต้าหู้ชีส ชีสไข่ปลา ปูอัดชีส ปลาแท่ง สาหร่ายไส้ปูอัด\n โรลซีฟู้ด ไข่ต้ม",
+          "price": 99,
+          "image_local": "number8/image/menu/0e7380fb431a4a29b334bcd0940222f3.jpg"
+        },
+        {
+          "name": "โอเด้ง (ชุด8ไม้+ไข่ต้ม+ซุป)",
+          "description": "ลูกชิ้นสาหร่าย ลูกชิ้นกุ้ง ฟองเต้าหู้ปลา\n เห็ด เต้าหู้ชีส ชีสไข่ปลา ปูอัดชีส ปลาแท่ง สาหร่ายไส้ปูอัด\n โรลซีฟู้ด ไข่ต้ม",
+          "price": 129,
+          "image_local": "number8/image/menu/85f7a844af2e418f9125109a950a2da9.jpg"
+        },
+        {
+          "name": "โอเด้ง (ชุด10ไม้+ไข่ต้ม+ซุป)",
+          "description": "ลูกชิ้นสาหร่าย ลูกชิ้นกุ้ง เห็ด เต้าหู้ชีส ชีสไข่ปลา ปูอัดชีส ปลาแท่ง สาหร่ายไส้ปูอัด\n โรลซีฟู้ด ไข่ต้ม",
+          "price": 149,
+          "image_local": "number8/image/menu/6bc32155a60d4362a2aac83e65ea8ee2.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "หมูย่าง/หมูทอด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวหมูย่างไข่นุ่ม",
+          "description": "",
+          "price": 89,
+          "image_local": "number8/image/menu/8a01dc2406b84c988bc86eba088f24ff.jpg"
+        },
+        {
+          "name": "ข้าวหมูย่างเทริยากิ",
+          "description": "",
+          "price": 89,
+          "image_local": "number8/image/menu/27867a4ee1704da1b324a66dfd8f6c6d.jpg"
+        },
+        {
+          "name": "เซตข้าวคัตสึหมูทอดซอสไข่กุ้ง",
+          "description": "หมูทอดทงคัตสึ+มายองเนสไข่กุ้ง",
+          "price": 149,
+          "image_local": "number8/image/menu/42f493625e94461198b70ccb0a7a4a52.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวไก่ย่างเทริยากิ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไก่ย่างเทริยากิ",
+          "description": "ข้าวไก่ย่างเทริยากิ",
+          "price": 89,
+          "image_local": "number8/image/menu/014cd95d0b4d45ce9e185b83146fe47e.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวคัตสึ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไก่คัตสึชีส",
+          "description": "ข้าวไก่คัตสึชีส",
+          "price": 99,
+          "image_local": "number8/image/menu/0e8cbe5adc974dbeaf07fd5e7dd9b7ee.jpg"
+        },
+        {
+          "name": "เซตข้าวคัตสึหมูทอดซอสไข่กุ้ง",
+          "description": "หมูทอดทงคัตสึ+มายองเนสไข่กุ้ง",
+          "price": 149,
+          "image_local": "number8/image/menu/42f493625e94461198b70ccb0a7a4a52.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ราเมนเย็น",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "บะหมี่เย็น",
+          "description": "เส้นราเมนเย็น กุ้ง ปูอัด ไข่ แตงกวาสไลด์ สาหร่าย น้ำซอส",
+          "price": 89,
+          "image_local": "number8/image/menu/30a0b6fd78ef448b8dede47ffe7c6f24.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวไข่นุ่ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวแซลม่อนทามาโงะ",
+          "description": "ไข่เจียวนุ่ม+แซลมอน",
+          "price": 99,
+          "image_local": "number8/image/menu/13a9fc970aa341268312ee6a4607f44b.jpg"
+        },
+        {
+          "name": "ข้าวคานิทามาโงะ",
+          "description": "ข้าวไข่นุ่ม+ปูอัด+สาหร่าย+ซอส",
+          "price": 89,
+          "image_local": "number8/image/menu/5db375a5a07648e8826a3bc17c6d9037.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวคัตสึด้ง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวคัตสึด้ง",
+          "description": "ข้าวหน้าไก่ไข่ตุ๋น",
+          "price": 89,
+          "image_local": "number8/image/menu/6821e7f89fa444d58ac41f24b7eaeda9.jpg"
+        },
+        {
+          "name": "ข้าวคัตสึด้งกุ้ง",
+          "description": "",
+          "price": 119,
+          "image_local": "number8/image/menu/87390754ab4645ea80027bba348bca37.jpg"
+        },
+        {
+          "name": "ข้าวคัตสึด้งหมู",
+          "description": "",
+          "price": 99,
+          "image_local": "number8/image/menu/e66ab2ae589145b49fe4255b583a549a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "มิโซะซุป",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "มิโซะซุป",
+          "description": "",
+          "price": 25,
+          "image_local": "number8/image/menu/96c09f066a4e416188831d4ee5872684.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ราเมนต้มยำ/อุด้งต้มยำ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เส้นอุด้งต้มยำ",
+          "description": "ไก่ทอด/ปลาทอด/ไก่ย่าง",
+          "price": 99,
+          "image_local": "number8/image/menu/3a6b7d9b807940aba3544e15369b4fed.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ราเมนโชยุ/อุด้งโชยุ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ราเมนโชยุ / อุด้งโชยุ",
+          "description": "หมูย่าง ไก่ย่าง ซุปโชยุ",
+          "price": 99,
+          "image_local": "number8/image/menu/c553bff456414c8c96ed7b850b54d8f7.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ซูชิ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไข่หวาน",
+          "description": "5ชิ้น",
+          "price": 69,
+          "image_local": "number8/image/menu/4de89a5dfaeb4f6a97c695cdc6fee5d6.jpg"
+        },
+        {
+          "name": "ข้าวปั้นซูชิ 10ชิ้น",
+          "description": "ไข่กุ้ง ปูอัด ไข่หวานไข่กุ้ง ข้าวปั้นไข่หวาน เบคอนไก่ขีส ข้าวปั้นกุ้งไข่กุ้ง ยำสาหร่าย ซาบะย่าง ปลาดอรี่เบริน สลัดปูอัด สลัดทูน่า แมงกระพรุนกิมจิ",
+          "price": 129,
+          "image_local": "number8/image/menu/a9f46b308fe0473383c76dd42cb1ee5e.jpg"
+        },
+        {
+          "name": "ซูชิแซลมอน 5ชิ้น",
+          "description": "",
+          "price": 189,
+          "image_local": "number8/image/menu/709548726496473ab14b412e215189a3.jpg"
+        },
+        {
+          "name": "ยำสาหร่าย",
+          "description": "",
+          "price": 35,
+          "image_local": "number8/image/menu/f398f868f0084a7e8e98af1034d0add5.jpg"
+        },
+        {
+          "name": "ข้าวแซลมอนสด",
+          "description": "",
+          "price": 189,
+          "image_local": "number8/image/menu/c7347e8bf3b84ead9959970048f35ddc.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวต้มแซลม่อน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวต้มแซลม่อน",
+          "description": "ข้าวต้ม+ไข่+แซลม่อน",
+          "price": 119,
+          "image_local": "number8/image/menu/a81253f47db14ea09d1de2366d89f9d6.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ปลาแซลม่อน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวหน้าปลาซาบะGrilled mackeral with rice",
+          "description": "ข้าวหน้าปลาซาบะย่าง",
+          "price": 129,
+          "image_local": "number8/image/menu/808dd94bbd9f4797974c627e49a51bb4.jpg"
+        },
+        {
+          "name": "เซตข้าวปลาแซลม่อนย่าง",
+          "description": "",
+          "price": 159,
+          "image_local": "number8/image/menu/e8e0618b9c314a99968b62dd7cb88f11.jpg"
+        },
+        {
+          "name": "ข้าวแซลมอนสด",
+          "description": "",
+          "price": 189,
+          "image_local": "number8/image/menu/c7347e8bf3b84ead9959970048f35ddc.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T07:30:00+07:00",
+      "close_time": "1970-01-01T16:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

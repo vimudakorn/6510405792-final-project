@@ -1,0 +1,171 @@
+{
+  "store_type": "both",
+  "prefix_name": "น้ำเงี้ยว ข้าวซอย ก๋วยเตี๋ยว (อ.เตี๋ยว บาร์วิศวะ ม.เกษตรศาสตร์ บางเขน) บาร์วิศวะ ม.เกษตรศาสตร์ บางเขน",
+  "address_prefix": "50, งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ศูนย์อาหารคณะวิศวกรรมศาสตร์)",
+  "latitude_center": 13.846426655159094,
+  "longitude_center": 100.56996021567697,
+  "store_category_names": [
+    "ก๋วยเตี๋ยว",
+    "อาหารเหนือ"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "khawsoi/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "อาหารจานเดียว / อาหารเหนือ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวซอยไก่",
+          "description": "ข้าวซอยสูตรเชียงราย เข้มข้นถึงเครื่องพริกแกง อร่อยจัดจ้าน ไม่เลี่ยน",
+          "price": 99,
+          "image_local": "khawsoi/image/menu/843a652d4ff147688ddc66b60c4b7328.jpg"
+        },
+        {
+          "name": "ข้าวซอยหมูตุ๋น",
+          "description": "ข้าวซอยสูตรเชียงราย เข้มข้นถึงเครื่องพริกแกง อร่อยจัดจ้าน ไม่เลี่ยน",
+          "price": 99,
+          "image_local": "khawsoi/image/menu/7bb87194dd2349218a7360cdfbcaf143.jpg"
+        },
+        {
+          "name": "ขนมจีนน้ำเงี้ยว",
+          "description": "น้ำเงี้ยวสูตรเชียงราย เข้มข้นถึงเครื่องพริกแกง อร่อยจัดจ้าน หมูตุ๋นนุ่มลิ้น น้ำซุปกลมกล่อม",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/3ab1efb4fcc44331b471749acd9be7d4.jpg"
+        },
+        {
+          "name": "ข้าวซอยหมูหมัก",
+          "description": "",
+          "price": 99,
+          "image_local": "khawsoi/image/menu/49477c2d5b30406d8805949de6dd7798.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ก๋วยเตี๋ยว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวหมู - ลูกชิ้นหมู",
+          "description": "",
+          "price": 79,
+          "image_local": "khawsoi/image/menu/bfe8d5de86814c2fa123f45a598e11ae.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวหมูตุ๋น - ลูกชิ้นหมู",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/480c1179e32846f09c64c87acedd1cbe.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวหมูน้ำตกต้มยำ",
+          "description": "",
+          "price": 85,
+          "image_local": "khawsoi/image/menu/94b4e64764664948b59ee0c50f458ad8.jpg"
+        },
+        {
+          "name": "หมูน้ำตกต้มยำบะหมี่กรอบ",
+          "description": "",
+          "price": 85,
+          "image_local": "khawsoi/image/menu/e639a675b2b44ed6bfb2a82af9aa741e.jpg"
+        },
+        {
+          "name": "เกาเหลาหมูตุ๋น",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/fd2763e9ccc8456ca3f76d54d5d8c729.jpg"
+        },
+        {
+          "name": "เส้นหมี่คลุกไก่ฉีก",
+          "description": "",
+          "price": 85,
+          "image_local": "khawsoi/image/menu/cbc1d129bc4c434da89ca6f5df254e31.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวหมูน้ำใส",
+          "description": "",
+          "price": 69,
+          "image_local": "khawsoi/image/menu/d96c19034ef14acea966c9ffa93de739.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวหมูต้มยำน้ำใส",
+          "description": "",
+          "price": 79,
+          "image_local": "khawsoi/image/menu/92bd91a764bd4b59abe4bc39ea77dcbf.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวยำพริกสด (แห้ง)",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/4badf8ec74f34bf6a93a825bc8c45afe.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวต้มยำน้ำข้น",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/77d96776c0474eb48f09eca105291fe1.jpg"
+        },
+        {
+          "name": "ไข่ไก่ออนเซ็น",
+          "description": "",
+          "price": 20,
+          "image_local": "khawsoi/image/menu/3cc6ccc5d72146fa8f83a5868a98e090.jpg"
+        },
+        {
+          "name": "เกี๊ยวกรอบต้มยำน้ำข้น(หมู)",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/5b39641c2aeb45c2bf1500dd8145b4d8.jpg"
+        },
+        {
+          "name": "บะหมี่กรอบต้มยำน้ำข้น (หมู)",
+          "description": "",
+          "price": 89,
+          "image_local": "khawsoi/image/menu/aa2f8818fcc54a6dab7769df4cecc8fc.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เซตสุดฮิต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "[เซตสุดฮิต] ข้าวซอยไก่ + ขนมจีนน้ำเงี้ยว",
+          "description": "1x ข้าวซอยไก่\n1x ขนมจีนน้ำเงี้ยว",
+          "price": 179,
+          "image_local": "khawsoi/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        },
+        {
+          "name": "[เซตสุดฮิต] ขนมจีนน้ำเงี้ยว + ข้าวซอยหมูตุ๋น",
+          "description": "1x ข้าวซอยหมูตุ๋น\n1x ขนมจีนน้ำเงี้ยว",
+          "price": 179,
+          "image_local": "khawsoi/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        },
+        {
+          "name": "[เซตสุดฮิต] เส้นหมี่คลุกไก่ฉีก + ก๋วยเตี๋ยวยำพริกสด",
+          "description": "1x เส้นหมี่คลุกไก่ฉีก\n1x ก๋วยเตี๋ยวยำพริกสด",
+          "price": 170,
+          "image_local": "khawsoi/image/menu/b7605c0815634c7baf46a1013d6697f1.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T17:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

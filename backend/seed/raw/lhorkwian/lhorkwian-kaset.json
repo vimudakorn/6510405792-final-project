@@ -1,0 +1,865 @@
+{
+  "store_type": "both",
+  "prefix_name": "ล้อเกวียน ม.เกษตรศาสตร์",
+  "address_prefix": "2330, พหลโยธิน เสนานิคม จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ติด ป้ายรถเมย์ และ BTS ม.เกษตรศาตร์ ฝังตรงข้ามหาลัย)",
+  "latitude_center": 13.841379478019633,
+  "longitude_center": 100.57699617584913,
+  "store_category_names": [
+    "อาหารอีสาน/ร้านส้มตำ",
+    "อาหารตามสั่ง",
+    "อาหารไทย"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "lhorkwian/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "เมนูยอดนิยม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ตำไทย",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/e1d06ad51466409eb204da87e97539d3.jpg"
+        },
+        {
+          "name": "ปีกไก่ทอด",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/c5359078a4b44543918571ab552d0298.jpg"
+        },
+        {
+          "name": "กุ้งแช่น้ำปลา",
+          "description": "",
+          "price": 160,
+          "image_local": "lhorkwian/image/menu/5b7cbc1aa1464ffa96d5d471b6526202.jpg"
+        },
+        {
+          "name": "ปลาทับทิมเผาเกลือ",
+          "description": "",
+          "price": 310,
+          "image_local": "lhorkwian/image/menu/bc4722da7d30466c8333b774087fb15f.jpg"
+        },
+        {
+          "name": "ไก่ย่าง",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/59fe0044ea314f23975626fb9713422f.jpg"
+        },
+        {
+          "name": "ไส้อ่อนย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ebe46216c8f141d68dd2afbe67f77f49.jpg"
+        },
+        {
+          "name": "ตำข้าวโพด",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/465dd2fa4b68474eb48a9d895e5bb21d.jpg"
+        },
+        {
+          "name": "เมี่ยงปลาเผา",
+          "description": "",
+          "price": 450,
+          "image_local": "lhorkwian/image/menu/29ca8e89858546a1be9a373b63dfa6ae.jpg"
+        },
+        {
+          "name": "ตำป่า",
+          "description": "",
+          "price": 115,
+          "image_local": "lhorkwian/image/menu/e4108c7698334dc18f712fa825abe978.jpg"
+        },
+        {
+          "name": "ตำปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/4a91eb836278401d9fb6ec22dfb121b7.jpg"
+        },
+        {
+          "name": "ตำลาว",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/e8026ea387a446d8a996283effd0527a.jpg"
+        },
+        {
+          "name": "ตำซั่วปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/9217c6dda96143a59347779682a3df98.jpg"
+        },
+        {
+          "name": "ลาบเนื้อ",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/3a9a732fe8e34909838cb1a9268d7ac5.jpg"
+        },
+        {
+          "name": "ลาบหมู",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/a7bb3e0c700d4f4a84af23835c96fcfe.jpg"
+        },
+        {
+          "name": "ต้มแซบกระดูกอ่อน",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/0c07ce0e59e44ecb98cee7efecbd5b40.jpg"
+        },
+        {
+          "name": "ต้มแซบหมู",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/fc272f4fcf6646d2ade7b670e55605a1.jpg"
+        },
+        {
+          "name": "ซุปหน่อไม้",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/b493473831034b0eb967660ba265197e.jpg"
+        },
+        {
+          "name": "หมูแดดเดียวทอด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/430eac5652684eaeaa17b1b7f2697180.jpg"
+        },
+        {
+          "name": "ไส้ตันทอดกระเทียม",
+          "description": "",
+          "price": 170,
+          "image_local": "lhorkwian/image/menu/73511588416c4bd7810d3dd0397e27b2.jpg"
+        },
+        {
+          "name": "หมูยอทอด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ab18445dde03414d8584bbb8db7801e7.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "อาหารจานเดียว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไข่เจียวหมูสับ (กับข้าว)",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/bceb1b21fae9476a8fcb3b4d5b7bf21b.jpg"
+        },
+        {
+          "name": "ไข่เจียว (กับข้าว)",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/5c4c3a64d07e4eb5b0dbc99ff65a9ad4.jpg"
+        },
+        {
+          "name": "ข้าวไข่เจียวหมูสับ",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/3459dc8f57ff40af93aefb9abe059dfe.jpg"
+        },
+        {
+          "name": "ข้าวไข่เจียว",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/600c5e8bc1544b5baa44d6fb29fcd293.jpg"
+        },
+        {
+          "name": "สุกี้ทะเล",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/5248f65d5b994a0f90b2455bd82c54f4.jpg"
+        },
+        {
+          "name": "สุกี้ (เลือก หมู, ไก่, เนื้อ)",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/cf54ff7028b8432594db3284ed8689c9.jpg"
+        },
+        {
+          "name": "ข้าวผัดแหนม",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/e658d235a4c9478c894d530b23260444.jpg"
+        },
+        {
+          "name": "ข้าวผัดไข่",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/02f0d8cead3541b189a6635704ca16bc.jpg"
+        },
+        {
+          "name": "ข้าวผัดทะเล",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/275d52affeda4056b898f6faa610b38f.jpg"
+        },
+        {
+          "name": "ข้าวผัด (เลือก หมู, ไก่, เนื้อ)",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/0193d8e60ea648c780b9987d26c1f7a3.jpg"
+        },
+        {
+          "name": "ข้าวราดพริกแกงทะเล",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/399b22ba10c7496c818a03272c0c3b5a.jpg"
+        },
+        {
+          "name": "ข้าวราดพริกแกง (เลือก หมู, ไก่, เนื้อ)",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/acac9488d58f43529d66afdf92c114da.jpg"
+        },
+        {
+          "name": "ข้าวกระเพราทะเล",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ab256d819acf40489b7971ad46575e7f.jpg"
+        },
+        {
+          "name": "ข้าวกระเพรา (เลือก หมู, ไก่, เนื้อ)",
+          "description": "",
+          "price": 130,
+          "image_local": "lhorkwian/image/menu/cfbc23c883164c98b9e970f49301486d.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูย่าง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ปลาทับทิมเผาเกลือ",
+          "description": "",
+          "price": 310,
+          "image_local": "lhorkwian/image/menu/bc4722da7d30466c8333b774087fb15f.jpg"
+        },
+        {
+          "name": "ไก่ย่าง",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/59fe0044ea314f23975626fb9713422f.jpg"
+        },
+        {
+          "name": "ไส้อ่อนย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ebe46216c8f141d68dd2afbe67f77f49.jpg"
+        },
+        {
+          "name": "เนื้อย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/5267b297b9b94ecfbb5aac57cb69c70d.jpg"
+        },
+        {
+          "name": "เมี่ยงปลาเผา",
+          "description": "",
+          "price": 450,
+          "image_local": "lhorkwian/image/menu/29ca8e89858546a1be9a373b63dfa6ae.jpg"
+        },
+        {
+          "name": "คอหมูย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/11cd2e6b257042cd80fed759af5843fd.jpg"
+        },
+        {
+          "name": "เสือร้องไห้",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/a037b0aef99942699878d73ca3f9be13.jpg"
+        },
+        {
+          "name": "ลิ้นย่าง",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/fa8061a5454e4c0a81d223a9cf54f330.jpg"
+        },
+        {
+          "name": "ปลาดุกย่าง",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/fd2eaf79921241deaffa46c763df75e7.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูทอด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ปีกไก่ทอด",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/c5359078a4b44543918571ab552d0298.jpg"
+        },
+        {
+          "name": "หมูแดดเดียวทอด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/430eac5652684eaeaa17b1b7f2697180.jpg"
+        },
+        {
+          "name": "ไส้ตันทอดกระเทียม",
+          "description": "",
+          "price": 170,
+          "image_local": "lhorkwian/image/menu/73511588416c4bd7810d3dd0397e27b2.jpg"
+        },
+        {
+          "name": "หมูยอทอด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ab18445dde03414d8584bbb8db7801e7.jpg"
+        },
+        {
+          "name": "ไส้อ่อนทอด",
+          "description": "",
+          "price": 170,
+          "image_local": "lhorkwian/image/menu/918859cf472148eb9dddfccd60701e7c.jpg"
+        },
+        {
+          "name": "ปากเป็ดทอด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/e95645f253374716a8fbe3406fa719d0.jpg"
+        },
+        {
+          "name": "ลาบหมูทอด",
+          "description": "",
+          "price": 170,
+          "image_local": "lhorkwian/image/menu/ce5f29b2e15a42288112ef781fa520c2.jpg"
+        },
+        {
+          "name": "เนื้อแดดเดียวทอด",
+          "description": "",
+          "price": 160,
+          "image_local": "lhorkwian/image/menu/6e4009ab79834c7888ed3544c35acd37.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูส้มตำ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ส้มตำไทย",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/1226492b16904c97946dd88ecc7c24c4.jpg"
+        },
+        {
+          "name": "ตำไทย",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/e1d06ad51466409eb204da87e97539d3.jpg"
+        },
+        {
+          "name": "ตำถั่วปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/d5a5cea70ac543739ddd25cc045f5e24.jpg"
+        },
+        {
+          "name": "ตำข้าวโพด",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/465dd2fa4b68474eb48a9d895e5bb21d.jpg"
+        },
+        {
+          "name": "ตำป่า",
+          "description": "",
+          "price": 115,
+          "image_local": "lhorkwian/image/menu/e4108c7698334dc18f712fa825abe978.jpg"
+        },
+        {
+          "name": "ตำปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/4a91eb836278401d9fb6ec22dfb121b7.jpg"
+        },
+        {
+          "name": "ตำลาว",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/e8026ea387a446d8a996283effd0527a.jpg"
+        },
+        {
+          "name": "ตำซั่วปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/9217c6dda96143a59347779682a3df98.jpg"
+        },
+        {
+          "name": "ตำปูปลาร้าหอยเชอร์รี่",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/fe692b06bc044939b9640731d63d0285.jpg"
+        },
+        {
+          "name": "ตำปูปลาร้ากุ้งสด",
+          "description": "",
+          "price": 150,
+          "image_local": "lhorkwian/image/menu/116153a5a1dd451a9278510b75fcc3ce.jpg"
+        },
+        {
+          "name": "ตำปูปลาร้าหอยแครง",
+          "description": "",
+          "price": 165,
+          "image_local": "lhorkwian/image/menu/0dc7c56a1d7d4d87b72268917097e28c.jpg"
+        },
+        {
+          "name": "ตำแตงปูปลาร้า",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/8c5ad4e3c17148b4905a0438d296abb4.jpg"
+        },
+        {
+          "name": "ตำโคราช",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/ef69cbaa28914a2d8d72c96be6b9941e.jpg"
+        },
+        {
+          "name": "ตำหอยดอง",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/df9b067c6edc4b3ba8eb77b2ffad00ed.jpg"
+        },
+        {
+          "name": "ตำซั่วหอยดอง",
+          "description": "",
+          "price": 95,
+          "image_local": "lhorkwian/image/menu/f2b4a64d15fc4a2499a598decd54fe38.jpg"
+        },
+        {
+          "name": "ตำไทยปู",
+          "description": "",
+          "price": 95
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูต้มแซบ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ต้มแซบกระดูกอ่อน",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/0c07ce0e59e44ecb98cee7efecbd5b40.jpg"
+        },
+        {
+          "name": "ต้มแซบหมู",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/fc272f4fcf6646d2ade7b670e55605a1.jpg"
+        },
+        {
+          "name": "ลวกจิ้มเนื้อน่องลายแจ่วขม",
+          "description": "",
+          "price": 170,
+          "image_local": "lhorkwian/image/menu/8b189fee51c3400b9ee587e8df554d6a.jpg"
+        },
+        {
+          "name": "ลวกจิ้มหมู",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/766281a86833481b95015afe7a87ccc6.jpg"
+        },
+        {
+          "name": "แกงอ่อมเนื้อ",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/93a514c1383e494bb09a231da94d9441.jpg"
+        },
+        {
+          "name": "แกงเห็ด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/7408143c958b47c1bcc1b312f4e00a72.jpg"
+        },
+        {
+          "name": "ต้มขมเครื่องในเนื้อ",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/7fbe1e19e9b640a4b6f210be1ff0f040.jpg"
+        },
+        {
+          "name": "ต้มซุปเปอร์ตีนไก่",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/e86c5d188b8145db8560dd047bb364b3.jpg"
+        },
+        {
+          "name": "ต้มแซบไก่",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/5adbce02841d41a99535e77e8eeb5b4e.jpg"
+        },
+        {
+          "name": "ต้มโคล้งปลาดุก",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/1d99837f13d94b779dd6467f169d2155.jpg"
+        },
+        {
+          "name": "ต้มยำกุ้ง",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/68a1529ef0ee41dcbb94558144c5c589.jpg"
+        },
+        {
+          "name": "ต้มยำหมึก",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/380a39ddae7b4ac5a62a57188f2721d8.jpg"
+        },
+        {
+          "name": "ต้มแซบเครื่องในเนื้อ",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/e8858db5efaf47c492f671d43c2d0c21.jpg"
+        },
+        {
+          "name": "แกงอ่อมหมู",
+          "description": "",
+          "price": 135
+        },
+        {
+          "name": "แกงอ่อมไก่",
+          "description": "",
+          "price": 135
+        },
+        {
+          "name": "ต้มยำทะเลรวม",
+          "description": "",
+          "price": 135
+        },
+        {
+          "name": "อ่อมปลาดุก",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/f7ee25e0cdbc4d76bbd90842e586bea1.jpg"
+        },
+        {
+          "name": "อ่อมกระดูกอ่อน",
+          "description": "",
+          "price": 135
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูลาบ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ลาบเนื้อ",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/3a9a732fe8e34909838cb1a9268d7ac5.jpg"
+        },
+        {
+          "name": "ลาบหมู",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/a7bb3e0c700d4f4a84af23835c96fcfe.jpg"
+        },
+        {
+          "name": "ลาบปลาดุก",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/6df7c3212bf84eb098d0b75f1ad7b04d.jpg"
+        },
+        {
+          "name": "ตับหวาน",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/75787f07c3d4481789e1a10549965761.jpg"
+        },
+        {
+          "name": "ลาบไก่",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/3258bf8e2c724f72b03920721c8fc58a.jpg"
+        },
+        {
+          "name": "ลาบทะเลรวม",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/0533e2a303024d6f9f45e09ccb02bfe3.jpg"
+        },
+        {
+          "name": "ลาบกุ้ง",
+          "description": "",
+          "price": 165,
+          "image_local": "lhorkwian/image/menu/5b33bc5de836443f8346a9e5f7ce0524.jpg"
+        },
+        {
+          "name": "ลาบหมึก",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/648cb0362a6b4e5dbc36fde32d72af38.jpg"
+        },
+        {
+          "name": "ลาบเห็ด",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/342c051150f74972af121176de65c284.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูน้ำตก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำตกคอหมูย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/914e45fe70a142a4bd79b270ba6d4bc1.jpg"
+        },
+        {
+          "name": "น้ำตกเนื้อย่าง",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/ccb69ad36ce2468bbb4aa47dcb081f40.jpg"
+        },
+        {
+          "name": "ลาบเป็ด",
+          "description": "",
+          "price": 145,
+          "image_local": "lhorkwian/image/menu/8a6079ff2ae24f56915c3774826f6c0e.jpg"
+        },
+        {
+          "name": "น้ำตกเนื้อ",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/8b9556adb38f467898cd68b1b9a50a2b.jpg"
+        },
+        {
+          "name": "น้ำตกหมู",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/3076bc0a5ff344c0a9cd166f9f157e81.jpg"
+        },
+        {
+          "name": "น้ำตกไก่ย่าง",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/f82c23c528fd400ea759b2f90b09173c.jpg"
+        },
+        {
+          "name": "น้ำตกทะเลรวม",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/a0b767542bf649af87768c1bacbc80c8.jpg"
+        },
+        {
+          "name": "น้ำตกกุ้ง",
+          "description": "",
+          "price": 135
+        },
+        {
+          "name": "น้ำตกหมึก",
+          "description": "",
+          "price": 135
+        },
+        {
+          "name": "น้ำตกปลาดุก",
+          "description": "",
+          "price": 135
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูก้อย",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก้อยเนื้อ",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/5d7f63a74c5241f7b544885807e28331.jpg"
+        },
+        {
+          "name": "ก้อยเนื้อดิบ",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/2089c03e2ca34e148bfb946d18dde679.jpg"
+        },
+        {
+          "name": "ก้อยหมู",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/d656786f57de42a895b416c459994319.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูพล่า",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "พล่าหมู",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/15d7b6a6b0284424a741388040760609.jpg"
+        },
+        {
+          "name": "พล่าเนื้อ",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/19e74a6cdd874e0fa5090891856bd573.jpg"
+        },
+        {
+          "name": "พล่ากุ้ง",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/dfd97ad824de43d7a1b537b9b794f4dc.jpg"
+        },
+        {
+          "name": "พล่าหมึก",
+          "description": "",
+          "price": 135,
+          "image_local": "lhorkwian/image/menu/7c7d0d3c6ea944eda9e50532e8ef9e99.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูเพิ่มความอิ่ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวเหนียว",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/c497e6015fee48399743e92ad317d750.jpg"
+        },
+        {
+          "name": "ข้าวสวย",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/158c7b27dd144b029a7896d70bdb5b8d.jpg"
+        },
+        {
+          "name": "ขนมจีน",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/9f64b8d8117d4ad59705929eae2ec7cb.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูแนะนำ.",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำตกคอหมูย่าง.",
+          "description": "",
+          "price": 105,
+          "image_local": "lhorkwian/image/menu/5b5052e8bd0045b49a661f471509ef9b.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูน้ำตก.",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำตกคอหมูย่าง.",
+          "description": "",
+          "price": 105,
+          "image_local": "lhorkwian/image/menu/5b5052e8bd0045b49a661f471509ef9b.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูเพิ่มความอิ่ม.",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวเหนียว.",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/02e6cd911c9645fba234bcc474acd6b0.jpg"
+        },
+        {
+          "name": "ข้าวสวย.",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/d69653aaeddf453b9dce4feaead181da.jpg"
+        },
+        {
+          "name": "ขนมจีน.",
+          "description": "",
+          "price": 15,
+          "image_local": "lhorkwian/image/menu/17d1cad67b404b9f8132865eea977895.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T22:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 3.2541966426858515
+}

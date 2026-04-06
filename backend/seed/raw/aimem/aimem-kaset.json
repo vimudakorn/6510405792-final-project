@@ -1,0 +1,182 @@
+{
+  "store_type": "both",
+  "prefix_name": "อิ่มเอม ku",
+  "address_prefix": "เลขที่50 กรมวิชาการเกษตร กลุ่มงานวิจัยปฐพีวิทยา ลาดยาว จตุจักร กทม.10900 กรุงเทพมหานคร (สถาบันวิจัยพืชไร่ และพืชทดแทนพลังงาน กรมวิชาการเกษตร)",
+  "latitude_center": 13.843939179765504,
+  "longitude_center": 100.57417837902904,
+  "store_category_names": ["อาหารจานเดียว"],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "aimem/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "เครื่องดื่ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "โอเลี้ยง",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/a7b64e640a324899995a9e0c9d739dc5.jpg"
+        },
+        {
+          "name": "ชาดำเย็น",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/df88590a35fb40caaba378afb5ef3753.jpg"
+        },
+        {
+          "name": "น้ำลำไย",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/fdcdc23cbfda415595305987a3c02237.jpg"
+        },
+        {
+          "name": "น้ำแดงโซดา",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/81fb58e467244d798cfe1b375ecf2f06.jpg"
+        },
+        {
+          "name": "น้ำเขียวโซดา",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/ec53677ab7714a0983739e196e193a0b.jpg"
+        },
+        {
+          "name": "น้ำแก๊กฮวย",
+          "description": "",
+          "price": 30,
+          "image_local": "aimem/image/menu/ee689377710e43f18a8c009cee53346e.jpg"
+        },
+        {
+          "name": "น้ำดื่ม600cc",
+          "description": "",
+          "price": 10,
+          "image_local": "aimem/image/menu/50560abc224e4c2fb4a948be68093976.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ท๊อปปิ้ง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไข่ลวก",
+          "description": "",
+          "price": 12,
+          "image_local": "aimem/image/menu/3cdccde5335e40e4ba5e7f3bb62e7733.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "จานหลัก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ต้มเลือดหมู",
+          "description": "ไม่ผัก แยกน้ำ  ไม่เอาเครื่องใน สั่งได้ครับ",
+          "price": 60,
+          "image_local": "aimem/image/menu/b1f38946e64e4348af47d87797e2ff12.jpg"
+        },
+        {
+          "name": "สุกี้รวมมิตร",
+          "description": "หมู ไก่ กุ้ง หมึก ลูกชิ้น",
+          "price": 80,
+          "image_local": "aimem/image/menu/9885f95a1b1a4e0cbf9989e7210e136c.jpg"
+        },
+        {
+          "name": "โจ๊กหมู",
+          "description": "แยกผัก ขิง  ไม่เอาผักโรย",
+          "price": 45,
+          "image_local": "aimem/image/menu/f7d97436f82b4766860cf949fbf72849.jpg"
+        },
+        {
+          "name": "ต้มจืดเต้าหู้",
+          "description": "",
+          "price": 60,
+          "image_local": "aimem/image/menu/cb9572de399c419fa81c6b32997388ee.jpg"
+        },
+        {
+          "name": "ข้าวหอมมะลิ",
+          "description": "",
+          "price": 10,
+          "image_local": "aimem/image/menu/0a7e5cf66cf6443da514bcc619ee43c8.jpg"
+        },
+        {
+          "name": "ข้าวต้มหมูสับ",
+          "description": "",
+          "price": 45,
+          "image_local": "aimem/image/menu/5ef6cba8b8cc45deb6f2f6ccf2e81190.jpg"
+        },
+        {
+          "name": "ข้าวต้มกุ้ง",
+          "description": "",
+          "price": 60,
+          "image_local": "aimem/image/menu/d5d3de91ae7e4cccb1dc1e05b701d7f4.jpg"
+        },
+        {
+          "name": "สุกี้",
+          "description": "",
+          "price": 60,
+          "image_local": "aimem/image/menu/09b3b4ff8445404b8a9810c40316fce7.jpg"
+        },
+        {
+          "name": "ก๋วยจับน้ำใส",
+          "description": "",
+          "price": 60,
+          "image_local": "aimem/image/menu/7054a89259714f72875c9a1c19704039.jpg"
+        },
+        {
+          "name": "ข้าวต้มหมึก",
+          "description": "",
+          "price": 60,
+          "image_local": "aimem/image/menu/a1748bf0314e43cf8ae973c0f4f23014.jpg"
+        },
+        {
+          "name": "ข้าวต้มไก่",
+          "description": "",
+          "price": 45,
+          "image_local": "aimem/image/menu/115137573d8548769a9d2013d4b60d1e.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T06:00:00+07:00",
+      "close_time": "1970-01-01T12:30:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T06:00:00+07:00",
+      "close_time": "1970-01-01T12:30:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T06:00:00+07:00",
+      "close_time": "1970-01-01T12:30:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T06:00:00+07:00",
+      "close_time": "1970-01-01T12:30:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T06:00:00+07:00",
+      "close_time": "1970-01-01T12:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 4.0
+}

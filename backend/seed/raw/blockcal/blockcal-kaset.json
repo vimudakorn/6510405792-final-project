@@ -1,0 +1,235 @@
+{
+  "store_type": "both",
+  "prefix_name": "บล็อกแคลอรี่ โรงอาหารกลาง 1 ล็อค 4 ม.เกษตรฯ",
+  "address_prefix": "ซอยจงรักปรีชานนท์, ซอยจงรักปรีชานนท์ ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (โรงอาหารกลาง 1 ม.เกษตรบางเขน)",
+  "latitude_center": 13.848957,
+  "longitude_center": 100.567117,
+  "store_category_names": [
+    "อาหารคลีน/สลัด"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "blockcal/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "จานหลัก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวคั่วกลิ้งอกไก่สับ",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/904d7424f12d4a5ab4b1e17de4505bea.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่เทอริยากิ",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/b953fd1620574fc488729bad0feca71d.jpg"
+        },
+        {
+          "name": "ข้าวยำปลาลุยสวน",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/adc4a55969ca4777abe6cf5713d37633.jpg"
+        },
+        {
+          "name": "แร๊ป",
+          "description": "",
+          "price": 90,
+          "image_local": "blockcal/image/menu/18c9886ef37c4b2a9eff49fe09f4eb3f.jpg"
+        },
+        {
+          "name": "ข้าวปลานึ่งมะนาว",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/98d5e6355ee24954ac31cc7e3c112619.jpg"
+        },
+        {
+          "name": "ข้าวปลาซาบะย่าง น้ำจิ้มซีฟู๊ด",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/ef7c57fd9b804a0a971e29febc2c7513.jpg"
+        },
+        {
+          "name": "ข้าวปลาทูย่าง น้ำจิ้มซีฟู๊ด",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/86bffdc98d284f2cb2ef365027d57c03.jpg"
+        },
+        {
+          "name": "ข้าวเนื้อย่าง น้ำจิ้มแจ่ว",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/f4b44c25bfb44325aae2bc4a9ba4c85c.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่ย่าง น้ำจิ้มแจ่ว",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/96a18896a0eb4469a83f3cedc7757308.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่พริกไทยดำ น้ำจิ้มแจ่ว",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/c1b0895f10e0436fb276adef7b9b6925.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่ตะไคร้ น้ำจิ้มแจ่ว",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/0355970df5374669b4afa45ffd5fab49.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่พะแนง",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/1b143d3d959a48c5af1917b9c0787d7b.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่สมุนไพร",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/2b00eb34b9f840cea5b800b72bc76555.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่กะเพราสับ",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/374a5d87534c483c967525d7dbd82d8a.jpg"
+        },
+        {
+          "name": "ข้าวอกไก่นึ่งมะนาว+ผักสลัด",
+          "description": "",
+          "price": 80,
+          "image_local": "blockcal/image/menu/6a22912ca2384768b28118c0d95fe2a9.jpg"
+        },
+        {
+          "name": "ข้าวแซลมอนย่าง น้ำจิ้มซีฟู๊ด",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/c890a349e8e04036a588b26b5b848c8b.jpg"
+        },
+        {
+          "name": "ข้าวยำแซลมอน",
+          "description": "",
+          "price": 90,
+          "image_local": "blockcal/image/menu/611fc16d6ecd4d019070c3068eacff00.jpg"
+        },
+        {
+          "name": "ข้าวยำเนื้อย่าง",
+          "description": "",
+          "price": 90,
+          "image_local": "blockcal/image/menu/c518de8e62624271abed3a4c90becac9.jpg"
+        },
+        {
+          "name": "ข้าวยำปลาซาบะ",
+          "description": "",
+          "price": 90,
+          "image_local": "blockcal/image/menu/916b415c016947ea928a92b1320e1058.jpg"
+        },
+        {
+          "name": "ข้าวยำอกไก่ย่าง",
+          "description": "",
+          "price": 85,
+          "image_local": "blockcal/image/menu/fce4eb42beac43d3abbcc6bdc542a96d.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "สลัด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "สลัดอกไก่ย่าง",
+          "description": "",
+          "price": 70,
+          "image_local": "blockcal/image/menu/054322833558447aaec57ac01a8d41ff.jpg"
+        },
+        {
+          "name": "สลัดกุ้ง",
+          "description": "",
+          "price": 75,
+          "image_local": "blockcal/image/menu/3aada08073724ec1818b734d210a4c36.jpg"
+        },
+        {
+          "name": "สลัดทูน่า",
+          "description": "",
+          "price": 70,
+          "image_local": "blockcal/image/menu/a363234af2bc4a47bb44e2cba1969476.jpg"
+        },
+        {
+          "name": "สลัดเนื้อย่าง",
+          "description": "",
+          "price": 75,
+          "image_local": "blockcal/image/menu/7c573c1e0fd145e786e65bcaa776ec38.jpg"
+        },
+        {
+          "name": "สลัดแซลมอนสับ",
+          "description": "",
+          "price": 70,
+          "image_local": "blockcal/image/menu/56b76015b7314686909075c3fcdaf6ee.jpg"
+        },
+        {
+          "name": "สลัดไข่ต้ม",
+          "description": "",
+          "price": 70,
+          "image_local": "blockcal/image/menu/1a29ff1e00fe43a4b25e7fa03e3d6059.jpg"
+        },
+        {
+          "name": "แซนวิช 3เหลี่ยม",
+          "description": "",
+          "price": 49,
+          "image_local": "blockcal/image/menu/a99f410a5a174b77b8315ed7038ee067.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T18:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 4.217948717948718
+}

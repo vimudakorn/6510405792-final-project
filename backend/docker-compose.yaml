@@ -1,0 +1,114 @@
+# version: "3.8"
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: ku-food-delivery-postgres-dev
+    restart: unless-stopped
+    env_file:
+      - ./.env
+    environment:
+      # Defaults avoid empty DB/user/password if .env omits them (matches .env.example).
+      POSTGRES_DB: ${DB_NAME:-auth_service_dev}
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres123}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - ku-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # API Service with Hot Reload
+  ku-food-delivery-api:
+    build:
+      context: .
+      dockerfile: docker/prod/Dockerfile
+    container_name: ku-food-delivery-api-dev
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+    env_file:
+      - ./.env
+    environment:
+      - DB_HOST=postgres
+      # Same defaults as postgres service so API never uses empty dbname/user/password when .env is incomplete.
+      - DB_NAME=${DB_NAME:-auth_service_dev}
+      - DB_USER=${DB_USER:-postgres}
+      - DB_PASSWORD=${DB_PASSWORD:-postgres123}
+      - MINIO_ENDPOINT=minio:9000
+      # Recommendation service base URL (other compose or host). Paths are appended by the client.
+      - RECOMMENDATION_SERVICE_URL=${RECOMMENDATION_SERVICE_URL:-http://host.docker.internal:8000}
+    extra_hosts:
+      # So API container can reach services on host (e.g. ku-food-recommendation on another compose)
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Mount source code for hot reload
+      - .:/app
+      # Exclude temporary files
+      - /app/tmp
+      - /app/.git
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio:
+        condition: service_started
+    networks:
+      - ku-network
+    restart: unless-stopped
+
+  # pgAdmin for Database Management (Optional)
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: ku-food-delivery-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL:-admin@admin.com}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:-admin123}
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres
+    networks:
+      - ku-network
+
+  # MinIO Object Storage
+  minio:
+    image: minio/minio:latest
+    container_name: ku-food-delivery-minio
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minioadmin123}
+    command: server /data --console-address ":9001"
+    volumes:
+      - minio_data:/data
+    networks:
+      - ku-network
+    restart: always
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+
+volumes:
+  postgres_data:
+    driver: local
+  pgadmin_data:
+    driver: local
+  minio_data:
+    driver: local
+
+networks:
+  ku-network:
+    driver: bridge

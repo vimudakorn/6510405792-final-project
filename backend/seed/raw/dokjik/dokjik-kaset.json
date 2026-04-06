@@ -1,0 +1,378 @@
+{
+  "store_type": "both",
+  "prefix_name": "DokJik ทาโก&โรตี ศูนย์อาหารคณะวิทย์ ม.เกษตรบางเขน",
+  "address_prefix": "50, งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ร้านอยู่ใต้โรงอาหารคณะวิทยาศาสตร์(หลังเซเว่น))",
+  "latitude_center": 13.845677214161,
+  "longitude_center": 100.57102376595,
+  "store_category_names": [
+    "อาหารญี่ปุ่น",
+    "ชานมไข่มุก"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "dokjik/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "Recommended",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คละไส้ 12 ลูก",
+          "description": "ระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ปลาหมึก 6  , ชีส 6 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า\n\nในชุด ประกอบด้วย ทาโกยากิ 12 ลูก +ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/5958e36a1956416ab88d7b88652cc62c.jpg"
+        },
+        {
+          "name": "ชานมไต้หวัน",
+          "description": "",
+          "price": 40,
+          "image_local": "dokjik/image/menu/b901215454a04c648210266282fb58bc.jpg"
+        },
+        {
+          "name": "ชาผลไม้",
+          "description": "",
+          "price": 40,
+          "image_local": "dokjik/image/menu/2ea040892a6649d1b1e53be7e492f77d.jpg"
+        },
+        {
+          "name": "ทาโกะ 8 ลูก เครื่องดื่ม 1 แก้ว",
+          "description": "//เลือกคละไส้ได้//\nระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ไส้กรอก 4 , ชีส 4 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า",
+          "price": 105,
+          "image_local": "dokjik/image/menu/58b444c81aa049fba060f7c0b0f0f6a9.jpg"
+        },
+        {
+          "name": "ชาไทย",
+          "description": "",
+          "price": 45,
+          "image_local": "dokjik/image/menu/2a4b666bead44b60ac4433e8ca8b8ff1.jpg"
+        },
+        {
+          "name": "โกโก้",
+          "description": "",
+          "price": 55,
+          "image_local": "dokjik/image/menu/3354085cb6134837820fc82746b18225.jpg"
+        },
+        {
+          "name": "อเมริกาโน่",
+          "description": "",
+          "price": 50,
+          "image_local": "dokjik/image/menu/f907571505f64d6aa4461202a846ed84.jpg"
+        },
+        {
+          "name": "เอสเพรสโซ่",
+          "description": "",
+          "price": 65,
+          "image_local": "dokjik/image/menu/3894891e275f45d68db8063908bc7a2a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เซตสุขจิต สุขใจ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ทาโกะ 8 ลูก เครื่องดื่ม 1 แก้ว",
+          "description": "//เลือกคละไส้ได้//\nระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ไส้กรอก 4 , ชีส 4 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า",
+          "price": 105,
+          "image_local": "dokjik/image/menu/58b444c81aa049fba060f7c0b0f0f6a9.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (ปลาหมึก)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ปลาหมึก 8 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 8 ลูก + ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/94ce22fe4d03426bb8e2df5736ab74bd.jpg"
+        },
+        {
+          "name": "ปลาหมึก 10 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 10 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/f2a1ee051db5430e84b4a4de24748ec6.jpg"
+        },
+        {
+          "name": "ปลาหมึก 12 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 12 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/674156e4ec7447ddababfad8ce36c64c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (ชีส)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ชีส 8 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 8 ลูก + ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/f6a2aa4d0e0d428b9f02083a18d96ac5.jpg"
+        },
+        {
+          "name": "ชีส 10 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 10 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/993e4125fdd346c08c8e922ae48dd2ef.jpg"
+        },
+        {
+          "name": "ชีส 12 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 12 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/d20e5f4b4e7d407bb238de35bc285095.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (ไส้กรอก)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ไส้กรอก 8 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 8 ลูก + ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/7acc95baca0b4ce4b2579d512202c78f.jpg"
+        },
+        {
+          "name": "ไส้กรอก 10 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 10 ลูก + ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/e63bfedba4ee48f19ae9764cb3220d5f.jpg"
+        },
+        {
+          "name": "ไส้กรอก 12 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 12 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/428c0ba6585b4f31bcae4d8d6605480f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (ปูอัด)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ปูอัด 8 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 8 ลูก + ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/a4ecdd7289bc420aae52dd1c2e6c9091.jpg"
+        },
+        {
+          "name": "ปูอัด 10 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 10 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/1a01c03a33f6493396ddb7e9596fe860.jpg"
+        },
+        {
+          "name": "ปูอัด 12 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 12 ลูก + ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/5dde220a6d8f4cda9fbc011280e63c6f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (กุ้ง)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "กุ้ง 8 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 8 ลูก +ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/67186fbfd69d423ab4c8960723e06c3d.jpg"
+        },
+        {
+          "name": "กุ้ง 10 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 10 ลูก +ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/537de9314bef4a4cb5bae4c9ab1886ef.jpg"
+        },
+        {
+          "name": "กุ้ง 12 ลูก",
+          "description": "ในชุด ประกอบด้วย ทาโกยากิ 12 ลูก +ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/1b3da62031f5412c98da13eb0e43faf2.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทาโกะยากิ (คละไส้)",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "คละไส้ 8 ลูก",
+          "description": "ระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ไส้กรอก 4 , ชีส 4 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า\n\nในชุด ประกอบด้วย ทาโกยากิ 8 ลูก +ซอสทาโกยากิ 2 ซอง + มายองเนส 2 ซอง + ปลาโอ 2 ซอง + สาหร่าย 2 ซอง",
+          "price": 75,
+          "image_local": "dokjik/image/menu/a640cc7784fc46339a6636194a9a8c62.jpg"
+        },
+        {
+          "name": "คละไส้ 10 ลูก",
+          "description": "ระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ไส้กรอก 4 , ชีส 3 , ปลาหมึก 3 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า\n\nในชุด ประกอบด้วย ทาโกยากิ 10 ลูก +ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 85,
+          "image_local": "dokjik/image/menu/f1097ebb10b94ee798be117140cdc96d.jpg"
+        },
+        {
+          "name": "คละไส้ 12 ลูก",
+          "description": "ระบุจำนวนของแต่ละไส้ มาในโน๊ตได้เลยค่ะ\nเช่น ปลาหมึก 6  , ชีส 6 เป็นต้น\nหากไม่ได้ระบุมา ทางร้านขออนุญาตจัดเซตให้เลยจ้า\n\nในชุด ประกอบด้วย ทาโกยากิ 12 ลูก +ซอสทาโกยากิ 3 ซอง + มายองเนส 3 ซอง + ปลาโอ 3 ซอง + สาหร่าย 3 ซอง",
+          "price": 95,
+          "image_local": "dokjik/image/menu/5958e36a1956416ab88d7b88652cc62c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เครื่องดื่ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ชานมไต้หวัน",
+          "description": "",
+          "price": 40,
+          "image_local": "dokjik/image/menu/b901215454a04c648210266282fb58bc.jpg"
+        },
+        {
+          "name": "ชาผลไม้",
+          "description": "",
+          "price": 40,
+          "image_local": "dokjik/image/menu/2ea040892a6649d1b1e53be7e492f77d.jpg"
+        },
+        {
+          "name": "ชาไทย",
+          "description": "",
+          "price": 45,
+          "image_local": "dokjik/image/menu/2a4b666bead44b60ac4433e8ca8b8ff1.jpg"
+        },
+        {
+          "name": "ชาเขียว",
+          "description": "",
+          "price": 45,
+          "image_local": "dokjik/image/menu/eaf84f54682448d185771187f1ee48e3.jpg"
+        },
+        {
+          "name": "เป๊ปซี่ (กระป๋อง245ml)",
+          "description": "",
+          "price": 25,
+          "image_local": "dokjik/image/menu/9e6233dfc6f34fcb9447c9eaa7f7289c.jpg"
+        },
+        {
+          "name": "โค้ก (กระป๋อง250ml)",
+          "description": "",
+          "price": 25,
+          "image_local": "dokjik/image/menu/3309be213e644c84ae7a3f5145ca9586.jpg"
+        },
+        {
+          "name": "โกโก้",
+          "description": "",
+          "price": 55,
+          "image_local": "dokjik/image/menu/3354085cb6134837820fc82746b18225.jpg"
+        },
+        {
+          "name": "อเมริกาโน่",
+          "description": "",
+          "price": 50,
+          "image_local": "dokjik/image/menu/f907571505f64d6aa4461202a846ed84.jpg"
+        },
+        {
+          "name": "อเมริกาโน่น้ำผึ้ง",
+          "description": "",
+          "price": 55,
+          "image_local": "dokjik/image/menu/f37c24cf39324cfd8b838b257df39a04.jpg"
+        },
+        {
+          "name": "เอสเพรสโซ่",
+          "description": "",
+          "price": 65,
+          "image_local": "dokjik/image/menu/3894891e275f45d68db8063908bc7a2a.jpg"
+        },
+        {
+          "name": "คาปูชิโน่",
+          "description": "",
+          "price": 65,
+          "image_local": "dokjik/image/menu/467dbec422d74aa2b8c96eba52464513.jpg"
+        },
+        {
+          "name": "ลาเต้",
+          "description": "",
+          "price": 65,
+          "image_local": "dokjik/image/menu/1238d8502f754fee9738c32acb0c8dc4.jpg"
+        },
+        {
+          "name": "คาราเมลมัคคิอาโต้",
+          "description": "",
+          "price": 70,
+          "image_local": "dokjik/image/menu/d9a17cdd92d640a78ce0b6fac82cc0c2.jpg"
+        },
+        {
+          "name": "มอคค่า",
+          "description": "",
+          "price": 70,
+          "image_local": "dokjik/image/menu/ad1784b0ecdd41f99e090c2462ebfd6d.jpg"
+        },
+        {
+          "name": "โอวัลติน",
+          "description": "",
+          "price": 55,
+          "image_local": "dokjik/image/menu/e1717f747fb0470e92a5ac2828cf943a.jpg"
+        },
+        {
+          "name": "ไมโล",
+          "description": "",
+          "price": 55,
+          "image_local": "dokjik/image/menu/68153c32558e45a699b47c92463606d1.jpg"
+        },
+        {
+          "name": "ชาดำ",
+          "description": "",
+          "price": 40,
+          "image_local": "dokjik/image/menu/b04de4e3b426443c95f32ff2a9846138.jpg"
+        },
+        {
+          "name": "ชามะนาว",
+          "description": "",
+          "price": 45,
+          "image_local": "dokjik/image/menu/e75203c8e6504e788fca2ad89a738ee2.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T08:30:00+07:00",
+      "close_time": "1970-01-01T14:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T08:30:00+07:00",
+      "close_time": "1970-01-01T14:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T08:30:00+07:00",
+      "close_time": "1970-01-01T14:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T08:30:00+07:00",
+      "close_time": "1970-01-01T14:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

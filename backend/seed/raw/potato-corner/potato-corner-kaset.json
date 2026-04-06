@@ -1,0 +1,641 @@
+{
+  "store_type": "both",
+  "prefix_name": "Potato Corner มหาวิทยาลัยเกษตรศาสตร์ บางเขน",
+  "address_prefix": "1,  ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ตึกวิศวะอุสหการ)",
+  "latitude_center": 13.844711676784588,
+  "longitude_center": 100.56838983669877,
+  "store_category_names": [
+    "ฟาสต์ฟู้ด/จานด่วน",
+    "อาหารตามสั่ง"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "potato-corner/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ถึงคุณลูกค้าที่น่ารักครับ โตโต้มีเรื่องอยากบอก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ถึงคุณลูกค้าที่น่ารักครับ โตโต้มีเรื่องอยากบอก",
+          "description": "- วัตถุดิบและเครื่องปรุงที่เราใช้ ไม่มีส่วนผสมของหมู\n- เมนูของเราไม่เป็นมังสวิรัติ และอาจมีส่วนผสมของอาหารทะเล นม ถั่วเหลือง และไข่ นะครับ\n- ที่ร้านของเรา จะเป็นการทอดรวม และมีใช้อุปกรณ์ร่วมกันครับ\n- โตโต้แปะ QR Code ไว้ให้ ถ้าใครกลัวแพ้อะไร สามารถสแกนเช็คได้เลยครับ",
+          "price": 0,
+          "image_local": "potato-corner/image/menu/7784ce965ab84356aa4e25ea3ce5c1fb.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ไส้กรอกอีสานเซ็ต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "[โปรโมชั่น][ไส้กรอกอีสาน Set 1] Mega ไส้กรอกอีสาน + Mega ฟรายส์",
+          "description": "ลดพิเศษ! เหลือเพียง 165.- จากราคาปกติ 220.-",
+          "price": 165,
+          "image_local": "potato-corner/image/menu/a8a0d8fef3d14cdabda05d7b3ef88be7.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][ไส้กรอกอีสาน Set 2] Mega ไส้กรอกอีสาน + Jumbo ไก่ซุปเปอร์ป๊อป",
+          "description": "ลดพิเศษ! เหลือเพียง 165.- จากราคาปกติ 224.-",
+          "price": 165,
+          "image_local": "potato-corner/image/menu/51625be588464a3bb62d79c0ed606536.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][ไส้กรอกอีสาน Set 3] Mega ไส้กรอกอีสาน + Jumbo หนังไก่ทอดกรอบ",
+          "description": "ลดพิเศษ! เหลือเพียง 165.- จากราคาปกติ 220.-",
+          "price": 165,
+          "image_local": "potato-corner/image/menu/e2fa5fd0e1bf406da0826f6a796065cf.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][ไส้กรอกอีสาน Set 4] Mega ไส้กรอกอีสาน + Jumbo ชิกกี้นักเก็ต",
+          "description": "ลดพิเศษ! เหลือเพียง 165.- จากราคาปกติ 234.-",
+          "price": 165,
+          "image_local": "potato-corner/image/menu/38423d0949204539846b216e3187376c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ใหม่! ไส้กรอกอีสานไก่เนื้อแน่นๆ เปรี้ยวกำลังดี ปรุงรสเข้มข้น",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Large ไส้กรอกอีสาน",
+          "description": "ไส้กรอกอีสานไก่เนื้อแน่นๆ เปรี้ยวกำลังดี ปรุงรสเข้มข้น อร่อยจบในคำเดียว เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 75,
+          "image_local": "potato-corner/image/menu/4729c30dec1b487a80bd41330ac97e9f.jpg"
+        },
+        {
+          "name": "Jumbo ไส้กรอกอีสาน",
+          "description": "ไส้กรอกอีสานไก่เนื้อแน่นๆ เปรี้ยวกำลังดี ปรุงรสเข้มข้น อร่อยจบในคำเดียว เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 105,
+          "image_local": "potato-corner/image/menu/a882e63932ff4242adb01cac32aa7f33.jpg"
+        },
+        {
+          "name": "Mega ไส้กรอกอีสาน",
+          "description": "ไส้กรอกอีสานไก่เนื้อแน่นๆ เปรี้ยวกำลังดี ปรุงรสเข้มข้น อร่อยจบในคำเดียว เลือกคลุกผงได้ 2 รสชาติ",
+          "price": 125,
+          "image_local": "potato-corner/image/menu/aa1a5dcebe2041cf99f5fbca227a07e1.jpg"
+        },
+        {
+          "name": "Tera ไส้กรอกอีสาน",
+          "description": "ไส้กรอกอีสานไก่เนื้อแน่นๆ เปรี้ยวกำลังดี ปรุงรสเข้มข้น อร่อยจบในคำเดียว เลือกคลุกผงได้ 4 รสชาติ",
+          "price": 249,
+          "image_local": "potato-corner/image/menu/de06d5d6e231449ba8ea1d0fda537ca3.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "มีจำกัด! “ข้อไก่ทอด” ที่ทุกคนเรียกร้องให้กลับมา คลุกผงฉ่ำๆ อร่อยกรุบ เคี้ยวกรึบ แบบไม่ต้องง้อน้ำจิ้ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Large ข้อไก่ทอด",
+          "description": "มีจำกัด! “ข้อไก่ทอด” ที่ทุกคนเรียกร้องให้กลับมา คลุกผงฉ่ำๆ อร่อยกรุบ เคี้ยวกรึบ แบบไม่ต้องง้อน้ำจิ้ม เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 89,
+          "image_local": "potato-corner/image/menu/93eaefb45b5b4da4ac6b5dbe00ee1f49.jpg"
+        },
+        {
+          "name": "Jumbo ข้อไก่ทอด",
+          "description": "มีจำกัด! “ข้อไก่ทอด” ที่ทุกคนเรียกร้องให้กลับมา คลุกผงฉ่ำๆ อร่อยกรุบ เคี้ยวกรึบ แบบไม่ต้องง้อน้ำจิ้ม เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 125,
+          "image_local": "potato-corner/image/menu/dd63b752f1f144f5bec54e75cd9f6570.jpg"
+        },
+        {
+          "name": "Mega ข้อไก่ทอด",
+          "description": "มีจำกัด! “ข้อไก่ทอด” ที่ทุกคนเรียกร้องให้กลับมา คลุกผงฉ่ำๆ อร่อยกรุบ เคี้ยวกรึบ แบบไม่ต้องง้อน้ำจิ้ม เลือกคลุกผงได้ 2 รสชาติ",
+          "price": 159,
+          "image_local": "potato-corner/image/menu/32559653cc9e48ed961f09bc4ecb71ff.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้อไก่ทอดเซ็ต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "[โปรโมชั่น][ข้อไก่ทอด Set 1] Large ข้อไก่ทอด + Large ฟรายส์",
+          "description": "ลดพิเศษ! เหลือเพียง 115.- จากราคาปกติ 144.-",
+          "price": 115,
+          "image_local": "potato-corner/image/menu/e8e39bba334040eb88f6c78c21fab986.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][ข้อไก่ทอด Set 2] Jumbo ข้อไก่ทอด + Jumbo ฟรายส์",
+          "description": "ลดพิเศษ! เหลือเพียง 149.- จากราคาปกติ 200.-",
+          "price": 149,
+          "image_local": "potato-corner/image/menu/78ed1d1e9d8e40168955f5095de3b1f0.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][ข้อไก่ทอด Set 3] Mega ข้อไก่ทอด + Mega ฟรายส์",
+          "description": "ลดพิเศษ! เหลือเพียง 185.- จากราคาปกติ 254.-",
+          "price": 185,
+          "image_local": "potato-corner/image/menu/9591e9bcf74f472788a648197515d403.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "แฮมชีสสติ๊กเซ็ต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "[โปรโมชั่น][แฮมชีสสติ๊ก Set 1] Mega&Fries แฮมชีสสติ๊ก + Jumbo ฟรายส์ + เครื่องดื่ม 16 oz",
+          "description": "ลดพิเศษ! เหลือเพียง 189.- จากราคาปกติ 270.-",
+          "price": 189,
+          "image_local": "potato-corner/image/menu/c12207519c124943acb9c7ebe4b30f16.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][แฮมชีสสติ๊ก Set 2] Mega&Fries แฮมชีสสติ๊ก + Large ไก่ซุปเปอร์ป๊อป + เครื่องดื่ม 16 oz",
+          "description": "ลดพิเศษ! เหลือเพียง 189.- จากราคาปกติ 274.-",
+          "price": 189,
+          "image_local": "potato-corner/image/menu/91ad404cf18842828560e7d6589ba9fb.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][แฮมชีสสติ๊ก Set 3] Mega&Fries แฮมชีสสติ๊ก + Large หนังไก่ทอดกรอบ + เครื่องดื่ม 16 oz",
+          "description": "ลดพิเศษ! เหลือเพียง 189.- จากราคาปกติ 270.-",
+          "price": 189,
+          "image_local": "potato-corner/image/menu/c9e084b97ea34cd48be92df1625a5c38.jpg"
+        },
+        {
+          "name": "[โปรโมชั่น][แฮมชีสสติ๊ก Set 4] Mega&Fries แฮมชีสสติ๊ก + เครื่องดื่ม 16 oz",
+          "description": "ลดพิเศษ! เหลือเพียง 179.- จากราคาปกติ 195.-",
+          "price": 179,
+          "image_local": "potato-corner/image/menu/866d4dedf38c4ba8839b7e33b2438277.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ใหม่! แฮมชีสสติ๊ก มอสซาเรลล่าชีสแท้ๆ ชุบเกล็ดขนมปังทอดกรอบ สอดไส้แฮมไก่รมควันหอมๆ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Large แฮมชีสสติ๊ก",
+          "description": "ใหม่! แฮมชีสสติ๊ก มอสซาเรลล่าชีสแท้ ๆ ชุบเกล็ดขนมปังทอดกรอบ สอดไส้แฮมไก่รมควันหอม ๆ  เลือกคลุกผงได้ 1 รสชาติ \n*ความยืดของชีส อาจมีการเปลี่ยนแปลงไปตามอุณหภูมิสินค้า",
+          "price": 99,
+          "image_local": "potato-corner/image/menu/f26026a571e94fdaa2e7b0431174e032.jpg"
+        },
+        {
+          "name": "Jumbo แฮมชีสสติ๊ก",
+          "description": "ใหม่! แฮมชีสสติ๊ก มอสซาเรลล่าชีสแท้ ๆ ชุบเกล็ดขนมปังทอดกรอบ สอดไส้แฮมไก่รมควันหอม ๆ  เลือกคลุกผงได้ 1 รสชาติ \n*ความยืดของชีส อาจมีการเปลี่ยนแปลงไปตามอุณหภูมิสินค้า",
+          "price": 135,
+          "image_local": "potato-corner/image/menu/e93bc9bd0d9142eaacf9d4ecc5c85af2.jpg"
+        },
+        {
+          "name": "Mega&Fries แฮมชีสสติ๊ก",
+          "description": "ใหม่! แฮมชีสสติ๊ก มอสซาเรลล่าชีสแท้ ๆ ชุบเกล็ดขนมปังทอดกรอบ สอดไส้แฮมไก่รมควันหอม ๆ  เลือกคลุกได้ 1 รสชาติ และเลือกเฟรนช์ฟรายส์ได้ 1 รสชาติ\n*ความยืดของชีส อาจมีการเปลี่ยนแปลงไปตามอุณหภูมิสินค้า",
+          "price": 145,
+          "image_local": "potato-corner/image/menu/33aaeef8dae843b8982e2d7ce96eae02.jpg"
+        },
+        {
+          "name": "Giga&Fries แฮมชีสสติ๊ก",
+          "description": "ใหม่! แฮมชีสสติ๊ก มอสซาเรลล่าชีสแท้ ๆ ชุบเกล็ดขนมปังทอดกรอบ สอดไส้แฮมไก่รมควันหอม ๆ  เลือกคลุกได้ 1 รสชาติ และเลือกเฟรนช์ฟรายส์ได้ 2 รสชาติ\n*ความยืดของชีส อาจมีการเปลี่ยนแปลงไปตามอุณหภูมิสินค้า",
+          "price": 175,
+          "image_local": "potato-corner/image/menu/725ca4ea1481481fb0dd29e4c211727d.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "Large เป็ดป๊อป",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 89,
+          "image_local": "potato-corner/image/menu/3f4deaa948b545a28cd250ee13f5a8e7.jpg"
+        },
+        {
+          "name": "Jumbo เป็ดป๊อป",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 1 รสชาติ",
+          "price": 119,
+          "image_local": "potato-corner/image/menu/7e4495120ee0478ca0519ac30059905d.jpg"
+        },
+        {
+          "name": "Mega เป็ดป๊อป",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 2 รสชาติ",
+          "price": 159,
+          "image_local": "potato-corner/image/menu/df56831e0b524f718e52c1bb3f329059.jpg"
+        },
+        {
+          "name": "Giga&Fries เป็ดป๊อป",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกได้ 1 รสชาติ และเลือกเฟรนช์ฟรายส์ได้ 1 รสชาติ",
+          "price": 179,
+          "image_local": "potato-corner/image/menu/04b072571e0741cabb6dfe1e194f79da.jpg"
+        },
+        {
+          "name": "Large เป็ดป๊อป + ซอสเป็ดปักกิ่ง",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 1 รสชาติ มาพร้อมกับซอสเป็ดปักกิ่ง หวานกลมกล่อมกำลังดี",
+          "price": 99,
+          "image_local": "potato-corner/image/menu/04ac22956d9f482f846b3008f11e187b.jpg"
+        },
+        {
+          "name": "Jumbo เป็ดป๊อป + ซอสเป็ดปักกิ่ง",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 1 รสชาติ มาพร้อมกับซอสเป็ดปักกิ่ง หวานกลมกล่อมกำลังดี",
+          "price": 129,
+          "image_local": "potato-corner/image/menu/1cedac9ae7b84c298fe393cbafc4cb3a.jpg"
+        },
+        {
+          "name": "Mega เป็ดป๊อป + ซอสเป็ดปักกิ่ง",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกผงได้ 2 รสชาติ มาพร้อมกับซอสเป็ดปักกิ่ง หวานกลมกล่อมกำลังดี",
+          "price": 169,
+          "image_local": "potato-corner/image/menu/a10761fced0e4150bc09b951c500ebab.jpg"
+        },
+        {
+          "name": "Giga&Fries เป็ดป๊อป + ซอสเป็ดปักกิ่ง",
+          "description": "ใหม่! เป็ดป๊อบ เนื้อเป็ดชุบแป้งทอดกรุบกรอบ หอมเครื่องพะโล้ กัดคำไหนก็ได้ทั้งความกรอบนอก ฉ่ำใน เนื้อเป็ดเน้นๆ เลือกคลุกได้ 1 รสชาติ และเลือกเฟรนช์ฟรายส์ได้ 1 รสชาติ มาพร้อมกับซอสเป็ดปักกิ่ง หวานกลมกล่อมกำลังดี",
+          "price": 189,
+          "image_local": "potato-corner/image/menu/757a9ae7767b46afa1d4268a38f76480.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "กลับมาแล้ว! กุยช่ายฟรายส์ เมนูฮิตสุดไวรัล",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "กุยช่ายฟรายส์ [Large]",
+          "description": "กลับมาแล้ว! กุยช่ายฟรายส์ เมนูฮิตสุดไวรัลกับกุยช่ายทอดแบบแท่ง แป้งบางกรอบกำลังดี เนื้อด้านในนุ่มหนึบ ไส้กุยช่ายแน่นจัดเต็ม เลือกคลุกผงได้ 1 รสชาติ (7ชิ้น)",
+          "price": 69,
+          "image_local": "potato-corner/image/menu/add7e466cf374071a38f4e9409152d8e.jpg"
+        },
+        {
+          "name": "กุยช่ายฟรายส์ [Jumbo]",
+          "description": "กลับมาแล้ว! กุยช่ายฟรายส์ เมนูฮิตสุดไวรัลกับกุยช่ายทอดแบบแท่ง แป้งบางกรอบกำลังดี เนื้อด้านในนุ่มหนึบ ไส้กุยช่ายแน่นจัดเต็ม เลือกคลุกผงได้ 1 รสชาติ (11ชิ้น)",
+          "price": 95,
+          "image_local": "potato-corner/image/menu/bb0522a3d8e449f498e146bffd5027ee.jpg"
+        },
+        {
+          "name": "กุยช่ายฟรายส์ [Mega]",
+          "description": "กลับมาแล้ว! กุยช่ายฟรายส์ เมนูฮิตสุดไวรัลกับกุยช่ายทอดแบบแท่ง แป้งบางกรอบกำลังดี เนื้อด้านในนุ่มหนึบ ไส้กุยช่ายแน่นจัดเต็ม เลือกคลุกผงได้ 2 รสชาติ (14ชิ้น)",
+          "price": 119,
+          "image_local": "potato-corner/image/menu/5927b7dd9386433680864802c27928b6.jpg"
+        },
+        {
+          "name": "กุยช่ายฟรายส์ [Giga]",
+          "description": "กลับมาแล้ว! กุยช่ายฟรายส์ เมนูฮิตสุดไวรัลกับกุยช่ายทอดแบบแท่ง แป้งบางกรอบกำลังดี เนื้อด้านในนุ่มหนึบ ไส้กุยช่ายแน่นจัดเต็ม เลือกคลุกผงได้ 3 รสชาติ (21ชิ้น)",
+          "price": 159,
+          "image_local": "potato-corner/image/menu/74c2f38802e1487fb73346584945d383.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Toppings",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ชีสซี่ ซอส",
+          "description": "ชีสซอสเข้มข้น ที่ทำจากเชดดาร์ชีสแท้ๆ หอม มัน นัว จะดิป หรือจะราดก็อร่อยลงตัวกับทุกเมนู  ขนาด 1.5 oz",
+          "price": 25,
+          "image_local": "potato-corner/image/menu/eac2f4c928d540d19d8ef696c5574aec.jpg"
+        },
+        {
+          "name": "ชีสซี่ ดิป",
+          "description": "ชีสซอสเข้มข้น ที่ทำจากเชดดาร์ชีสแท้ๆ หอม มัน นัว จะดิป หรือจะราดก็อร่อยลงตัวกับทุกเมนู  ขนาด 6 oz",
+          "price": 55,
+          "image_local": "potato-corner/image/menu/2a16c12a5483447793ac94af12aa6167.jpg"
+        },
+        {
+          "name": "ซอสเป็ดปักกิ่ง",
+          "description": "ซอสเป็ดปักกิ่ง หวานกลมกล่อมกำลังดี หอมเครื่องพะโล้ กินคู่กับเมนูไหนก็อร่อย ขนาด 1.5 oz",
+          "price": 20,
+          "image_local": "potato-corner/image/menu/ed4ec7b300d24550bb94cc9badbd10bb.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Chicken Skin หนังไก่ทอดกรอบ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบลาร์จหนังไก่ทอดกรอบ (COMBO CHICKEN SKIN LARGE) Largeหนังไก่ทอดกรอบ+Largeฟรายส์",
+          "description": "จากราคาปกติ 130 บาท",
+          "price": 129,
+          "image_local": "potato-corner/image/menu/27a1d1ad6c934351b0eff64b3fb8784c.jpg"
+        },
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบจัมโบ้หนังไก่ทอดกรอบ (COMBO CHICKEN SKIN JUMBO) Jumboหนังไก่ทอดกรอบ+Jumboฟรายส์",
+          "description": "จากราคาปกติ 170 บาท",
+          "price": 159,
+          "image_local": "potato-corner/image/menu/80d39892e8e543b899b172e6273af591.jpg"
+        },
+        {
+          "name": "หนังไก่ทอดกรอบ ไซซ์ ลาร์จ (LARGE CRISPY CHICKEN SKIN)",
+          "description": "หนังไก่ทอดกรอบ ด้านนอกกรอบสะใจ ด้านใน Juicy สุดๆ ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 75,
+          "image_local": "potato-corner/image/menu/b3f8e415d1894e52951ee73338084464.jpg"
+        },
+        {
+          "name": "หนังไก่ทอดกรอบ ไซซ์ จัมโบ้ (JUMBO CRISPY CHICKEN SKIN)",
+          "description": "หนังไก่ทอดกรอบ ด้านนอกกรอบสะใจ ด้านใน Juicy สุดๆ ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 95,
+          "image_local": "potato-corner/image/menu/407864bbf29444aa97dbb764c0b7a887.jpg"
+        },
+        {
+          "name": "หนังไก่ทอดกรอบ ไซซ์ เมก้า (MEGA CRISPY CHICKEN SKIN)",
+          "description": "หนังไก่ทอดกรอบ ด้านนอกกรอบสะใจ ด้านใน Juicy สุดๆ ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 2 รสชาติ",
+          "price": 115,
+          "image_local": "potato-corner/image/menu/015fe64904a9452292f3a5ebf044a531.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูฮอตฮิต ต้องสั่ง!",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ เมก้า (MEGA FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 2 รสชาติ",
+          "price": 95,
+          "image_local": "potato-corner/image/menu/d9a7ef66ad9a40c395f9c3bdf24e7eb2.jpg"
+        },
+        {
+          "name": "เซ็ตคอมโบไก่ป๊อป ซูเปอร์ เทร่า SUPER TERA COMBO (MEGA CHICKEN POP + MEGA FRIES)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้อย่างละ 2 รสชาติ",
+          "price": 199,
+          "image_local": "potato-corner/image/menu/fb059f8beba941b28640b438f6b4c675.jpg"
+        },
+        {
+          "name": "WOW SET 1 - MEGA (FRIES) + Lime Soda 16 oz.",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกได้ 1 รสชาติ",
+          "price": 119,
+          "image_local": "potato-corner/image/menu/7674512fd02f4aacabfea2f5bfff441f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "สุดว้าวเซ็ต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "WOW SET 2 - MEGA (SUPER CHICKEN POP) + Lime Soda 16 oz.",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกได้ 2 รสชาติ",
+          "price": 149,
+          "image_local": "potato-corner/image/menu/9f955abada474b6bbe57df99b1365f28.jpg"
+        },
+        {
+          "name": "WOW SET 3 - GIGA FRIES + Lime Soda 16 oz. x 2",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกได้ 3 รสชาติ",
+          "price": 199,
+          "image_local": "potato-corner/image/menu/256f2d6a3b5f4f39b988468a757f2afa.jpg"
+        },
+        {
+          "name": "WOW SET 4- SUPER TERA COMBO (MEGA CHICKEN POP + MEGA FRIES) + Lime Soda 16 oz x 2 .",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกได้อย่างละ 2 รสชาติ",
+          "price": 239,
+          "image_local": "potato-corner/image/menu/559310dc5b064ccb823c8ab601b2a37c.jpg"
+        },
+        {
+          "name": "WOW SET 5- GIGA FRIES + JUMBO (SUPER CHICKEN POP)+LARGE (CHICKEN NUGGET)LIME SODA 16 oz. x 3",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกเฟรนช์ฟรายส์ได้ 3 รสชาติ และเลือกไก่ป๊อปและนักเก็ตได้อย่างละ 1 รสชาติ",
+          "price": 329,
+          "image_local": "potato-corner/image/menu/3ce3462f4bb14358847261778badce3b.jpg"
+        },
+        {
+          "name": "WOW SET 1 - MEGA (FRIES) + Lime Soda 16 oz.",
+          "description": "เซตประหยัดสุดว้าว ในราคาสุดคุ้ม!  เลือกได้ 1 รสชาติ",
+          "price": 119,
+          "image_local": "potato-corner/image/menu/7674512fd02f4aacabfea2f5bfff441f.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Fries",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ ลาร์จ (LARGE FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 55,
+          "image_local": "potato-corner/image/menu/3efc962e97ae4fedb8745fb340c34383.jpg"
+        },
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ จัมโบ้ (JUMBO FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 75,
+          "image_local": "potato-corner/image/menu/55d9e2e817da459d8d6af155ef43cc7f.jpg"
+        },
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ กิก้า (GIGA FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 3 รสชาติ",
+          "price": 155,
+          "image_local": "potato-corner/image/menu/38935402b825406da327a73094fce048.jpg"
+        },
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ เทร่า (TERA FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 4 รสชาติ",
+          "price": 195,
+          "image_local": "potato-corner/image/menu/16bbbdf6bbfa4d51a929c92d176fb01b.jpg"
+        },
+        {
+          "name": "เฟรนช์ฟรายส์ ไซซ์ เมก้า (MEGA FRIES)",
+          "description": "เฟรนช์ฟรายส์คุณภาพคัดสรร กรอบนอกนุ่มใน เนื้อสัมผัสสุดฟิน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 2 รสชาติ",
+          "price": 95,
+          "image_local": "potato-corner/image/menu/d9a7ef66ad9a40c395f9c3bdf24e7eb2.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "SUPER CHICKEN POP",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบลาร์จไก่ป๊อป (COMBO CHICKEN POP LARGE) Largeไก่ป๊อป+Largeฟรายส์",
+          "description": "จากราคาปกติ 134 บาท",
+          "price": 129,
+          "image_local": "potato-corner/image/menu/4bc4d211035d48d88e5c955bdaa9235e.jpg"
+        },
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบจัมโบ้ไก่ป๊อป (COMBO CHICKEN POP JUMBO) Jumboไก่ป๊อป+Jumboฟรายส์",
+          "description": "จากราคาปกติ 174 บาท",
+          "price": 159,
+          "image_local": "potato-corner/image/menu/31b69f8c66ef4b189a6cb3aa109340ad.jpg"
+        },
+        {
+          "name": "ไก่ป๊อป ไซซ์ ลาร์จ (LARGE SUPER CHICKEN POP)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 79,
+          "image_local": "potato-corner/image/menu/f49f414f968540db818beeec5aeef688.jpg"
+        },
+        {
+          "name": "ไก่ป๊อป ไซซ์ จัมโบ้ (JUMBO SUPER CHICKEN POP)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 1 รสชาติ",
+          "price": 99,
+          "image_local": "potato-corner/image/menu/5a2fe39052fd47d399e1dfd1f05bab8d.jpg"
+        },
+        {
+          "name": "ไก่ป๊อป ไซซ์ เมก้า (MEGA SUPER CHICKEN POP)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 2 รสชาติ",
+          "price": 129,
+          "image_local": "potato-corner/image/menu/7a1a7d5c70d84a34b7c23ad6a949e64a.jpg"
+        },
+        {
+          "name": "ไก่ป๊อป ไซซ์ กิก้า  (GIGA SUPER CHICKEN POP)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 3 รสชาติ",
+          "price": 179,
+          "image_local": "potato-corner/image/menu/017999e4b8f847a795fdc91b03d9dbf6.jpg"
+        },
+        {
+          "name": "ไก่ป๊อป ไซซ์ เทร่า (TERA SUPER CHICKEN POP)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้ 4 รสชาติ",
+          "price": 229,
+          "image_local": "potato-corner/image/menu/ce1e9029e7444c5b80273a9daaee4b54.jpg"
+        },
+        {
+          "name": "เซ็ตคอมโบไก่ป๊อป ซูเปอร์ เทร่า SUPER TERA COMBO (MEGA CHICKEN POP + MEGA FRIES)",
+          "description": "ไก่ซุปเปอร์ป๊อป ไก่ป๊อปเนื้อไก่แน่น นุ่มเด้ง กรอบนอกนุ่มใน ทอดสดใหม่ถ้วยต่อถ้วย เลือกได้อย่างละ 2 รสชาติ",
+          "price": 199,
+          "image_local": "potato-corner/image/menu/fb059f8beba941b28640b438f6b4c675.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ชิกกี้ นักเก็ต เนื้อไก่แน่นแบบตะโกน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบลาร์จชิกกี้นักเก็ต (COMBO CHICHY NUGGET LARGE) Largeชิกกี้นักเก็ต+Largeฟรายส์",
+          "description": "จากราคาปกติ 144 บาท",
+          "price": 135,
+          "image_local": "potato-corner/image/menu/ef770be3d0d34e86b88de7d59be6fa93.jpg"
+        },
+        {
+          "name": "(โปรโมชั่น) เซ็ตคอมโบจัมโบ้ชิกกี้นักเก็ต (COMBO CHICHY NUGGET JUMBO) Jumboนักเก็ต+Jumboฟรายส์",
+          "description": "จากราคาปกติ 178 บาท",
+          "price": 165,
+          "image_local": "potato-corner/image/menu/7be2cf1da4494a35b69653d0c3c71d85.jpg"
+        },
+        {
+          "name": "ชิกกี้ นักเก็ต ไซซ์ ลาร์จ 5 ชิ้น (Large Chicky Nugget [5Pcs.])",
+          "description": "ชิ้กกี้นักเก็ต นักเก็ตไก่เนื้อแน่นแบบเน้นๆ ทอดสดใหม่ถ้วยต่อถ้วย  อิ่มเน้นๆโปรตีนสูง เลือกได้ 1 รสชาติ",
+          "price": 89,
+          "image_local": "potato-corner/image/menu/e80fabbbaae142a19fae6a4c3f2e1eb3.jpg"
+        },
+        {
+          "name": "ชิกกี้ นักเก็ต ไซซ์ จัมโบ้ 7 ชิ้น (Jumbo Chicky Nugget [7Pcs.])",
+          "description": "ชิ้กกี้นักเก็ต นักเก็ตไก่เนื้อแน่นแบบเน้นๆ ทอดสดใหม่ถ้วยต่อถ้วย  อิ่มเน้นๆโปรตีนสูง เลือกได้ 1 รสชาติ",
+          "price": 109,
+          "image_local": "potato-corner/image/menu/aee6ad5d7a6343ea825ed2305212166d.jpg"
+        },
+        {
+          "name": "Mega Chicky Nugget เมก้า ชิกกี้ นักเก็ต [10ชิ้น]",
+          "description": "",
+          "price": 139,
+          "image_local": "potato-corner/image/menu/724a733098d54dc688174954aaaa5848.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "Drinks",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำมะนาวโซดา ขนาด 16 Oz.  (LIME SODA 16OZ)",
+          "description": "จากราคาปกติ 50 บาท",
+          "price": 50,
+          "image_local": "potato-corner/image/menu/c86fb7216cd84ae58f9c5cdb6ad0651c.jpg"
+        },
+        {
+          "name": "น้ำมะนาวโซดา ขนาด 22 Oz. (LIME SODA 22OZ)",
+          "description": "จากราคาปกติ 55 บาท",
+          "price": 55,
+          "image_local": "potato-corner/image/menu/a4e6d76c9f414983b2b4ad576291e7a4.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ ขนาด 16 Oz. (PEPSI 16OZ)",
+          "description": "",
+          "price": 40,
+          "image_local": "potato-corner/image/menu/cc46d3a7520945af8e06d088e25e4c88.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ ขนาด 22 Oz. (PEPSI 22OZ)",
+          "description": "",
+          "price": 45,
+          "image_local": "potato-corner/image/menu/f70429f145b940b7a94a7a79a0716e03.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ ซีโร่ ชูการ์ ขนาด 16 Oz. (PEPSI ZERO SUGER 16OZ)",
+          "description": "",
+          "price": 40,
+          "image_local": "potato-corner/image/menu/50a7afbdc62946c79fe1a7d40fea3735.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ ซีโร่ ชูการ์ ขนาด 22 Oz. (PEPSI ZERO SUGER 22OZ)",
+          "description": "",
+          "price": 45,
+          "image_local": "potato-corner/image/menu/aaf43fd1fb074cd1992debec8ea2113a.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ แมกซ์ ขนาด 16 Oz. (PEPSI MAX 16OZ)",
+          "description": "",
+          "price": 40,
+          "image_local": "potato-corner/image/menu/699ae8a18186423aa60ac3594a4181a7.jpg"
+        },
+        {
+          "name": "น้ำเป๊ปซี่ แมกซ์ ขนาด 22 Oz. (PEPSI MAX 22OZ)",
+          "description": "",
+          "price": 45,
+          "image_local": "potato-corner/image/menu/37ef5af3ad4842eabce0fcafaa8a8a05.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T10:00:00+07:00",
+      "close_time": "1970-01-01T19:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

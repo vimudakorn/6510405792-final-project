@@ -1,0 +1,183 @@
+{
+  "store_type": "both",
+  "prefix_name": "Rice&Coffee เกษตรศาสตร์ บางเขน",
+  "address_prefix": "50, ถนนพหลโยธิน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (50 ซอยสุวรรณวาวกสิกิจ แขวงลาดยาว เขตจตุจักร กรุงเทพมหานคร)",
+  "latitude_center": 13.852118470978377,
+  "longitude_center": 100.57067105546594,
+  "store_category_names": [
+    "ร้านกาแฟ/ชา"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "ricecoffee/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ของหวาน เบเกอรี่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "บัตเตอร์ครัวซองต์",
+          "description": "",
+          "price": 95,
+          "image_local": "ricecoffee/image/menu/3b244f76e7e44dfabb44475430c67644.jpg"
+        },
+        {
+          "name": "อัลมอนด์ ครัวซองต์",
+          "description": "",
+          "price": 95,
+          "image_local": "ricecoffee/image/menu/bdbe777d627e43658d582724ace7d2a6.jpg"
+        },
+        {
+          "name": "ซอฟคุกกี้",
+          "description": "",
+          "price": 75,
+          "image_local": "ricecoffee/image/menu/1b51d969323847e893808cccdd2c93fc.jpg"
+        },
+        {
+          "name": "บราวนี่",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/f37717fd8406448995a6aedb0f08d000.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าว-มาม่า",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวกะเพราหมูสับ (ไม่รวมไข่ดาว)",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/86ee4339fc8d4ac6b81016a6aaf03ecf.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เฟรนฟรายส์",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เฟรนช์ฟรายส์",
+          "description": "",
+          "price": 89,
+          "image_local": "ricecoffee/image/menu/9ff3367abaa844739d31e596169d0390.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เครื่องดื่ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำดื่ม (ขวด)",
+          "description": "",
+          "price": 15,
+          "image_local": "ricecoffee/image/menu/080636d82f51435a945f4f193f5eadf8.jpg"
+        },
+        {
+          "name": "เป๊ปซี่",
+          "description": "",
+          "price": 35,
+          "image_local": "ricecoffee/image/menu/f9d63f63bf3045bc86e348def850be50.jpg"
+        },
+        {
+          "name": "เอสเพรสโซ่",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/e9cbe5117b72423283bffd43fe6af5fd.jpg"
+        },
+        {
+          "name": "คาปูชิโน่",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/c6f8810d3cb64f709e06ea527a37435b.jpg"
+        },
+        {
+          "name": "มอคค่า",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/28d338cdf0284f57ac6c695d98cca926.jpg"
+        },
+        {
+          "name": "อเมริกาโน่",
+          "description": "",
+          "price": 70,
+          "image_local": "ricecoffee/image/menu/51a0e117b8204c5db0fb7205b4c6ee6a.jpg"
+        },
+        {
+          "name": "ลาเต้",
+          "description": "",
+          "price": 85,
+          "image_local": "ricecoffee/image/menu/8dc8256c4f7c4829b86f5cefaff26b21.jpg"
+        },
+        {
+          "name": "นมคาราเมล",
+          "description": "",
+          "price": 70,
+          "image_local": "ricecoffee/image/menu/217a4253f438426d8538e35ecdaf779e.jpg"
+        },
+        {
+          "name": "โกโก้",
+          "description": "",
+          "price": 70,
+          "image_local": "ricecoffee/image/menu/68bd985569b245fa9f3d4a6ac3b7448f.jpg"
+        },
+        {
+          "name": "ชาไทย",
+          "description": "",
+          "price": 70,
+          "image_local": "ricecoffee/image/menu/4497d74610e148fa9c0a6f0c440b7f49.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 4.193548387096774
+}

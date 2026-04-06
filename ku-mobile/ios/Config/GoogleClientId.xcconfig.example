@@ -1,0 +1,4 @@
+// Google Client ID for URL Scheme
+// Copy this file to GoogleClientId.xcconfig and fill in your actual Google Client ID
+GOOGLE_CLIENT_ID = YOUR_GOOGLE_CLIENT_ID_HERE
+

@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "seed_version": "v1",
+    "mode": "db_direct",
+    "dataset_name": "realistic-training-set",
+    "timezone": "Asia/Bangkok"
+  },
+  "users": [
+    {
+      "code": "owner_001",
+      "role": "store_owner",
+      "email": "owner_001@example.com",
+      "password": "Seed@1234",
+      "first_name": "Somchai",
+      "last_name": "Jaidee",
+      "gender": "male",
+      "dob": "1998-05-20",
+      "phone_number": "0810000001"
+    }
+  ],
+  "stores": [
+    {
+      "code": "store_001",
+      "owner_code": "owner_001",
+      "store_name": "Dorm Rice Bowl",
+      "store_type": "both",
+      "store_status": "open",
+      "is_verify": true,
+      "store_image_path": "demo/seed-api/files/store_image_01.txt",
+      "address": "Kasetsart University Gate 2",
+      "latitude": 13.8472,
+      "longitude": 100.5718,
+      "phone_number": "021111001",
+      "store_category_names": ["อาหารตามสั่ง", "เครื่องดื่ม"],
+      "open_times": [
+        {
+          "day_of_week": 1,
+          "open_time": "1970-01-01T08:00:00Z",
+          "close_time": "1970-01-01T20:00:00Z"
+        }
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "code": "menu_001",
+      "store_code": "store_001",
+      "food_category_name": "ข้าว",
+      "topic": "Main",
+      "name": "Chicken Basil Rice",
+      "description": "Spicy basil chicken with jasmine rice",
+      "image_path": "demo/seed-api/files/menu_image_01.txt",
+      "price": 65,
+      "discount": 0,
+      "stock": 120,
+      "attributes": [
+        {
+          "topic": "Spice Level",
+          "is_required": true,
+          "is_multiple": false,
+          "selected_count": 1,
+          "values": [
+            { "topic": "Mild", "price": 0 },
+            { "topic": "Hot", "price": 0 }
+          ]
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "code": "order_0001",
+      "customer_code": "customer_001",
+      "store_code": "store_001",
+      "order_type": "delivery",
+      "payment_type": "cash",
+      "status": "completed",
+      "created_at": "2026-03-01T12:15:00+07:00",
+      "completed_at": "2026-03-01T12:50:00+07:00",
+      "transport_price": 15,
+      "snapshot_customer_name": "Mali Sukjai",
+      "snapshot_customer_phone": "0820000001",
+      "snapshot_customer_address": "KU Dorm",
+      "snapshot_customer_address_name": "Dorm",
+      "snapshot_customer_latitude": 13.8471,
+      "snapshot_customer_longitude": 100.5719,
+      "items": [
+        {
+          "menu_code": "menu_001",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "order_code": "order_0001",
+      "target": "store",
+      "rating": 5,
+      "comment": "Fast and tasty",
+      "created_at": "2026-03-01T13:10:00+07:00"
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "store_type": "both",
+  "prefix_name": "อาหารตามสั่ง ร้านครัวคุณยุ้ย ศูนย์อาหารคณะวิทยาศาสตร์ ร้าน 12 คณะวิทยาศาสตร์",
+  "address_prefix": "50, งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (มีเซเว่นหน้าบันได ชั้น 2 ร้านเบอร์ 12)",
+  "latitude_center": 13.845726044676157,
+  "longitude_center": 100.57101840153337,
+  "store_category_names": [
+    "อาหารไทย",
+    "อาหารตามสั่ง"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "khunyui/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "อาหารจานเดียว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไก่ทอดซอสน้ำปลา",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/8b6a07c070cd43fca9b176ae98c4fa7c.jpg"
+        },
+        {
+          "name": "ข้าวปลาแกะ",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/5f26f341ef9848f98beda0220941d908.jpg"
+        },
+        {
+          "name": "ข้าวราดหมูกรอบผัดไข่",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/e95ef5cce77c470598035a41422c6a71.jpg"
+        },
+        {
+          "name": "พะแนงหมูราดข้าว",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/f6ab576f12b6430db079678b1a8122b4.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวไข่เจียว",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไข่เจียวหมูสับ",
+          "description": "",
+          "price": 50,
+          "image_local": "khunyui/image/menu/fcaf3d42476d422a92294e809e1352d3.jpg"
+        },
+        {
+          "name": "ข้าวไข่เจียวไก่สับ",
+          "description": "",
+          "price": 50,
+          "image_local": "khunyui/image/menu/c7482684f12b4177b76bf1451c6b91f9.jpg"
+        },
+        {
+          "name": "ข้าวไข่เจียวทรงเครื่อง",
+          "description": "",
+          "price": 50,
+          "image_local": "khunyui/image/menu/4d35e3f0d66b4e7c988d22190e13bf9c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวไข่ข้น",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไข่ข้นกุ้ง",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/6f83e5bc9c2243cb929b5d13d40d1b73.jpg"
+        },
+        {
+          "name": "ข้าวไข่ข้นธรรมดา",
+          "description": "",
+          "price": 40,
+          "image_local": "khunyui/image/menu/e09f2a4de6c84a79a05ae2aea2a8e702.jpg"
+        },
+        {
+          "name": "ข้าวไข่ข้นหมูสับ",
+          "description": "",
+          "price": 65,
+          "image_local": "khunyui/image/menu/6dada8bddc024d1a89bc9756a192e876.jpg"
+        },
+        {
+          "name": "ข้าวไข่ข้นเบคอน",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/3eafb5a0d44f40e0a0005e5f1451e8b4.jpg"
+        },
+        {
+          "name": "ข้าวไข่ข้นแฮม",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/dbd8cc435f3946d78e2fef391a6b3038.jpg"
+        },
+        {
+          "name": "ข้าวไข่ข้นหมูสับคั่วพริกเกลือ",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/18e618bbd7ca465e9642401909541014.jpg"
+        },
+        {
+          "name": "ข้าวหมูเกาหลีไข่ข้นราดข้าว",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/af3253bc7a894e42bda1ae9d2a91a308.jpg"
+        },
+        {
+          "name": "กะเพราหมูสับเบคอนไข่ข้น",
+          "description": "",
+          "price": 109,
+          "image_local": "khunyui/image/menu/efab920edc6e4c4ca2d8b92681b62876.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวกะเพรา",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "กะเพราหมูสับพริกแห้งราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/3c0ce1aeccad4344952aa4380536657e.jpg"
+        },
+        {
+          "name": "กะเพราหมูสับราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/fb8c0e63525542d0943d3b95fd2ca4f0.jpg"
+        },
+        {
+          "name": "กะเพราไก่พริกแห้งราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/8dc8be014a0944a090215439ce1a7a52.jpg"
+        },
+        {
+          "name": "กะเพราหอยแมลงภู่ราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/efe67371ae0b44acb7dcc9c629ebaf7e.jpg"
+        },
+        {
+          "name": "กะเพราหมูกรอบราดข้าว",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/7a825d9aef384210acc84aed5cd749f6.jpg"
+        },
+        {
+          "name": "ผักบุ้งหมูกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/4adc1627875941a68517279928eb8f76.jpg"
+        },
+        {
+          "name": "กะเพราปลาดุกกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/7439cf42f13a49d5b5cb151765ddace2.jpg"
+        },
+        {
+          "name": "กะเพราไก่กรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/2f1f8e8812c140a7b40fb9484c2ab266.jpg"
+        },
+        {
+          "name": "ข้าวกะเพราหมูสับหน่อไม้สด",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/eb166a3c683949bc986856777b27de4e.jpg"
+        },
+        {
+          "name": "กะเพราเนื้อหน่อไม้สดราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/fb1a5def21e94b749f0c2fdd9e5bda1e.jpg"
+        },
+        {
+          "name": "กะเพราหมูสับเบคอนไข่ข้น",
+          "description": "",
+          "price": 109,
+          "image_local": "khunyui/image/menu/efab920edc6e4c4ca2d8b92681b62876.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดฉ่า",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัดฉ่าทะเลราดข้าว",
+          "description": "",
+          "price": 95,
+          "image_local": "khunyui/image/menu/1c89cb9e0a944718a5995d743157b4b1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ราดหน้า",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวคั่วไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/1608dd88ebf0420aabfe66eb0bca4dae.jpg"
+        },
+        {
+          "name": "ผัดซีอิ๊วหมูเส้นใหญ่",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/f984ec53d88d46a9ba76d0025ed965d0.jpg"
+        },
+        {
+          "name": "ราดหน้าทะเล",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/217f70d737484811a3b6474275f09476.jpg"
+        },
+        {
+          "name": "ราดหน้าหมูหมัก",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/2540ad80d0c743d29057c53ac9e8a1f1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ข้าวผัด",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวผัดทะเล",
+          "description": "",
+          "price": 95,
+          "image_local": "khunyui/image/menu/8b83dfe2d4d6495ba50391e33d15aa98.jpg"
+        },
+        {
+          "name": "ข้าวผัดหมูโบราณ",
+          "description": "อร่อยมาก...แนะนำค่ะ💥",
+          "price": 75,
+          "image_local": "khunyui/image/menu/269cb49f5b084b92ac8685b3937d2e3d.jpg"
+        },
+        {
+          "name": "ข้าวผัดปลาหมึก",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/56c219f8af0147a8b42e9a5ebe3ac294.jpg"
+        },
+        {
+          "name": "ข้าวผัดกุ้ง",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/19c6ea63d49f48a38290d2bf3a764855.jpg"
+        },
+        {
+          "name": "ข้าวผัดหมูกรอบ",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/586b769f1f1b428987d70b25f533ab2a.jpg"
+        },
+        {
+          "name": "ข้าวผัดต้มยำกุ้ง",
+          "description": "",
+          "price": 95,
+          "image_local": "khunyui/image/menu/dcc943e0ccfb4198936b3841a68f1a8d.jpg"
+        },
+        {
+          "name": "ข้าวผัดปลาทูชะอม",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/0b40e4cd608642daa50a270e253cfe4a.jpg"
+        },
+        {
+          "name": "ข้าวผัดหมู",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/2ae6a4518f7645a0b795e732229415d9.jpg"
+        },
+        {
+          "name": "ข้าวผัดไก่",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/575c85a802ea410ca6c93762f5337618.jpg"
+        },
+        {
+          "name": "ข้าวผัดหมูสับ",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/9f09a2fb50d349a59bc4f691d70d4710.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดพริกแกง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "พริกแกงหมูกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/b3e65c50e5a245809939377edce53f6e.jpg"
+        },
+        {
+          "name": "หมูชิ้นผัดพริกแกงใต้ราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/9cb6941c8b9e4ce09b65ee0527292637.jpg"
+        },
+        {
+          "name": "แกงคั่วหมูสับราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/c3bf1ccbcc62418a8c18973ab4385694.jpg"
+        },
+        {
+          "name": "ผัดพริกแกงไก่ราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/454e204039034901b6302340c0b61b07.jpg"
+        },
+        {
+          "name": "เนื้อผัดพริกแกงใต้ราดข้าว",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/57d56d371953421e896868b54e40436e.jpg"
+        },
+        {
+          "name": "เนื้อผัดพริกแกงถั่วราดข้าว",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/f61bce01c50a47cf9425c5020a0dc192.jpg"
+        },
+        {
+          "name": "สามชั้นผัดพริกแกงราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/e5310ef72ad947d098f4926b1d9b213a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "คั่วพริกเกลือ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวไข่ข้นหมูสับคั่วพริกเกลือ",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/18e618bbd7ca465e9642401909541014.jpg"
+        },
+        {
+          "name": "สามชั้นคั่วพริกเกลือราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/f34c1ef2bc7b487fb7e9066c1707879b.jpg"
+        },
+        {
+          "name": "หมูกรอบคั่วพริกเกลือราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/430a4fdb221243bfa2bc212d76452868.jpg"
+        },
+        {
+          "name": "หมูสับคั่วพริกเกลือราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/90482bfef2004ea4b65a9054bff8d497.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "สุกี้",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "สุกี้แห้งหมู",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/fc0faf0d81ae44cfb5ad3ce8b99ae8db.jpg"
+        },
+        {
+          "name": "สุกี้น้ำหมู",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/ac8eb4cb41a54edea3b712dca52be90a.jpg"
+        },
+        {
+          "name": "สุกี้น้ำทะเล",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/9c13dce2c9344df8a3a89bfda4aa7c35.jpg"
+        },
+        {
+          "name": "สุกี้แห้งทะเล",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/5a845a9c43aa45c78bf385a9aa8982cb.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดไทย",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัดไทยวุ้นเส้นกุ้งสด",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/09997452b88e477ea41538058845b8b1.jpg"
+        },
+        {
+          "name": "ผัดไทยกุ้งสดเส้นจันท์",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/5b62fc1636f54e889112435e606f91a1.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดผงกะหรี่",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ข้าวราดผัดผงกะหรี่กุ้ง",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/18c51a5589c840fcaf7f8d94b17b020f.jpg"
+        },
+        {
+          "name": "ข้าวราดหมึกผัดผงกะหรี่",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/96bf5116febe4dc49090224dfb268c9b.jpg"
+        },
+        {
+          "name": "ผัดผงกะหรี่ทะเลราดข้าว",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/57d8bad9b37c4a9196702150b65d5629.jpg"
+        },
+        {
+          "name": "หมูชิ้นผัดผงกะหรี่ราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/d898ee4bde654a03b502af549e705bcb.jpg"
+        },
+        {
+          "name": "หมูกรอบผัดผงกะหรี่ราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/b064420ef04241109d8d99f6414db855.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "แกงพะแนง",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "พะแนงหมูราดข้าว",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/f6ab576f12b6430db079678b1a8122b4.jpg"
+        },
+        {
+          "name": "พะแนงเนื้อราดข้าว",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/bc2e58d105da47ee8a0aab141b2a2093.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เซตสุดฮิต",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "[เซตสุดฮิต] ข้าวไข่ข้นหมูสับ + พริกแกงหมูกรอบราดข้าว",
+          "description": "1x ข้าวไข่ข้นหมูสับ\n1x พริกแกงหมูกรอบราดข้าว",
+          "price": 160,
+          "image_local": "khunyui/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        },
+        {
+          "name": "[เซตสุดฮิต] ข้าวไข่ข้นหมูสับ + กะเพราหมูกรอบราดข้าว",
+          "description": "1x ข้าวไข่ข้นหมูสับ\n1x กะเพราหมูกรอบราดข้าว",
+          "price": 160,
+          "image_local": "khunyui/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        },
+        {
+          "name": "[เซตสุดฮิต] ข้าวไข่ข้นหมูสับคั่วพริกเกลือ + ข้าวไข่ข้นหมูสับ",
+          "description": "1x ข้าวไข่ข้นหมูสับ\n1x ข้าวไข่ข้นหมูสับคั่วพริกเกลือ",
+          "price": 160,
+          "image_local": "khunyui/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        },
+        {
+          "name": "[เซตสุดฮิต] ข้าวไข่ข้นหมูสับ + ผัดฉ่าทะเลราดข้าว",
+          "description": "1x ข้าวไข่ข้นหมูสับ\n1x ผัดฉ่าทะเลราดข้าว",
+          "price": 170,
+          "image_local": "khunyui/image/menu/6ea8b79c344343b69ce073d02e5a91a8.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดผัก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ต้นอ่อนทานตะวันผัดหมูกรอบราดข้าว",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/f3a8e548f3f940ea95464483a4a08188.jpg"
+        },
+        {
+          "name": "คะน้าหมูกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/ec58bab60b9a47719cb83daed6a91557.jpg"
+        },
+        {
+          "name": "ผัดคะน้าหมูชิ้นราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/8b73b455c3484564bfcd32253d7e76b3.jpg"
+        },
+        {
+          "name": "ผัดผักบุ้งหมูสับราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/a5e8119a3a474e589fa3426ad1674f3f.jpg"
+        },
+        {
+          "name": "ผัดผักบุ้งหมูกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/d8cc48d5caa9483496447104e888be79.jpg"
+        },
+        {
+          "name": "ผัดกะหล่ำปลีหมูกรอบราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/188c6f03749941cfab62db9bc169000b.jpg"
+        },
+        {
+          "name": "ผัดกะหล่ำปลีหมูสับราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/74f064a40577432098a4f8ae5768787a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดพริกหยวก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัดพริกหยวกหมูราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/888cfaa8cf374e24bfd7a55adf96faee.jpg"
+        },
+        {
+          "name": "ตับผัดพริกหยวกราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/75d8030529b445608f962a06708dd4a2.jpg"
+        },
+        {
+          "name": "กุ้งผัดพริกหยวกราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/25d85b055cd14deaaa58d1f4c2e9dd3c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "เมนูเส้น",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวคั่วไก่",
+          "description": "",
+          "price": 80,
+          "image_local": "khunyui/image/menu/1608dd88ebf0420aabfe66eb0bca4dae.jpg"
+        },
+        {
+          "name": "ผัดซีอิ๊วหมูเส้นใหญ่",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/f984ec53d88d46a9ba76d0025ed965d0.jpg"
+        },
+        {
+          "name": "มาม่าขี้เมาทะเล",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/2866f507a30e494a801402644149e551.jpg"
+        },
+        {
+          "name": "ก๋วยเตี๋ยวคั่วทะเล",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/540a887ab4614c8aa11112c739ce19a9.jpg"
+        },
+        {
+          "name": "มาม่ากะเพราหมูกรอบ",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/82925745861a4676b584555c362a1dbf.jpg"
+        },
+        {
+          "name": "กะเพราหมูสับเบคอนไข่ข้น",
+          "description": "",
+          "price": 109,
+          "image_local": "khunyui/image/menu/efab920edc6e4c4ca2d8b92681b62876.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ทอดกระเทียม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "หมูกรอบทอดกระเทียมราดข้าว",
+          "description": "",
+          "price": 85,
+          "image_local": "khunyui/image/menu/df759bc57cbc4329a9be7f0f471e40c8.jpg"
+        },
+        {
+          "name": "หมูสับกระเทียมราดข้าว",
+          "description": "",
+          "price": 70,
+          "image_local": "khunyui/image/menu/2dda2761e6e742a1840dc6301c784f29.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดไข่เค็ม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "หมูสับผัดไข่เค็มราดข้าว",
+          "description": "",
+          "price": 75,
+          "image_local": "khunyui/image/menu/4b3fea8c76e84e29a384d551255e1e43.jpg"
+        },
+        {
+          "name": "หมึกผัดไข่เค็มราดข้าว",
+          "description": "",
+          "price": 90,
+          "image_local": "khunyui/image/menu/032f8825338649d68d9281fa1df4889f.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T07:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

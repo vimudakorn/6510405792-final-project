@@ -1,0 +1,134 @@
+{
+  "store_type": "both",
+  "prefix_name": "มก. เกี๊ยวทอดนครปฐม ม.เกษตรศาสตร์ บางเขน",
+  "address_prefix": "50, มหาวิทยาลัยเกษตรศาสตร์ บางเขน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ร้านเกี๊ยวทอดนครปฐม เบอร์42)",
+  "latitude_center": 13.848728100985447,
+  "longitude_center": 100.56719989457883,
+  "store_category_names": [
+    "อื่นๆ"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "keawtod/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ทอดทานเพลิน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เกี๊ยวหมูทอด 7 ชิ้น",
+          "description": "",
+          "price": 16,
+          "image_local": "keawtod/image/menu/95952a9f6c5244db9467b953de2fd2fe.jpg"
+        },
+        {
+          "name": "เกี๊ยวปลาทอด 7 ชิ้น",
+          "description": "เกี๊ยวไส้เนื้อปลาบด",
+          "price": 16,
+          "image_local": "keawtod/image/menu/35d4b16829214116b701238c16b70993.jpg"
+        },
+        {
+          "name": "เกี๊ยวกุยช่ายทอด 7 ชิ้น",
+          "description": "เกี๋ยวไส้ใบกุยช่าย ไม่มีส่วนผสมของเนื้อสัตว์\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/ed895e3abac341a58ebcc04131fdb8f7.jpg"
+        },
+        {
+          "name": "เกี๊ยวห่อไข่นกกระทา 3 ลูก",
+          "description": "เกี๊ยวห่อไข่นกกระทา 1 ไม้ (3ลูก)\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/ecb51124ba4c46f5a674641a6d018f06.jpg"
+        },
+        {
+          "name": "ไส้กรอกแดงในตำนาน 5 ชิ้น",
+          "description": "",
+          "price": 16,
+          "image_local": "keawtod/image/menu/4c91ada3a20140aabafd52837faa4ef7.jpg"
+        },
+        {
+          "name": "ลูกชิ้นปลาระเบิด 8 ลูก",
+          "description": "",
+          "price": 16,
+          "image_local": "keawtod/image/menu/9d1290e6af2a4884b8e93e14dd6cb12e.jpg"
+        },
+        {
+          "name": "เกี๊ยวผักโขมทอด 7 ชิ้น",
+          "description": "เกี๊ยวทอดไส้ผักโขม 7 ชิ้น\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/c0ad7c24f466495cad0f562ac0f7494c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "มังสวิรัติทานเพลิน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "เกี๊ยวกุยช่ายทอด 7 ชิ้น",
+          "description": "เกี๋ยวไส้ใบกุยช่าย ไม่มีส่วนผสมของเนื้อสัตว์\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/ed895e3abac341a58ebcc04131fdb8f7.jpg"
+        },
+        {
+          "name": "เกี๊ยวห่อไข่นกกระทา 3 ลูก",
+          "description": "เกี๊ยวห่อไข่นกกระทา 1 ไม้ (3ลูก)\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/ecb51124ba4c46f5a674641a6d018f06.jpg"
+        },
+        {
+          "name": "เกี๊ยวผักโขมทอด 7 ชิ้น",
+          "description": "เกี๊ยวทอดไส้ผักโขม 7 ชิ้น\nมังสวิรัติทานได้ค่ะ",
+          "price": 16,
+          "image_local": "keawtod/image/menu/c0ad7c24f466495cad0f562ac0f7494c.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "น้ำหวานอย่างไทย",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำใบเตยใส่น้ำแข็ง 1 ถุง",
+          "description": "น้ำใบเตย ดับกระหาย ใส่ถุงขนาด 6*9",
+          "price": 12,
+          "image_local": "keawtod/image/menu/a68cfaecaf754ff6862b37512aac46fd.jpg"
+        },
+        {
+          "name": "น้ำใบเตยเปล่า (ไม่ใส่น้ำแข็ง) 1 ถุง",
+          "description": "น้ำใบเตย ดับกระหาย ใส่ถุงขนาด 6*9 ปริมาณตามภาพ",
+          "price": 18,
+          "image_local": "keawtod/image/menu/67639fd61d9244d89199c47d588933cb.jpg"
+        },
+        {
+          "name": "น้ำลำไยเปล่า (ไม่ใส่น้ำแข็ง)",
+          "description": "น้ำลำไย ดับกระหาย ใส่ถุงขนาด 6*9",
+          "price": 32,
+          "image_local": "keawtod/image/menu/7181021e31eb4249ad5a358168ad5008.jpg"
+        },
+        {
+          "name": "น้ำลำไย ใส่น้ำแข็ง 1 ถุง",
+          "description": "น้ำลำไย ใส่น้ำแข็งพร้อมดื่ม ดับกระหาย \nใส่ถุงขนาด 6*9",
+          "price": 18,
+          "image_local": "keawtod/image/menu/52cca81ce29d476e9cd4ff7f61abcc15.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T03:00:00+07:00",
+      "close_time": "1970-01-01T03:30:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

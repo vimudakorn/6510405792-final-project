@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "seed_version": "v1",
+    "dataset_name": "realistic-25-stores-training",
+    "timezone": "Asia/Bangkok"
+  },
+  "generation": {
+    "seed": 42,
+    "explicit_stores": true,
+    "target_stores": 25,
+    "target_orders": 1000,
+    "owner_count": 25,
+    "customer_count": 180,
+    "days_back": 45,
+    "default_password": "Seed@1234"
+  },
+  "store_category_names": [
+    "สตรีทฟู้ด/รถเข็น",
+    "ชานมไข่มุก",
+    "อาหารญี่ปุ่น",
+    "อาหารอีสาน",
+    "อาหารไทย",
+    "อาหารทะเล",
+    "อาหารเช้า",
+    "ก๋วยเตี๋ยว",
+    "ของหวาน",
+    "ร้านกาแฟ",
+    "เบเกอรี่/เค้ก",
+    "อาหารตามสั่ง",
+    "อาหารจีน",
+    "อาหารจานเดียว",
+    "ข้าวต้ม",
+    "ฟาสต์ฟู้ด",
+    "อาหารเวียดนาม",
+    "ซูชิ",
+    "อาหารคลีน/สลัด",
+    "ติ่มซำ",
+    "อื่นๆ"
+  ],
+  "food_category_names": [
+    "ข้าว",
+    "ก๋วยเตี๋ยว",
+    "เครื่องดื่ม",
+    "ของหวาน",
+    "สลัด",
+    "นานาชาติ"
+  ],
+  "store_templates": [],
+  "store_template_paths": [
+    "seed/raw/starbucks/starbucks-kaset.json",
+    "seed/raw/pkorn/korn-kaset.json",
+    "seed/raw/lhorkwian/lhorkwian-kaset.json",
+    "seed/raw/aimem/aimem-kaset.json",
+    "seed/raw/blockcal/blockcal-kaset.json",
+    "seed/raw/dairyqueen/dairyqueen-kaset.json",
+    "seed/raw/kanomjeen/kanomjeen-kaset.json",
+    "seed/raw/keawtod/keawtod-kaset.json",
+    "seed/raw/yumsud/yumsud-kaset.json",
+    "seed/raw/noodle-fish/noodle-fish-kaset.json",
+    "seed/raw/unimensa/unimensa-kaset.json",
+    "seed/raw/chokdee/chokdee-kaset.json",
+    "seed/raw/khunyui/khunyui-kaset.json",
+    "seed/raw/rhino/rhino-kaset.json",
+    "seed/raw/angle/angle-kaset.json",
+    "seed/raw/sp/sp-kaset.json",
+    "seed/raw/potato-corner/potato-corner-kaset.json",
+    "seed/raw/ally/ally-kaset.json",
+    "seed/raw/dokjik/dokjik-kaset.json",
+    "seed/raw/ricecoffee/ricecoffee-kaset.json",
+    "seed/raw/aroina/aroina-kaset.json",
+    "seed/raw/number8/number8-kaset.json",
+    "seed/raw/khawsoi/khawsoi-kaset.json",
+    "seed/raw/number9/number9-kaset.json",
+    "seed/raw/seesian/seesian-kaset.json"
+  ],
+  "menu_templates": [],
+  "age_cohorts": [
+    {
+      "code": "age_18_24",
+      "min_age": 18,
+      "max_age": 24,
+      "ratio": 0.35,
+      "peak_order_hours": [11, 12, 18, 19, 21]
+    },
+    {
+      "code": "age_25_34",
+      "min_age": 25,
+      "max_age": 34,
+      "ratio": 0.3,
+      "peak_order_hours": [8, 12, 13, 18, 20]
+    },
+    {
+      "code": "age_35_44",
+      "min_age": 35,
+      "max_age": 44,
+      "ratio": 0.2,
+      "peak_order_hours": [7, 12, 17, 18]
+    },
+    {
+      "code": "age_45_plus",
+      "min_age": 45,
+      "max_age": 60,
+      "ratio": 0.15,
+      "peak_order_hours": [7, 11, 12, 17]
+    }
+  ]
+}

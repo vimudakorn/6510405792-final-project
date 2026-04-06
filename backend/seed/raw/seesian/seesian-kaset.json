@@ -1,0 +1,91 @@
+{
+  "store_type": "both",
+  "prefix_name": "สี่เซียน โภชนา",
+  "address_prefix": "1, วิโรจอิ่มพิทักษ์ ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (อยุ่ในร้าน fandom)",
+  "latitude_center": 13.848156797647203,
+  "longitude_center": 100.57061003521085,
+  "store_category_names": [
+    "อาหารจานเดียว"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "seesian/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "เครื่องดืม",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "น้ำมะพร้าวน้ำหอม 100%",
+          "description": "น้ำมะพร้าว 500 มิลลิลิตร มะพร้าวแท้ๆสดจากสวน",
+          "price": 55,
+          "image_local": "seesian/image/menu/a79e30fca8a8455595aa18f2e16da2f3.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "4 เซี่ยน",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ยำสามกรอบ",
+          "description": "หนังไก่กรอบๆ หมูแผ่นทอด ถั่วลิสง และ ปลากรอบ",
+          "price": 150,
+          "image_local": "seesian/image/menu/ad3e08b57fb54f22aa33f64ef0d65d3d.jpg"
+        },
+        {
+          "name": "จับคู่ ยำสามกรอบ และ น้ำมะพร้าวสด",
+          "description": "",
+          "price": 200,
+          "image_local": "seesian/image/menu/4e51f744672944f2ac80590ec5d8c11c.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 0,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T11:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

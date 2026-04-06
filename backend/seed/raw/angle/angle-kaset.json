@@ -1,0 +1,115 @@
+{
+  "store_type": "both",
+  "prefix_name": "ราดหน้าเทวดา กะ นางฟ้าผัดซีอิ๊ว (บาร์ใหม่กว่า มก.)",
+  "address_prefix": "50, งามวงศ์วาน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (โรงอาหารกลาง 2 (บาร์ใหม่กว่า ม.เกษตรศาสตร์))",
+  "latitude_center": 13.852024394172195,
+  "longitude_center": 100.57127187028527,
+  "store_category_names": [
+    "อาหารจานเดียว",
+    "ก๋วยเตี๋ยว"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "angle/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ก๋วยเตี๋ยวคั่ว หมู/ไก่/ทะเล/รวมมิตร",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวคั่ว ไก่/หมู/ทะเล/รวมมิตร",
+          "description": "ก๋วยเตี๋ยวคั่วกระทะหอมอร่อย (เจ้าเก่าม. เกษตร)",
+          "price": 70,
+          "image_local": "angle/image/menu/cde8450fda3a43d7b63ddfaab84a65c9.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ราดหน้า หมู/ไก่/ทะเล/รวมมิตร",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ราดหน้า ไก่/หมู/ทะเล/รวมมิตร",
+          "description": "ราดหน้าเทวดา เส้นคั่วหอม น้ำข้นกำลังดี (เจ้าเก่าม.เกษตร)",
+          "price": 60,
+          "image_local": "angle/image/menu/243417a58527423ea06317ccd9785d1a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัดซีอิ๊ว หมู/ไก่/ทะเล/รวมมิตร",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัดซีอิ๊ว",
+          "description": "ผัดซีอิ๊วหอมกลิ่นกระทะ สูตรเทวดาลงมาผัด",
+          "price": 70,
+          "image_local": "angle/image/menu/adb472c05516447699507e063013b023.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ก๋วยเตี๋ยวแห้งหมูสับ ผัดซอสมะเขือเทศ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ก๋วยเตี๋ยวแห้งหมูสับ ผัดซอสมะเขือเทศ",
+          "description": "คล้ายสปาเก็ตตี้ซอสมะเขือเทศเข้มข้น(ใส่หอมใหญ่,ใส่พริกหวาน) แต่เส้นก๋วยเตี๋ยวผัดเครื่องก๋วยเตี๋ยว",
+          "price": 75,
+          "image_local": "angle/image/menu/bdebad49c0f945998c50c9315949ac15.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "ผัก",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ผัก Kale",
+          "description": "อร่อย ไร้สารพิษ ปลูกในระบบปิด ม.เกษตร",
+          "price": 55,
+          "image_local": "angle/image/menu/300c96426ef4445da41cc42d9bde06e5.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T14:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T14:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T14:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T14:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T14:00:00+07:00",
+      "close_time": "1970-01-01T20:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}

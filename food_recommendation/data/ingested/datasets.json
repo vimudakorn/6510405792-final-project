@@ -1,0 +1,17 @@
+{
+  "datasets": {
+    "20260405_190000": {
+      "created_at": "2026-04-05T19:00:00.260909+00:00",
+      "files": {
+        "menus": "raw_menus_20260405_190000.parquet",
+        "order_items": "raw_order_items_20260405_190000.parquet",
+        "orders": "raw_orders_20260405_190000.parquet",
+        "stores": "raw_stores_20260405_190000.parquet",
+        "users": "raw_users_20260405_190000.parquet"
+      },
+      "train_triggered": true,
+      "train_triggered_at": "2026-04-05T19:00:00.279241+00:00",
+      "updated_at": "2026-04-05T19:00:00.269116+00:00"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "store_type": "both",
+  "prefix_name": "ยำยำโค้งสัตว์แพทย์",
+  "address_prefix": "48, พหลโยธิน ลาดยาว จตุจักร กรุงเทพมหานคร กรุงเทพมหานคร (ซอยข้าง รพสัตว์ คณะเทคนิคสัตว์แพทย์ หรือ วิทยุกระจายเสียงเพื่อการเกษตร ม.เกษตร)",
+  "latitude_center": 13.846104165755058,
+  "longitude_center": 100.57550489907766,
+  "store_category_names": [
+    "อื่นๆ"
+  ],
+  "open_hours_profile": "lunch_dinner_peak",
+  "store_image_local": "yumsud/image/store.jpg",
+  "customer_cohort_weights": {
+    "age_18_24": 0.45,
+    "age_25_34": 0.35,
+    "age_35_44": 0.15,
+    "age_45_plus": 0.05
+  },
+  "review_probability": 0.65,
+  "menus": [
+    {
+      "topic": "ยำ",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "ยำวุ้นเส้น",
+          "description": "",
+          "price": 60,
+          "image_local": "yumsud/image/menu/76c023d935ae4c0ab860f0f99727c20b.jpg"
+        },
+        {
+          "name": "ยำมาม่า",
+          "description": "",
+          "price": 60,
+          "image_local": "yumsud/image/menu/70b7fab8206e41bd9cad7408e85b066a.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "อาหาร",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "กระเพราที่ดี คือ กระเพรายายแดง",
+          "description": "",
+          "price": 60,
+          "image_local": "yumsud/image/menu/28e216c279ce403588fbd1b729bf3693.jpg"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "topic": "แซนวิช",
+      "food_category_name": "อาหารไทย",
+      "items": [
+        {
+          "name": "แซนวิช เขี้ยวกุด เหมี๊ยวๆ",
+          "description": "เหลือแฮม ปูอัด ผสมกันนะคะ",
+          "price": 30,
+          "image_local": "yumsud/image/menu/f4ac2996636040a1a332a9952055da4a.jpg"
+        }
+      ],
+      "attributes": []
+    }
+  ],
+  "open_hours_custom": [
+    {
+      "day_of_week": 1,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 5,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T16:00:00+07:00"
+    },
+    {
+      "day_of_week": 6,
+      "open_time": "1970-01-01T09:00:00+07:00",
+      "close_time": "1970-01-01T15:00:00+07:00"
+    }
+  ],
+  "review_avg_stars": 0.0
+}
